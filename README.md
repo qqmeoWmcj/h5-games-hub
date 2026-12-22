@@ -1,31 +1,95 @@
-# H5 小游戏合集
+<div align="center">
 
-统一整合所有 H5 小游戏、美术参考与设计文档的私有总仓库。
+<img src="./public/share-cover.jpg" width="96" height="96" alt="H5 Games Hub" style="border-radius: 24px;" />
 
-## 项目目录
+# H5 Games Hub
 
-| 目录 | 说明 | 启动方式 |
-| :--- | :--- | :--- |
-| 根目录（`src/`, `public/`, `index.html`） | **奶蛙异常区 / 奶蛙搜打撤**（主游戏） | `npm install && npm run dev` |
-| [`h5-cyber-runner/`](./h5-cyber-runner) | **CYBER RUNNER 2099**（赛博跑酷） | `cd h5-cyber-runner && npx serve . -l 5173` |
-| [`h5-kirby-kart/`](./h5-kirby-kart) | **卡比赛车**（H5 赛车） | `cd h5-kirby-kart && npm install && npm run dev` |
-| [`h5-naiwa-odyssey/`](./h5-naiwa-odyssey) | **奶蛙奥德赛** | `cd h5-naiwa-odyssey && npm install && npm run dev` |
-| [`naiwa-dungeon-roguelike/`](./naiwa-dungeon-roguelike) | **奶蛙地牢肉鸽** | 查看目录内入口文件 |
+**风格化 3D / 2D 浏览器小游戏作品集**
 
-## 资料与参考库
+*即开即玩 · 桌面与移动端双端适配 · 轻盈手感与统一美术语言*
 
-- `docs/`：设计文档、Boss 阶段笔记与工作流记录
-- `art-previews/`：界面与道具美术预览小样
-- `_art_ref/`：美术参考图与材质整理
-- `_nintendo_3d_vault/`：3D 素材与参考库
-- `_x_scene_learner/`：场景持续学习库与配置
+<br />
 
-## 仅保留在本地（未上传）
+![Three.js](https://img.shields.io/badge/Three.js-0.187-111111?style=flat-square&logo=threedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7.1-646CFF?style=flat-square&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-Canvas-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Desktop%20%7C%20Mobile-10B981?style=flat-square)
 
-- `cookies.json`（敏感凭证，已在忽略规则中排除）
-- `盒子姬/`（本地游戏素材参考，按要求留本地读取）
-- `godot-tidebell-demo/`（1.8G 含引擎缓存与嵌套子仓库，暂留本地）
+<br />
 
-## 远程使用建议
+[作品矩阵](#-作品矩阵) · [设计理念](#-设计理念) · [本地运行](#-本地运行) · [路线图](#-路线图)
 
-在外出不用电脑时，可直接通过 **GitHub Codespaces**（云端电脑）或手机远程软件（向日葵 / ToDesk）连接家里电脑继续开发与预览。
+</div>
+
+---
+
+## 🎮 作品矩阵
+
+| 作品 | 类型 | 核心技术 | 当前状态 |
+| :--- | :--- | :--- | :---: |
+| **奶蛙异常区** | 3D 横屏斜俯视 · 搜刮撤离 | Three.js · Vite | `可玩原型` |
+| **星之奶比：阳光奶酪湾** | 3D 平台冒险 · 箱庭探索 | Three.js · TypeScript | `开发中` |
+| **星海浮岛大回环 · Kirby Star Kart** | 3D 浮岛竞速 · 漂移加速 | Three.js · TypeScript | `开发中` |
+| **CYBER RUNNER 2099** | 2D 霓虹街机 · 无限跑酷 | HTML5 Canvas · Web Audio | `可玩原型` |
+| **奶蛙地牢企划** | 世界观 · 角色设定 · 剧情剧本 | 设计企划 & 资产圣经 | `前期策划` |
+
+> 各作品独立演进、共享统一的手感调优与视觉标准，后续将逐步接入统一启动大厅。
+
+---
+
+## ✨ 设计理念
+
+- **开箱即玩**：基于现代浏览器渲染管线，无需安装客户端，手机横屏与电脑都能直接体验。
+- **手感优先**：重视角色响应、震屏反馈、打击停顿与弹性动效，让每一次跳跃、漂移和搜刮都利落有层次。
+- **双端操控**：桌面端提供流畅键盘操作，移动端针对触控摇杆、安全区域与横屏视野做了专项适配。
+- **风格统一**：坚持明亮、讨喜、辨识度高的角色与场景审美，配合设计文档与美术预览持续迭代。
+
+---
+
+## 🚀 本地运行
+
+<details>
+<summary><b>展开查看各作品启动方式</b></summary>
+
+<br />
+
+**奶蛙异常区（主入口）**
+```bash
+npm install && npm run dev
+```
+
+**星之奶比：阳光奶酪湾**
+```bash
+cd h5-naiwa-odyssey && npm install && npm run dev
+```
+
+**星海浮岛大回环 · Kirby Star Kart**
+```bash
+cd h5-kirby-kart && npm install && npm run dev
+```
+
+**CYBER RUNNER 2099**
+```bash
+cd h5-cyber-runner && npx serve . -l 5173
+```
+
+</details>
+
+---
+
+## 🗺️ 路线图
+
+- [x] 整合多款 H5 游戏与设计文档至统一仓库
+- [x] 接入持续构建校验（CI）保障主游戏可稳定打包
+- [ ] 搭建统一的游戏启动门户页，支持一键切换试玩
+- [ ] 为每款作品补齐实机 GIF 演示与移动端性能基线
+- [ ] 推进地牢肉鸽企划进入首个可玩垂直切片
+
+---
+
+<div align="center">
+
+<sub>Crafted with curiosity & caffeine · Powered by WebGL & HTML5</sub>
+
+</div>
