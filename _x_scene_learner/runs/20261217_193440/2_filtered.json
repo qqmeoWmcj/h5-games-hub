@@ -1,0 +1,28 @@
+{
+  "stage": "2_filter",
+  "run_id": "20261217_193440",
+  "processed_at": "2026-12-17T19:34:50+08:00",
+  "track_id": "stylized_indie_gems",
+  "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+  "stats": {
+    "total_collected": 1,
+    "dedup_new_total": 0,
+    "accepted_knowledge": 0,
+    "accepted_visual_pool": 0,
+    "skipped_total": 1,
+    "hit_rate": 0.0
+  },
+  "skip_reason_counts": {
+    "duplicate_url": 1
+  },
+  "accepted_knowledge": [],
+  "accepted_visual": [],
+  "skipped": [
+    {
+      "source_url": "https://x.com/jettelly/status/2128962256490975462",
+      "author": "Jettelly Inc. (@jettelly)",
+      "skip_reason": "duplicate_url",
+      "note": "来源链接已收录"
+    }
+  ]
+}

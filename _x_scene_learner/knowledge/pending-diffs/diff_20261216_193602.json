@@ -1,0 +1,41 @@
+{
+  "diff_id": "diff_20261216_193602",
+  "run_id": "20261216_193602",
+  "generated_at": "2026-12-16T19:36:18+08:00",
+  "status": "pending_confirmation",
+  "target_config": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/project/scene-config.json",
+  "summary": {
+    "added": 1,
+    "modified": 0,
+    "removed": 0,
+    "conflicts": 0
+  },
+  "added": [
+    {
+      "path": "engine_workflows.unreal",
+      "op": "append_unique",
+      "value": {
+        "entry_id": "KB-FCCAF8BD",
+        "track": "ancient_ruins_temples",
+        "asset_type": "教程长帖",
+        "takeaway": "提取其「材质与着色表现」做法：How to Create a Mystical Mushroom Tree in Unreal Engine 5 0 Save Copy Link Share 3D Environment Artist Interviewed by [Gloria Levine]( 01 December 2026 # Creating a Mystical Mushr…",
+        "keywords": [
+          "environment art",
+          "3d environment",
+          "breakdown",
+          "unreal"
+        ],
+        "source_url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+        "author": "80.lv"
+      },
+      "source_url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+      "author": "80.lv",
+      "rationale": "来自 80.lv 的 教程长帖，可复用到 unreal 管线"
+    }
+  ],
+  "modified": [],
+  "removed": [],
+  "conflicts": [],
+  "applied_at": null,
+  "snapshot_before_apply": null
+}

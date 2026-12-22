@@ -1,0 +1,81 @@
+{
+  "stage": "3_ingest",
+  "run_id": "20261215_224823",
+  "ingested_at": "2026-12-15T22:48:42+08:00",
+  "new_knowledge_count": 1,
+  "new_visual_count": 0,
+  "duplicate_blocked_at_ingest": 0,
+  "total_knowledge_entries": 1,
+  "total_visual_items": 0,
+  "new_entries": [
+    {
+      "entry_id": "KB-8E1D0B98",
+      "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+      "author": "FHILY👑 (@Oluwaphilemon1)",
+      "fetched_at": "2026-12-15T22:48:37+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「布光与大气纵深、材质与着色表现」做法：@TokenGremlin used GPT-6.3 Astra to Builds a Complete Dark Fantasy RPG in Three.js GPT-6.3 Astr…",
+      "keywords": [
+        "3d environment",
+        "lighting",
+        "material",
+        "monumental",
+        "cathedral",
+        "three.js",
+        "threejs_web"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "threejs_web",
+          "key": "threejs_web_KB-8E1D0B98",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-8E1D0B98",
+            "track": "ancient_ruins_temples",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「布光与大气纵深、材质与着色表现」做法：@TokenGremlin used GPT-6.3 Astra to Builds a Complete Dark Fantasy RPG in Three.js GPT-6.3 Astr…",
+            "keywords": [
+              "3d environment",
+              "lighting",
+              "material",
+              "monumental",
+              "cathedral",
+              "three.js"
+            ],
+            "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+            "author": "FHILY👑 (@Oluwaphilemon1)"
+          },
+          "rationale": "来自 FHILY👑 (@Oluwaphilemon1) 的 工作流分享，可复用到 threejs_web 管线",
+          "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+          "author": "FHILY👑 (@Oluwaphilemon1)",
+          "entry_id": "KB-8E1D0B98"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_ancient_ruins_temples",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：@TokenGremlin used GPT-6.3 Astra to Builds a Complete Dark Fantasy RPG in Three.js GPT-6.3 Astr…",
+          "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+          "author": "FHILY👑 (@Oluwaphilemon1)",
+          "entry_id": "KB-8E1D0B98"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "threejs_web"
+      ],
+      "x_status_id": "2131556564767064428",
+      "content_fingerprint": "96a5d708c01a002ef6f2d6db",
+      "image_fingerprint": null,
+      "published_raw": "December 12, 2026",
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_224823"
+    }
+  ],
+  "new_visuals": []
+}

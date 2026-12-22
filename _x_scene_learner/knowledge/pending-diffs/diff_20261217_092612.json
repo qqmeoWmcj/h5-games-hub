@@ -1,0 +1,79 @@
+{
+  "diff_id": "diff_20261217_092612",
+  "run_id": "20261217_092612",
+  "generated_at": "2026-12-17T09:26:33+08:00",
+  "status": "pending_confirmation",
+  "target_config": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/project/scene-config.json",
+  "summary": {
+    "added": 3,
+    "modified": 0,
+    "removed": 0,
+    "conflicts": 0
+  },
+  "added": [
+    {
+      "path": "engine_workflows.general_craft",
+      "op": "append_unique",
+      "value": {
+        "entry_id": "KB-43486340",
+        "track": "ancient_ruins_temples",
+        "asset_type": "参考图",
+        "takeaway": "提取其「体量关系与模块化构图」做法：Used an agent swarm to rebuild the Golden Temple as a living 3D digital twin, all from public YouTube videos. Just a few years ago, reconstructing a real world landmark from rando…",
+        "keywords": [
+          "3d environment",
+          "temple"
+        ],
+        "source_url": "https://x.com/bilawalsidhu/status/2128962576596013397",
+        "author": "Bilawal Sidhu (@bilawalsidhu)"
+      },
+      "source_url": "https://x.com/bilawalsidhu/status/2128962576596013397",
+      "author": "Bilawal Sidhu (@bilawalsidhu)",
+      "rationale": "来自 Bilawal Sidhu (@bilawalsidhu) 的 参考图，可复用到 general_craft 管线"
+    },
+    {
+      "path": "engine_workflows.unreal",
+      "op": "append_unique",
+      "value": {
+        "entry_id": "KB-0F4BA52F",
+        "track": "ancient_ruins_temples",
+        "asset_type": "参考图",
+        "takeaway": "提取其「场景制作步骤与视觉构图拆解」做法：@xikhar Built a cinematic 3D environment using Unreal Engine, fal and Blender. A 12-hour project that looks like a professionally produced film. pic.twitter.com/wITjnDIP5R — Goura…",
+        "keywords": [
+          "3d environment",
+          "unreal",
+          "blender"
+        ],
+        "source_url": "https://x.com/Goura_vk/status/2132697817844216284",
+        "author": "Gourav (@Goura_vk)"
+      },
+      "source_url": "https://x.com/Goura_vk/status/2132697817844216284",
+      "author": "Gourav (@Goura_vk)",
+      "rationale": "来自 Gourav (@Goura_vk) 的 参考图，可复用到 unreal 管线"
+    },
+    {
+      "path": "engine_workflows.blender",
+      "op": "append_unique",
+      "value": {
+        "entry_id": "KB-0F4BA52F",
+        "track": "ancient_ruins_temples",
+        "asset_type": "参考图",
+        "takeaway": "提取其「场景制作步骤与视觉构图拆解」做法：@xikhar Built a cinematic 3D environment using Unreal Engine, fal and Blender. A 12-hour project that looks like a professionally produced film. pic.twitter.com/wITjnDIP5R — Goura…",
+        "keywords": [
+          "3d environment",
+          "unreal",
+          "blender"
+        ],
+        "source_url": "https://x.com/Goura_vk/status/2132697817844216284",
+        "author": "Gourav (@Goura_vk)"
+      },
+      "source_url": "https://x.com/Goura_vk/status/2132697817844216284",
+      "author": "Gourav (@Goura_vk)",
+      "rationale": "来自 Gourav (@Goura_vk) 的 参考图，可复用到 blender 管线"
+    }
+  ],
+  "modified": [],
+  "removed": [],
+  "conflicts": [],
+  "applied_at": null,
+  "snapshot_before_apply": null
+}

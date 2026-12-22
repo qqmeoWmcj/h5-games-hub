@@ -1,0 +1,65 @@
+{
+  "stage": "3_ingest",
+  "run_id": "20261216_193602",
+  "ingested_at": "2026-12-16T19:36:18+08:00",
+  "new_knowledge_count": 1,
+  "new_visual_count": 0,
+  "duplicate_blocked_at_ingest": 0,
+  "total_knowledge_entries": 18,
+  "total_visual_items": 0,
+  "new_entries": [
+    {
+      "entry_id": "KB-FCCAF8BD",
+      "source_url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+      "author": "80.lv",
+      "fetched_at": "2026-12-16T19:36:18+08:00",
+      "asset_type": "教程长帖",
+      "what_i_want": "提取其「材质与着色表现」做法：How to Create a Mystical Mushroom Tree in Unreal Engine 5 0 Save Copy Link Share 3D Environment Artist Interviewed by [Gloria Levine]( 01 December 2026 # Creating a Mystical Mushr…",
+      "keywords": [
+        "environment art",
+        "3d environment",
+        "breakdown",
+        "unreal"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-FCCAF8BD",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-FCCAF8BD",
+            "track": "ancient_ruins_temples",
+            "asset_type": "教程长帖",
+            "takeaway": "提取其「材质与着色表现」做法：How to Create a Mystical Mushroom Tree in Unreal Engine 5 0 Save Copy Link Share 3D Environment Artist Interviewed by [Gloria Levine]( 01 December 2026 # Creating a Mystical Mushr…",
+            "keywords": [
+              "environment art",
+              "3d environment",
+              "breakdown",
+              "unreal"
+            ],
+            "source_url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+            "author": "80.lv"
+          },
+          "rationale": "来自 80.lv 的 教程长帖，可复用到 unreal 管线",
+          "source_url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+          "author": "80.lv",
+          "entry_id": "KB-FCCAF8BD"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "2a1217b8c0dfbd909b67d3cb",
+      "image_fingerprint": null,
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_193602"
+    }
+  ],
+  "new_visuals": []
+}

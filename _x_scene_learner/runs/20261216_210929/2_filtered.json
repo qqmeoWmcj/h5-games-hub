@@ -1,0 +1,72 @@
+{
+  "stage": "2_filter",
+  "run_id": "20261216_210929",
+  "processed_at": "2026-12-16T21:09:44+08:00",
+  "track_id": "fantasy_floating_landscapes",
+  "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+  "stats": {
+    "total_collected": 3,
+    "dedup_new_total": 1,
+    "accepted_knowledge": 1,
+    "accepted_visual_pool": 0,
+    "skipped_total": 2,
+    "hit_rate": 0.333
+  },
+  "skip_reason_counts": {
+    "duplicate_url": 1,
+    "irrelevant_to_game_scene": 1
+  },
+  "accepted_knowledge": [
+    {
+      "source_url": "https://x.com/gladimdim/status/2132024466511216922",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2132024466511216922",
+      "author": "Dmytro Gladkyi 🔳 (@gladimdim)",
+      "author_url": "https://x.com/gladimdim",
+      "title": "Dmytro Gladkyi 🔳 on X",
+      "snippet": "I have no idea how either of those work in Godot or even theoretically. I just knew the names from watching youtube game reviewers. Now I have volumetric fog ...",
+      "content_text": "does anyone speak differently to their agents? Haha. I asked exactly like that to cook RTX/Frame Gen for my game. \"Astra, do RTX shit, like frame generation, ray tracing and other stuff you can do\". That's it. I have no idea how either of those work in Godot or even… https://t.co/mME3CtadwW pic.twitter.com/bY7wQW7D6m — Dmytro Gladkyi 🔳 (@gladimdim) December 13, 2026",
+      "published_raw": "December 13, 2026",
+      "external_links": [
+        "https://t.co/mME3CtadwW",
+        "https://t.co/bY7wQW7D6m"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "d889358edc707af50705bb0a",
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T21:09:42+08:00",
+      "asset_type": "工作流分享",
+      "relevance_score": 3,
+      "positive_hits": [
+        "volumetric",
+        "fog",
+        "godot"
+      ],
+      "craft_hits": [
+        "volumetric"
+      ],
+      "ai_slop_warnings": [],
+      "route": "knowledge"
+    }
+  ],
+  "accepted_visual": [],
+  "skipped": [
+    {
+      "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+      "author": "James Tusha (@signalspikedev)",
+      "skip_reason": "duplicate_url",
+      "note": "来源链接已收录"
+    },
+    {
+      "source_url": "https://x.com/heyrimsha/status/2127329199367364962",
+      "author": "Rimsha Bhardwaj (@heyrimsha)",
+      "skip_reason": "irrelevant_to_game_scene",
+      "note": "相关性得分不足(1/2)"
+    }
+  ]
+}

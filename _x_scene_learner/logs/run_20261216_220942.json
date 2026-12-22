@@ -1,0 +1,30 @@
+{
+  "run_id": "20261216_220942",
+  "started_at": "2026-12-16T22:09:42+08:00",
+  "finished_at": "2026-12-16T22:09:55+08:00",
+  "since_timestamp": "2026-12-16T21:09:44+08:00",
+  "track_id": "stylized_indie_gems",
+  "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+  "collected_count": 3,
+  "dedup_new_count": 0,
+  "ingested_knowledge_count": 0,
+  "ingested_visual_count": 0,
+  "skip_reason_counts": {
+    "duplicate_url": 2,
+    "profile_page_not_post": 1
+  },
+  "failures": [],
+  "degraded_events": [],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 952,
+  "config_applied": false,
+  "config_preview_summary": {
+    "added": 0,
+    "modified": 0,
+    "removed": 0,
+    "conflicts": 0
+  },
+  "pending_diff_json": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/knowledge/pending-diffs/diff_20261216_220942.json",
+  "pending_diff_md": "_x_scene_learner/knowledge/pending-diffs/diff_20261216_220942.md",
+  "tuning_recommendations": []
+}

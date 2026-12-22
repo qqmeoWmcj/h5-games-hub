@@ -1,0 +1,273 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAt": "2026-12-07T17:13:00+08:00",
+  "stage": "step_1_2_and_character_contract_locked_via_grill_me",
+  "step3Started": false,
+  "confirmedDecisions": {
+    "deliverableType": "两阶段结合：阶段一静态主视觉定稿 -> 阶段二 Godot 4 引擎内可交互 3D 游戏场景",
+    "worldSetting": "被自然苔藓、藤蔓与瀑布水系侵占的古代海崖遗迹神殿峡谷（主角严格按现有原版奶蛙资产绘制与建模）",
+    "preferredRefSources": "8 张高清环境参考图（MarioWiki / WiKirby / Zelda's Palace / Poly Haven CC0）+ 4 张既有原版奶蛙资产设定图",
+    "targetEngineOrRenderer": "Blender（Cycles 静帧/精细建模导出 .glb）+ CC0/forma 模块化混搭 -> Godot 4 Forward+（Metal/Vulkan）",
+    "aspectRatioAndUsage": "16:9 横版游戏主屏（PC/Mac 解放版任天堂超高画质，突破 Switch 贴图/帧率限制）",
+    "targetTexturePrecision": "PC/Mac 解放高清档：主角与近景核心石材苔藓 2K-4K PBR + 真实倒角模型；中远景 1K-2K PBR + 16x 各向异性过滤",
+    "desktopPerformanceTarget": "专注 Mac / Win 桌面端（1080p/1440p 稳定 60fps），内置核显低画质预设，不为了手机或网页端压缩阉割 Forward+ 上限"
+  },
+  "characterReference": {
+    "id": "CHAR-NAIWA",
+    "name": "原版奶蛙 (Naiwa)",
+    "readOnlySourceAssets": [
+      {
+        "path": "h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+        "role": "正侧背标准三视图（最高几何契约基准）",
+        "resolution": "832x624"
+      },
+      {
+        "path": "h5-naiwa-odyssey/art-refs/raw/naiwa_ref_2.png",
+        "role": "3/4 站姿辅助参考",
+        "resolution": "407x537"
+      },
+      {
+        "path": "h5-naiwa-odyssey/art-refs/raw/nailoong_naiwa.png",
+        "role": "面部五官比例与 4 指手套手部特写参考",
+        "resolution": "512x512"
+      },
+      {
+        "path": "h5-naiwa-odyssey/art-refs/ref_naike_trio_turnaround.png",
+        "role": "同系列伙伴角色（奶克三人组：背环四足兽/垂耳狗/红冠小鸡），仅作家族共性对照，严禁混在奶蛙身上",
+        "resolution": "1280x720"
+      }
+    ],
+    "mustKeep": [
+      "无颈连体小头大肚保龄球/大梨形身材（嘴以上头高约占总高 1/5，大肚前挺、臀部圆翘）",
+      "亮柠檬黄向暖金橙黄纵向渐变主肤色 + 正面大片奶油米白正圆/椭圆肚皮 + 背部光滑纯黄无尾无斑",
+      "头顶平滑窄圆无青蛙大眼包；眼睛为高饱和翠绿实心圆环 + 纯黑色正圆瞳孔（零眼白、零高光、无黑外描边）",
+      "极短一字阴影小嘴缝（无腮红、无鼻孔）；手腕与脚踝末端渐变为深灰褐色（4指手套手 + 扁平宽三趾脚掌）",
+      "哑光微缎面 Q 弹软胶/粘土质感；绝对全裸光头无帽子、无背包、无围巾衣服"
+    ],
+    "strictlyForbidden": [
+      "严禁绿色青蛙皮肤与绿色肚皮",
+      "严禁头顶凸出青蛙大眼包、眼白、卡通高光亮斑与上下眼皮",
+      "严禁荷叶帽、探险帽、背包、围巾、衣服及伙伴角色的背环/垂耳/鸡冠"
+    ]
+  },
+  "summaryCounts": {
+    "totalCandidatesInspected": 13,
+    "curatedTotal": 8,
+    "wide": 3,
+    "mid": 3,
+    "closeup": 2,
+    "rejected": 5
+  },
+  "references": [
+    {
+      "id": "REF-01",
+      "category": "wide",
+      "categoryLabel": "远景全景",
+      "fileName": "ref_01_wide_cascade_fossil_ruins.jpg",
+      "vaultPath": "_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_01_wide_cascade_fossil_ruins.jpg",
+      "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/grand_scene_refs/ref_01_wide_cascade_fossil_ruins.jpg",
+      "sourceTitle": "Super Mario Odyssey — Cascade Kingdom Official Art",
+      "sourceUrl": "https://mario.wiki.gallery/images/a/aa/SMO_Art_-_Cascade_Kingdom.jpg",
+      "resolution": {
+        "width": 5000,
+        "height": 2813,
+        "format": "jpeg",
+        "sizeKB": 1956
+      },
+      "whatWeWant": "提取「巨型古代遗迹结构与瀑布峡谷悬崖的悬殊尺度对比」以及「红棕岩壁 + 翠绿垂藤 + 白色水雾的高明度日光配色」。",
+      "visualFacts": {
+        "depthLayers": 4,
+        "scaleAnchors": "前景标准尺寸石砖平台、金币与单株蕨类植物对比几十倍高的瀑布崖壁及顶部巨型化石骨架。",
+        "renderingStyle": "任天堂风格化 3D 半写实（写实向岩石凹凸/水雾物理效果结合高饱和度风格化植被）。",
+        "materialsAndLighting": "左上方太阳偏侧主光 + 冷青天空漫反射；红棕层状粗糙岩壁(35%)、半透明水沫折射彩虹(25%)、亮绿草藤(20%)、风化灰白骨架(10%)；背光暗部呈偏紫暗褐色，裂隙与暗绿灌木仍清晰可读。"
+      }
+    },
+    {
+      "id": "REF-02",
+      "category": "wide",
+      "categoryLabel": "远景全景",
+      "fileName": "ref_02_wide_cliff_fog_scale.png",
+      "vaultPath": "_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_02_wide_cliff_fog_scale.png",
+      "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/grand_scene_refs/ref_02_wide_cliff_fog_scale.png",
+      "sourceTitle": "The Legend of Zelda: Breath of the Wild — Cliff Overlook Vista",
+      "sourceUrl": "https://www.zeldaspalace.com/images/botw/shots/shot65.png",
+      "resolution": {
+        "width": 1157,
+        "height": 650,
+        "format": "png",
+        "sizeKB": 855
+      },
+      "whatWeWant": "提取「前景小比例人物标尺 + 三层阶梯景深」的构图结构，以及「暖色前景向冷青灰空气透视雾衰减」的空间纵深曲线。",
+      "visualFacts": {
+        "depthLayers": 3,
+        "scaleAnchors": "右下站立人物标尺对比如海浪层叠展开的中景林海与左上方占据半个画面的巨大平顶高原山脉。",
+        "renderingStyle": "日式卡通渲染（Cel-shaded 渐变光照，本次仅取其构图尺度与雾效纵深曲线，不直接照搬平涂块面）。",
+        "materialsAndLighting": "左前方低角度暖阳，全场景哑光土石与树冠仅金属剑盾边缘微反光；中远景空气雾将远山软化为青灰绿色，背光面明度充足未死黑。"
+      }
+    },
+    {
+      "id": "REF-03",
+      "category": "wide",
+      "categoryLabel": "远景全景",
+      "fileName": "ref_03_wide_overgrown_ruin_panorama.png",
+      "vaultPath": "_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_03_wide_overgrown_ruin_panorama.png",
+      "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/grand_scene_refs/ref_03_wide_overgrown_ruin_panorama.png",
+      "sourceTitle": "Kirby and the Forgotten Land — Downtown Grassland Overview (Minor Corner HUD)",
+      "sourceUrl": "https://cdn.wikirby.com/b/b5/KatFL_Downtown_Grassland_screenshot_01.png",
+      "resolution": {
+        "width": 1920,
+        "height": 1080,
+        "format": "png",
+        "sizeKB": 2497
+      },
+      "whatWeWant": "提取「自然植被（草坡/苔藓/爬藤）大规模侵占人造建筑废墟的覆盖比例」以及「S 形小径串联前实后雾 4 层景深」的构图方法。",
+      "visualFacts": {
+        "depthLayers": 4,
+        "scaleAnchors": "近景矮木栅栏、小角色与 S 形泥路对比中远景数层高的爬藤建筑废墟及远景雾化天际线高塔。",
+        "renderingStyle": "3D 卡通偏圆润几何体，温和 PBR 光照过渡（含左上角血条与右上角金币小 HUD，参考景物不参考 HUD）。",
+        "materialsAndLighting": "右上方高角度晴日日光，均匀青蓝漫反射、柔和投影；绿草苔藓占 50%、灰白墙体与攀附藤蔓占 20%、泥土 15%；背光墙面呈浅灰青绿，窗框轮廓可读。"
+      }
+    },
+    {
+      "id": "REF-04",
+      "category": "mid",
+      "categoryLabel": "中景结构",
+      "fileName": "ref_04_mid_stone_temple_gate.jpg",
+      "vaultPath": "_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_04_mid_stone_temple_gate.jpg",
+      "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/grand_scene_refs/ref_04_mid_stone_temple_gate.jpg",
+      "sourceTitle": "Super Mario Odyssey — Sand Kingdom Ruins Architecture",
+      "sourceUrl": "https://mario.wiki.gallery/images/a/ae/SMO_Art_-_Sand_Kingdom.jpg",
+      "resolution": {
+        "width": 2500,
+        "height": 1406,
+        "format": "jpeg",
+        "sizeKB": 544
+      },
+      "whatWeWant": "提取「大型神庙石砌大门的块面划分、十级宽阶梯高差与浮雕细节密度」以及「冷蓝天空/半透明晶体 vs 暖棕石阶的冷暖强对比布光」。",
+      "visualFacts": {
+        "depthLayers": 3,
+        "scaleAnchors": "石阶单级高度与前景小型动物头骨对比数米宽门柱及顶部厚重雕花石过梁。",
+        "renderingStyle": "风格化 3D 半写实（每块石砖带清晰倒角与风化孔洞雕刻，搭配平滑地貌与半透明折射晶体）。",
+        "materialsAndLighting": "右上方强日光配深钴蓝天空，投影偏硬清晰；石砖哑光粗糙(35%)、半透明冰晶柱高折射微高光(15%)；暗部门洞呈冷紫褐色，砖缝雕花依然锐利清晰。"
+      }
+    },
+    {
+      "id": "REF-05",
+      "category": "mid",
+      "categoryLabel": "中景结构",
+      "fileName": "ref_05_mid_dome_colonnade_scale.jpg",
+      "vaultPath": "_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_05_mid_dome_colonnade_scale.jpg",
+      "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/grand_scene_refs/ref_05_mid_dome_colonnade_scale.jpg",
+      "sourceTitle": "Super Mario Odyssey — Lake Kingdom Underwater Temple Dome",
+      "sourceUrl": "https://mario.wiki.gallery/images/3/3e/SMO_Art_-_Lake_Kingdom.jpg",
+      "resolution": {
+        "width": 5000,
+        "height": 2813,
+        "format": "jpeg",
+        "sizeKB": 1427
+      },
+      "whatWeWant": "提取「前景断柱框景 + 极小人物与巨型多层柱廊神庙的体量反差」以及「潮湿石材微反光与天光焦散柔和过渡」。",
+      "visualFacts": {
+        "depthLayers": 3,
+        "scaleAnchors": "底层半圆形台阶正中不足画面 1/15 高的极小人物，对比前方巨型古典神庙三角楣与柱廊。",
+        "renderingStyle": "风格化 3D 半写实（水体折射焦散与古典破损石柱雕刻结合）。",
+        "materialsAndLighting": "顶部穿透天光漫射，柔和 AO 阴影视效，无刺眼黑块；水体半透明带菲涅尔亮边(40%)，湿润微反光灰白石柱带凹槽与缺口(30%)，柱廊深处保持深青蓝可见结构。"
+      }
+    },
+    {
+      "id": "REF-06",
+      "category": "mid",
+      "categoryLabel": "中景结构",
+      "fileName": "ref_06_mid_weathered_facade_levels.png",
+      "vaultPath": "_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_06_mid_weathered_facade_levels.png",
+      "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/grand_scene_refs/ref_06_mid_weathered_facade_levels.png",
+      "sourceTitle": "Kirby and the Forgotten Land — Cement Summit Structural Tiers (Minor Corner HUD)",
+      "sourceUrl": "https://cdn.wikirby.com/c/ce/KatFL_Scale_the_Cement_Summit_screenshot_01.png",
+      "resolution": {
+        "width": 1920,
+        "height": 1080,
+        "format": "png",
+        "sizeKB": 2361
+      },
+      "whatWeWant": "提取「建筑立面水渍/螺栓孔/裂纹的风化细节密度」以及「用高饱和少量功能元素（黄梯/蓝边）在灰石墙体上清晰标示双层动线高度差」。",
+      "visualFacts": {
+        "depthLayers": 3,
+        "scaleAnchors": "双层混凝土立面、平台边砖与爬梯横档格距明确界定出上下层人类/角色比例尺高差。",
+        "renderingStyle": "风格化几何体轮廓结合做旧斑驳水泥贴图（含左上右下角小 HUD，不作参考）。",
+        "materialsAndLighting": "右上方晴日照明，斑驳哑光旧混凝土(55%)与低中度半光滑金属铁网/烤漆黄梯(15%)形成粗糙度对比；阴影立面呈暗暖灰绿，墙面水渍与管道清晰。"
+      }
+    },
+    {
+      "id": "REF-07",
+      "category": "closeup",
+      "categoryLabel": "近景材质特写",
+      "fileName": "ref_07_close_mossy_brick_pbr.png",
+      "vaultPath": "_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png",
+      "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/grand_scene_refs/ref_07_close_mossy_brick_pbr.png",
+      "sourceTitle": "Poly Haven CC0 — Brick Moss 001 Material Render",
+      "sourceUrl": "https://cdn.polyhaven.com/asset_img/primary/brick_moss_001.png?width=1600",
+      "resolution": {
+        "width": 1600,
+        "height": 800,
+        "format": "png",
+        "sizeKB": 2350
+      },
+      "whatWeWant": "提取「遗迹地面石砖的边缘磨损倒角、哑光矿物粗糙度区间」以及「苔藓仅沿低洼砖缝阴暗区连续滋生的分布逻辑」。",
+      "visualFacts": {
+        "depthLayers": 1,
+        "scaleAnchors": "1:2 比例工字形/波浪边砌块石砖与 1-2cm 凹陷砖缝提供真实近景砌体物理尺度。",
+        "renderingStyle": "真实照片级 CC0 PBR 扫描材质。",
+        "materialsAndLighting": "斜上方柔和晴天漫射光；风化石砖占 85%（高粗糙度哑光颗粒+局部微磨平区），绒状极低反光深绿苔藓占 15%（严密贴合凹缝）；砖缝深褐色阴影轮廓清晰。"
+      }
+    },
+    {
+      "id": "REF-08",
+      "category": "closeup",
+      "categoryLabel": "近景材质特写",
+      "fileName": "ref_08_close_moss_rock_blend_pbr.png",
+      "vaultPath": "_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png",
+      "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/grand_scene_refs/ref_08_close_moss_rock_blend_pbr.png",
+      "sourceTitle": "Poly Haven CC0 — Aerial Grass Rock Material Render",
+      "sourceUrl": "https://cdn.polyhaven.com/asset_img/primary/aerial_grass_rock.png?width=1600",
+      "resolution": {
+        "width": 1600,
+        "height": 800,
+        "format": "png",
+        "sizeKB": 2589
+      },
+      "whatWeWant": "提取「岩石碎屑地表与绒状矮苔藓草被之间的有机羽化混色过渡（拒绝生硬贴片边界）」以及「哑光岩土混杂亮灰碎石的微观凹凸密度」。",
+      "visualFacts": {
+        "depthLayers": 1,
+        "scaleAnchors": "毫米至厘米级浅灰小碎石块与贴地微起伏定义地表微观粒子密度。",
+        "renderingStyle": "真实照片级 CC0 PBR 扫描材质。",
+        "materialsAndLighting": "均匀柔和自然天光产生细微颗粒自阴影；黄绿绒状矮苔藓占 60%，干燥粗粝灰褐岩土与亮灰碎石占 40%；整体哑光无镜面高光，过渡自然羽化。"
+      }
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "fileName": "cand_wide_botw_rpgfan.jpg",
+      "reason": "实为近景人物骑乘摩托车的动态摆拍，角色遮挡主体且缺少宏伟遗迹结构"
+    },
+    {
+      "fileName": "cand_wide_totk_ign.jpg",
+      "reason": "含重度 UI 弹窗（中央武器面板）及全套实机 HUD 遮挡视野，非宏伟景观视角"
+    },
+    {
+      "fileName": "cand_wide_totk_xtreme.webp",
+      "reason": "暗部与红黑灾厄粒子导致建筑结构细节大量糊成黑影，缺自然植被与明朗采光，可作反面排除参照"
+    },
+    {
+      "fileName": "cand_mid_katfl_beach.png",
+      "reason": "主体为沙滩浅滩与椰树木箱，缺少大型古代遗迹建筑体量参考"
+    },
+    {
+      "fileName": "cand_close_ph_brown_planks.png",
+      "reason": "木板表面过于洁净笔直，缺少风化破损与青苔侵占特征，不如 REF-07/08 契合古代遗迹"
+    }
+  ],
+  "status": "deprecated_replaced_by_10_original_tidebell_bible",
+  "deprecatedFlowProjectId": "ecd24147-e812-4a27-a6c0-4f5e71dd99cf",
+  "deprecatedAt": "2026-12-08T10:58:00+08:00",
+  "deprecatedReason": "Legacy refs_01~06 third-party screenshots excluded under Tidebell Sanctuary 100% original IP directive."
+}

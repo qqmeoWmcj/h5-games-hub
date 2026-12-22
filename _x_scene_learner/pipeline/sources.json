@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "timezone": "Asia/Shanghai",
+  "collection_policy": {
+    "primary_channel": "firecrawl_search_plus_x_oembed",
+    "oembed_endpoint": "https://publish.x.com/oembed",
+    "allow_supplementary_sites": true,
+    "supplementary_domains": [
+      "artstation.com",
+      "80.lv",
+      "gamesartist.co.uk",
+      "behance.net"
+    ],
+    "default_search_tbs": "qdr:m",
+    "incremental_search_tbs": "qdr:m",
+    "results_per_query": 6,
+    "max_queries_per_run": 1,
+    "max_deep_scrapes_per_run": 2,
+    "daily_credit_budget": 36,
+    "min_credit_safety_floor": 50,
+    "send_search_feedback_refund": true,
+    "oembed_timeout_sec": 12,
+    "firecrawl_timeout_sec": 45,
+    "compliance_rules": [
+      "不绕过 X 登录验证与反爬机制，仅抓取公开索引与官方公开 oEmbed 接口",
+      "不采集私密内容，不将他人整图直接当作游戏资产入库复用",
+      "遇到限流、超时或额度不足时显式记录并降级跳过，严禁编造数据补位"
+    ]
+  },
+  "seed_accounts": [
+    "@UnrealEngine",
+    "@threejs",
+    "@80Level",
+    "@FlippedNormals",
+    "@benhouston3d",
+    "@maxhayart",
+    "@godotengine",
+    "@Blender"
+  ],
+  "tracks": [
+    {
+      "id": "ancient_ruins_temples",
+      "label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "queries": [
+        "site:x.com -inurl:with_replies (\"environment art\" OR \"3d environment\") (ruins OR temple OR cathedral OR breakdown)",
+        "site:80.lv OR site:gamesartist.co.uk (ruins OR temple OR monumental) environment breakdown"
+      ]
+    },
+    {
+      "id": "scifi_megastructures",
+      "label": "科幻巨构与巨型都市（大作/硬表面）",
+      "queries": [
+        "site:x.com -inurl:with_replies (\"environment art\" OR \"ue5\" OR \"b3d\") (megastructure OR brutalist OR workflow OR lighting)",
+        "site:artstation.com OR site:80.lv (megastructure OR brutalist OR \"sci-fi\") environment breakdown"
+      ]
+    },
+    {
+      "id": "fantasy_floating_landscapes",
+      "label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "queries": [
+        "site:x.com -inurl:with_replies (\"environment art\" OR \"level design\" OR \"godot\") (landscape OR sanctuary OR volumetric OR fog)",
+        "site:80.lv OR site:gamesartist.co.uk (sanctuary OR landscape OR cliffs) environment lighting breakdown"
+      ]
+    },
+    {
+      "id": "stylized_indie_gems",
+      "label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "queries": [
+        "site:x.com -inurl:with_replies (\"threejs\" OR \"godot\" OR \"indiedev\") (lighting OR shader OR volumetric OR AAA)",
+        "site:x.com -inurl:with_replies (\"b3d\" OR \"madewithunity\" OR \"gamedev\") (stylized OR diorama OR \"environment art\")"
+      ]
+    },
+    {
+      "id": "universal_monumental_craft",
+      "label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "queries": [
+        "site:x.com -inurl:with_replies (\"environment art\" OR \"3d environment\") (\"trim sheet\" OR \"modular\" OR \"geometry nodes\" OR workflow)",
+        "site:x.com -inurl:with_replies (\"blender\" OR \"unrealengine\" OR \"threejs\") (addon OR plugin OR \"clustered lighting\" OR pipeline)"
+      ]
+    }
+  ],
+  "filter_rules": {
+    "min_relevance_score": 2,
+    "strong_positive_keywords": [
+      "environment art", "game environment", "3d environment", "level design",
+      "breakdown", "workflow", "lighting", "volumetric", "atmosphere", "fog",
+      "modular", "trim sheet", "shader", "pbr", "roughness", "material",
+      "megastructure", "monumental", "ruins", "temple", "cathedral", "sanctuary",
+      "floating island", "diorama", "stylized", "geometry nodes", "lumen", "nanite",
+      "threejs", "three.js", "webgl", "webgpu", "godot", "unreal", "ue5", "blender",
+      "unity", "c4d", "octane", "houdini", "blockout", "composition", "scale",
+      "宏伟", "尺度", "纵深", "场景拆解", "布光", "材质", "工作流", "白模", "体块"
+    ],
+    "craft_signal_keywords": [
+      "breakdown", "workflow", "tutorial", "how i", "process", "pipeline", "guide",
+      "tip", "tips", "step", "node", "shader", "lighting", "material", "trim sheet",
+      "modular", "blockout", "plugin", "addon", "tool", "course", "blog", "article",
+      "parameters", "technique", "volumetric", "clustered", "bake", "lod", "draco",
+      "拆解", "教程", "流程", "参数", "节点", "插件", "工具", "思路", "方法"
+    ],
+    "visual_showcase_keywords": [
+      "artwork", "render", "wip", "screenshot", "concept", "scene", "project",
+      "environment", "portfolio", "trailer", "showcase", "madewith", "b3d", "ue5"
+    ],
+    "hard_reject_keywords": [
+      "crypto", "nft", "airdrop", "giveaway", "casino", "betting",
+      "hiring now", "apply now", "we are hiring", "is hiring", "looking to hire", "promo code", "discount code",
+      "advice for all aspiring", "motivational", "unpopular opinion",
+      "sign up for free trial", "waitlist open", "ways to make money", "make money with"
+    ],
+    "ai_slop_warning_keywords": [
+      "glowing orb", "floating shards", "neon purple gradient", "prompt pack"
+    ]
+  },
+  "adaptive_tuning": {
+    "zero_new_streak_threshold": 3,
+    "low_hit_rate_threshold": 0.2,
+    "rolling_window_runs": 5
+  }
+}

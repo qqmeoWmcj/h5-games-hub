@@ -1,0 +1,75 @@
+{
+  "stage": "2_filter",
+  "run_id": "20261217_160953",
+  "processed_at": "2026-12-17T16:10:22+08:00",
+  "track_id": "scifi_megastructures",
+  "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+  "stats": {
+    "total_collected": 3,
+    "dedup_new_total": 1,
+    "accepted_knowledge": 1,
+    "accepted_visual_pool": 0,
+    "skipped_total": 2,
+    "hit_rate": 0.333
+  },
+  "skip_reason_counts": {
+    "duplicate_content_fingerprint": 1,
+    "irrelevant_to_game_scene": 1
+  },
+  "accepted_knowledge": [
+    {
+      "source_url": "https://www.artstation.com/artwork/AokZv5",
+      "domain": "www.artstation.com",
+      "is_x": false,
+      "x_status_id": null,
+      "author": "www.artstation.com",
+      "author_url": "",
+      "title": "ArtStation - From The Void - Beyond Extend Team Challenge",
+      "snippet": "Sci-Fi Station Realtime Environment; Ukrainian Castle Realtime Environment; Medieval Ruins Unreal Engine Environment; LIDAR automated realtime landscape ...",
+      "content_text": "Marketplace Spring Fling SaleShop Now\n\n- [ArtStation Logo](https://www.artstation.com/)\n\n  - [ArtStation Logo](https://www.artstation.com/)\n  - Explore\n\n\n    - [Gallery](https://www.artstation.com/)\n    - [Blogs](https://www.artstation.com/blogs)\n    - [Magazine](https://magazine.artstation.com/)\n\n  - Learn\n\n\n    - [Learning](https://www.artstation.com/learning)\n    - [Challenges](https://www.artstation.com/challenges)\n    - [Schools and Training Centers](https://www.artstation.com/schools)\n\n  - Shop\n\n\n    - [MarketplaceSale](https://www.artstation.com/marketplace/game-dev)\n    - [PrintsSale](https://www.artstation.com/prints)\n\n  - Find a Job\n\n\n    - [Job Listings](https://www.artstation.com/jobs/all)\n    - [Hiring Studios](https://www.artstation.com/jobs/studios)\n    - [Saved Jobs](https://www.artstation.com/users/sign_in)\n    - [Job Preferences](https://www.artstation.com/users/sign_in)\n    - [Job Resources](https://www.artstation.com/jobs/job_resources)\n\n  - Hire\n\n\n    - [Post a Job](https://www.artstation.com/hire)\n    - [Find an Artist](https://www.artstation.com/search/artists)\n    - [Find a Studio](https://www.artstation.com/studios)\n\n  - [Search](https://www.artstation.com/search \"Search\")\n  - [Cart](https://www.artstation.com/marketplace/cart \"Cart\")\n  - USD,\n\n\n\n\n\n    - USD\n    - CAD\n    - EUR\n    - GBP\n\n  - [Sign up](https://www.artstation.com/registration/signup)\n  - [Sign In](https://www.artstation.com/users/sign_in)\n  - - [About ArtStation](https://www.artstation.com/about)\n    - [About Company](https://www.artstation.com/about/company)\n    - [Help](https://help.artstation.com/)\n    - [Newsletter](https://mt.artstation.com/subscription/q8BISXhn)\n    - [Facebook](https://www.facebook.com/artstationhq)\n    - [Instagram](https://www.instagram.com/artstationhq)\n    - [Twitter](https://twitter.com/ArtStationHQ)\n    - [Terms of Service](https://www.artstation.com/tos)\n    - [Privacy Policy](https://www.artstation.com/privacy)\n    - [_info_ Impressum](https://www.epicgames.com/site/de/impressum?lang=de)\n\n[Cart](https://www.artstation.com/marketplace/cart)[Sign up](https://www.artstation.com/registration/signup)\n\n- Explore\n\n\n  - [Gallery](https://www.artstation.com/)\n  - [Blogs](https://www.artstation.com/blogs)\n  - [Magazine](https://magazine.artstation.com/)\n\n- Learn\n\n\n  - [Learning](https://www.artstation.com/learning)\n  - [Challenges](https://www.artstation.com/challenges)\n  - [Schools and Training Centers](https://www.artstation.com/schools)\n\n- Shop\n\n\n  - [MarketplaceSale](https://www.artstation.com/marketplace/game-dev)\n  - [PrintsSale](https://www.artstation.com/prints)\n\n- Find a Job\n\n\n  - [Job Listings](https://www.artstation.com/jobs/all)\n  - [Hiring Studios](https://www.artstation.com/jobs/studios)\n  - [Saved Jobs](https://www.artstation.com/users/sign_in)\n  - [Job Preferences](https://www.artstation.com/users/sign_in)\n  - [Job Resources](https://www.artstation.com/jobs/job_resources)\n\n- Hire\n\n\n  - [Post a Job](https://www.artstation.com/hire)\n  - [Find an Artist](https://www.artstation.com/search/artists)\n  - [Find a Studio](https://www.artstation.com/studios)\n\n- More\n\n\n  - [About ArtStation](https://www.artstation.com/about)\n",
+      "published_raw": null,
+      "external_links": [],
+      "image_urls": [
+        "https://cdn.artstation.com/assets/logo-monochrome.svg",
+        "https://cdn.artstation.com/assets/logo-epic-games.svg",
+        "https://cdn.artstation.com/assets/logo-monochrome.svg",
+        "https://cdn.artstation.com/assets/logo-epic-games.svg",
+        "https://cdna.artstation.com/p/users/avatars/013/217/384/medium/e0f3d43086181522b717d6adbf96ec85.jpg?1776342724",
+        "https://cdnb.artstation.com/p/assets/images/images/104/495/459/large/clement-beauvois-fromthevoid-hivemind-screenshot-05-9.jpg?1796147283",
+        "https://cdna.artstation.com/p/assets/images/images/104/501/604/large/clement-beauvois-art-dump-9.jpg?1796161570",
+        "https://cdnb.artstation.com/p/assets/images/images/104/515/609/large/clement-beauvois-bannertemplate.jpg?1796209664"
+      ],
+      "image_fingerprint": "1b6c6bea5ca6760cac340d35",
+      "content_fingerprint": "e8d41aeec3d08990d6172caa",
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "firecrawl_scrape_article",
+      "fetched_at": "2026-12-17T16:10:16+08:00",
+      "asset_type": "教程长帖",
+      "relevance_score": 2,
+      "positive_hits": [
+        "ruins",
+        "unreal"
+      ],
+      "craft_hits": [],
+      "ai_slop_warnings": [],
+      "route": "knowledge"
+    }
+  ],
+  "accepted_visual": [],
+  "skipped": [
+    {
+      "source_url": "https://www.artstation.com/artwork/5eKV01",
+      "author": "www.artstation.com",
+      "skip_reason": "duplicate_content_fingerprint",
+      "note": "作者与正文指纹重复"
+    },
+    {
+      "source_url": "https://www.artstation.com/artwork/dLQzeW",
+      "author": "www.artstation.com",
+      "skip_reason": "irrelevant_to_game_scene",
+      "note": "相关性得分不足(0/2)"
+    }
+  ]
+}

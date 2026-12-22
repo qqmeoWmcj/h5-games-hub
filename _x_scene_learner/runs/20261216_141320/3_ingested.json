@@ -1,0 +1,116 @@
+{
+  "stage": "3_ingest",
+  "run_id": "20261216_141320",
+  "ingested_at": "2026-12-16T14:13:39+08:00",
+  "new_knowledge_count": 1,
+  "new_visual_count": 0,
+  "duplicate_blocked_at_ingest": 0,
+  "total_knowledge_entries": 17,
+  "total_visual_items": 0,
+  "new_entries": [
+    {
+      "entry_id": "KB-527F1A78",
+      "source_url": "https://gamesartist.co.uk/cliffside-beach",
+      "author": "gamesartist.co.uk",
+      "fetched_at": "2026-12-16T14:13:39+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+      "keywords": [
+        "environment art",
+        "3d environment",
+        "breakdown",
+        "lighting",
+        "fog",
+        "shader",
+        "material",
+        "stylized",
+        "unity",
+        "blockout",
+        "composition",
+        "course"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unity",
+          "key": "unity_KB-527F1A78",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-527F1A78",
+            "track": "fantasy_floating_landscapes",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+            "keywords": [
+              "environment art",
+              "3d environment",
+              "breakdown",
+              "lighting",
+              "fog",
+              "shader"
+            ],
+            "source_url": "https://gamesartist.co.uk/cliffside-beach",
+            "author": "gamesartist.co.uk"
+          },
+          "rationale": "来自 gamesartist.co.uk 的 工具与插件线索，可复用到 unity 管线",
+          "source_url": "https://gamesartist.co.uk/cliffside-beach",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-527F1A78"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-527F1A78",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-527F1A78",
+            "engines": [
+              "unity"
+            ],
+            "summary": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+            "source_url": "https://gamesartist.co.uk/cliffside-beach",
+            "author": "gamesartist.co.uk"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://gamesartist.co.uk/cliffside-beach",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-527F1A78"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_fantasy_floating_landscapes",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+          "source_url": "https://gamesartist.co.uk/cliffside-beach",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-527F1A78"
+        },
+        {
+          "section": "candidate_parameters",
+          "subsection": null,
+          "key": "structure_fantasy_floating_landscapes",
+          "op": "set_key",
+          "value": "优先白模体块与人类尺度参照物定纵深，复用模块化套件与 Trim Sheet 降绘制开销",
+          "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+          "source_url": "https://gamesartist.co.uk/cliffside-beach",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-527F1A78"
+        }
+      ],
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "engines": [
+        "unity"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "6c0850fbbbda50ebfa726c0b",
+      "image_fingerprint": "6ca80481f7c17f5f6ee5af62",
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_141320"
+    }
+  ],
+  "new_visuals": []
+}

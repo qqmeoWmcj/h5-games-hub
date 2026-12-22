@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" aria-label="Desktop 16:9 (1920×1080) · 高价值箱 1/3 预警态（继续搜刮）">
+  <defs>
+    <style>
+      .ui-font { font-family: "Noto Sans SC", "Inter", "PingFang SC", sans-serif; }
+      .mono-font { font-family: "Inter", "JetBrains Mono", monospace; }
+    </style>
+  </defs>
+
+  <!-- ==================== 1. BRIGHT 2.5D WORLD STAGE (SCHEMATIC VECTOR) ==================== -->
+  <g id="world-stage" aria-label="明亮低矮 2.5D 异常区白盒战场">
+    <rect id="world-floor" x="0" y="0" width="1920" height="1080" fill="#E9E5F5"/>
+    <g id="world-floor-grid" opacity="0.72">
+      <line x1="0" y1="0" x2="0" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="120" y1="0" x2="120" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="240" y1="0" x2="240" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="360" y1="0" x2="360" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="480" y1="0" x2="480" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="600" y1="0" x2="600" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="720" y1="0" x2="720" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="840" y1="0" x2="840" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="960" y1="0" x2="960" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="1080" y1="0" x2="1080" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="1200" y1="0" x2="1200" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="1320" y1="0" x2="1320" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="1440" y1="0" x2="1440" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="1560" y1="0" x2="1560" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="1680" y1="0" x2="1680" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="1800" y1="0" x2="1800" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="1920" y1="0" x2="1920" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/><line x1="0" y1="0" x2="1920" y2="0" stroke="#CFC8E6" stroke-width="1.5"/><line x1="0" y1="120" x2="1920" y2="120" stroke="#CFC8E6" stroke-width="1.5"/><line x1="0" y1="240" x2="1920" y2="240" stroke="#CFC8E6" stroke-width="1.5"/><line x1="0" y1="360" x2="1920" y2="360" stroke="#CFC8E6" stroke-width="1.5"/><line x1="0" y1="480" x2="1920" y2="480" stroke="#CFC8E6" stroke-width="1.5"/><line x1="0" y1="600" x2="1920" y2="600" stroke="#CFC8E6" stroke-width="1.5"/><line x1="0" y1="720" x2="1920" y2="720" stroke="#CFC8E6" stroke-width="1.5"/><line x1="0" y1="840" x2="1920" y2="840" stroke="#CFC8E6" stroke-width="1.5"/><line x1="0" y1="960" x2="1920" y2="960" stroke="#CFC8E6" stroke-width="1.5"/><line x1="0" y1="1080" x2="1920" y2="1080" stroke="#CFC8E6" stroke-width="1.5"/>
+    </g>
+
+    <!-- Muted purple perimeter contrast strip -->
+    <rect x="0" y="0" width="1920" height="14" fill="#2E2D42" opacity="0.35"/>
+    <rect x="0" y="1066" width="1920" height="14" fill="#2E2D42" opacity="0.35"/>
+
+    <!-- Low collidable cover blocks (height low, clear cast shadow in muted purple) -->
+    <g id="world-low-covers" aria-label="低矮碰撞掩体与地标">
+      <!-- Landmark: Tilted 404 Error Monument (upper center-left, clear of chest bar) -->
+      <polygon points="520,364 720,334 738,426 538,456" fill="#2E2D42" opacity="0.22"/>
+      <g transform="translate(625, 366) rotate(-6)">
+        <rect x="-92" y="-58" width="184" height="106" rx="14" fill="#FFFAE8" stroke="#2B2118" stroke-width="3.5"/>
+        <rect x="-92" y="-58" width="184" height="28" rx="10" fill="#FF3B7F" stroke="#2B2118" stroke-width="3"/>
+        <text x="0" y="16" text-anchor="middle" class="mono-font" font-size="34" font-weight="900" fill="#2B2118">404</text>
+        <text x="0" y="38" text-anchor="middle" class="ui-font" font-size="13" font-weight="800" fill="#5E5675">报错弹窗广场地标</text>
+      </g>
+
+      <!-- Low Cover Block A -->
+      <rect x="570" y="658" width="146" height="44" rx="10" fill="#2E2D42" opacity="0.20"/>
+      <rect x="560" y="644" width="146" height="44" rx="10" fill="#71698F" stroke="#2B2118" stroke-width="3"/>
+      <rect x="560" y="644" width="146" height="14" rx="6" fill="#9A91BA" stroke="#2B2118" stroke-width="2"/>
+
+      <!-- Active Extraction Gate (upper right lane) -->
+      <g id="world-active-exit" transform="translate(1380, 349)" aria-label="单激活青光撤离门">
+        <ellipse cx="0" cy="46" rx="88" ry="30" fill="#00E5FF" fill-opacity="0.18" stroke="#00E5FF" stroke-width="3.5" stroke-dasharray="10 6"/>
+        <ellipse cx="0" cy="46" rx="52" ry="18" fill="#00E5FF" fill-opacity="0.24" stroke="#00E5FF" stroke-width="2.5"/>
+        <rect x="-44" y="-36" width="88" height="78" rx="16" fill="#00E5FF" fill-opacity="0.25" stroke="#00E5FF" stroke-width="4"/>
+        <rect x="-36" y="-56" width="72" height="26" rx="8" fill="#2E2D42" stroke="#2B2118" stroke-width="2.5"/>
+        <text x="0" y="-38" text-anchor="middle" class="ui-font" font-size="13" font-weight="900" fill="#00E5FF">撤离门</text>
+      </g>
+    </g>
+
+    <!-- Loot Noise Ring around active chest -->
+    <g id="world-noise-ring" aria-label="搜刮噪声影响范围圈">
+      <ellipse cx="1040" cy="572" rx="290" ry="148" fill="#FF3B7F" fill-opacity="0.08" stroke="#FF3B7F" stroke-width="2.5" stroke-dasharray="12 8"/>
+      <text x="1040" y="742" text-anchor="middle" class="ui-font" font-size="13" font-weight="800" fill="#FF3B7F">高分贝告警脉冲（覆盖 16m · 触发 1 波来袭）</text>
+    </g>
+
+    
+    <g id="world-wave-telegraph" aria-label="地面 1.0 秒刷怪预警红圈">
+      <ellipse cx="1290" cy="459" rx="64" ry="32" fill="#FF3B7F" fill-opacity="0.18" stroke="#FF3B7F" stroke-width="3.5" stroke-dasharray="10 6"/>
+      <text x="1290" y="465" text-anchor="middle" class="ui-font" font-size="15" font-weight="900" fill="#FF3B7F">! 1.0s 来袭点 A</text>
+      <ellipse cx="1330" cy="626" rx="56" ry="28" fill="#FF3B7F" fill-opacity="0.18" stroke="#FF3B7F" stroke-width="3.5" stroke-dasharray="10 6"/>
+      <text x="1330" y="632" text-anchor="middle" class="ui-font" font-size="14" font-weight="900" fill="#FF3B7F">! 来袭点 B</text>
+    </g>
+
+    <!-- Active Loot Chest -->
+    <g id="world-active-chest" aria-label="高价值保险箱 · 4.0s" transform="translate(1040, 554)">
+      <ellipse cx="0" cy="36" rx="46" ry="15" fill="#2E2D42" opacity="0.22"/>
+      <rect x="-36" y="-20" width="72" height="54" rx="12" fill="#FFD166" stroke="#2B2118" stroke-width="3.5"/>
+      <rect x="-38" y="-26" width="76" height="18" rx="8" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+      <rect x="-8" y="-6" width="16" height="20" rx="4" fill="#2B2118"/>
+      <circle cx="0" cy="4" r="3.5" fill="#00E5FF"/>
+      <text x="0" y="64" text-anchor="middle" class="ui-font" font-size="14" font-weight="900" fill="#2B2118">高价值保险箱 · 4.0s</text>
+    </g>
+
+    <!-- Patrol Enemy silhouette (angular magenta popup block, distinct from pear Naiwa) -->
+    <g id="world-enemy-patrol" aria-label="巡逻异常体剪影" transform="translate(1180, 710)">
+      <ellipse cx="0" cy="34" rx="30" ry="10" fill="#2E2D42" opacity="0.22"/>
+      <rect x="-26" y="-22" width="52" height="52" rx="8" fill="#FF3B7F" stroke="#2B2118" stroke-width="3"/>
+      <rect x="-16" y="-6" width="11" height="8" rx="2" fill="#FFFAE8"/>
+      <rect x="5" y="-6" width="11" height="8" rx="2" fill="#FFFAE8"/>
+      <rect x="-12" y="-4" width="4" height="4" fill="#2B2118"/>
+      <rect x="9" y="-4" width="4" height="4" fill="#2B2118"/>
+      <rect x="-24" y="-36" width="48" height="7" rx="3.5" fill="#2B2118"/>
+      <rect x="-22" y="-34.5" width="38" height="4" rx="2" fill="#FF3B7F"/>
+    </g>
+
+    
+    <g id="world-naiwa-character" aria-label="场景中奶蛙主角（零眼白无颈梨形）" transform="translate(932,572) scale(1.05)">
+      <ellipse cx="0" cy="48" rx="34" ry="12" fill="#2E2D42" opacity="0.24"/>
+      <!-- Short legs & dark webbed feet -->
+      <path d="M -18 24 L -22 44 L -32 47 L -14 48 L -10 26 Z" fill="#FFB608" stroke="#2B2118" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M -22 40 L -32 47 L -14 48 L -14 40 Z" fill="#63533C"/>
+      <path d="M 16 24 L 20 44 L 30 47 L 12 48 L 8 26 Z" fill="#FFB608" stroke="#2B2118" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M 18 40 L 30 47 L 12 48 L 12 40 Z" fill="#63533C"/>
+      <!-- Arms reaching slightly forward -->
+      <path d="M -22 -4 C -36 4, -36 20, -28 28 C -23 30, -18 24, -18 14 Z" fill="#FFB608" stroke="#2B2118" stroke-width="2.5"/>
+      <ellipse cx="-27" cy="24" rx="5.5" ry="6" fill="#5A4B37"/>
+      <path d="M 22 -4 C 38 2, 42 14, 34 22 C 28 24, 22 18, 20 10 Z" fill="#FFB608" stroke="#2B2118" stroke-width="2.5"/>
+      <ellipse cx="33" cy="19" rx="5.5" ry="6" fill="#5A4B37"/>
+      <!-- Seamless pear torso+head -->
+      <path d="M 0 -46 C 16 -46, 18 -26, 28 -4 C 35 12, 28 32, 0 32 C -28 32, -35 12, -28 -4 C -18 -26, -16 -46, 0 -46 Z"
+            fill="#FFB608" stroke="#2B2118" stroke-width="3"/>
+      <!-- Cream belly -->
+      <ellipse cx="0" cy="6" rx="19" ry="16" fill="#F3E2C6"/>
+      <!-- Eyes: green iris + pure black pupil, ZERO white sclera -->
+      <circle cx="-9" cy="-32" r="5.2" fill="#1BC173" stroke="#2B2118" stroke-width="1.5"/>
+      <circle cx="-8.5" cy="-32" r="2.6" fill="#000000"/>
+      <circle cx="9" cy="-32" r="5.2" fill="#1BC173" stroke="#2B2118" stroke-width="1.5"/>
+      <circle cx="9.5" cy="-32" r="2.6" fill="#000000"/>
+      <line x1="-6" y1="-22" x2="6" y2="-22" stroke="#2B2118" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Floating cyan megaphone emitter beside right hand -->
+      <g id="floating-weapon-emitter" transform="translate(50, 8)">
+        <polygon points="-8,-6 10,-12 10,12 -8,6" fill="#00E5FF" stroke="#2B2118" stroke-width="2.2" stroke-linejoin="round"/>
+        <circle cx="15" cy="0" r="3.5" fill="#2EE6A6"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== 2. SAFE-AREA & >=75% FIELD GUIDES ==================== -->
+  <g id="safe-area-guides" aria-label="安全区与 75% 中央视野标注层">
+    
+    <rect id="safe-area-frame" x="48" y="34" width="1824" height="1010" rx="18" fill="none" stroke="#8976D8" stroke-width="2" stroke-dasharray="10 8" opacity="0.55"/>
+    <rect id="central-vision-guide" x="298" y="230" width="1284" height="778" rx="16" fill="none" stroke="#1BC173" stroke-width="2" stroke-dasharray="8 6" opacity="0.52"/>
+    <rect x="310" y="240" width="252" height="28" rx="14" fill="#FFFAE8" fill-opacity="0.92" stroke="#1BC173" stroke-width="1.8"/>
+    <text id="central-vision-label" x="436" y="259" text-anchor="middle" class="ui-font" font-size="13" font-weight="800" fill="#2B2118">中央无遮挡战场视野 ≈ 78% (≥75%)</text>
+  </g>
+
+  <!-- ==================== 3. WORLD-SPACE YELLOW LOOT PROGRESS BAR ==================== -->
+  <g id="loot-progress" aria-label="箱顶世界空间黄色搜刮进度条">
+    <rect id="loot-bar-card-shadow" x="870" y="390" width="340" height="92" rx="14" fill="#2B2118"/>
+    <rect id="loot-bar-card" x="870" y="386" width="340" height="92" rx="14" fill="#FFFAE8" stroke="#FF3B7F" stroke-width="3"/>
+    <text id="loot-bar-title" x="1040" y="409" text-anchor="middle" class="ui-font" font-size="14" font-weight="900" fill="#2B2118">高价值箱 1.9 / 4.0s · 继续搜刮</text>
+    <!-- Yellow progress track -->
+    <rect id="loot-bar-track" x="886" y="420" width="308" height="26" rx="13" fill="#F2EBD9" stroke="#2B2118" stroke-width="2.5"/>
+    <rect id="loot-bar-fill" x="890" y="424" width="144" height="18" rx="9" fill="#FFB608"/>
+    <!-- 1/3 Alert Trigger Threshold Notch (High-Value Chest only) -->
+    <line id="loot-third-tick" x1="989" y1="418" x2="989" y2="448" stroke="#FF3B7F" stroke-width="3"/><text x="1040" y="465" text-anchor="middle" class="ui-font" font-size="12" font-weight="900" fill="#FF3B7F">已过 1/3 预警线 · 读条继续（受击/离圈/松手归零）</text>
+  </g>
+
+  <!-- ==================== 4. TOP COMPACT HUD BAR ==================== -->
+  <g id="top-hud" aria-label="顶部紧凑状态栏（血量、倒计时警戒、6格背包、雷达）">
+    <!-- Top-Left: HP + Naiwa Portrait -->
+    <g id="hud-health-card" aria-label="血量与奶蛙头像卡">
+      <rect x="48" y="39" width="372" height="112" rx="22" fill="#2B2118"/>
+      <rect x="48" y="34" width="372" height="112" rx="22" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+      
+    <g id="naiwa-portrait-vector" aria-label="奶蛙头像（零眼白梨形规范）">
+      <circle cx="102" cy="90" r="38" fill="#FFF0C4" stroke="#FF3B7F" stroke-width="4"/>
+      <!-- Seamless pear body (no neck) -->
+      <path d="M 102.0 60.4
+               C 114.7 60.4, 116.8 75.2, 125.2 94.2
+               C 129.4 106.9, 123.1 121.7, 102.0 122.7
+               C 80.9 121.7, 74.6 106.9, 78.8 94.2
+               C 87.2 75.2, 89.3 60.4, 102.0 60.4 Z"
+            fill="#FFB608" stroke="#2B2118" stroke-width="2.7"/>
+      <!-- Soft cream belly -->
+      <ellipse cx="102.0" cy="101.6" rx="14.8" ry="12.7" fill="#F3E2C6"/>
+      <!-- Green irises + pure black pupils (ZERO white sclera) -->
+      <circle cx="94.1" cy="70.5" r="4.5" fill="#1BC173" stroke="#2B2118" stroke-width="1.3"/>
+      <circle cx="94.3" cy="70.5" r="2.2" fill="#000000"/>
+      <circle cx="109.9" cy="70.5" r="4.5" fill="#1BC173" stroke="#2B2118" stroke-width="1.3"/>
+      <circle cx="110.1" cy="70.5" r="2.2" fill="#000000"/>
+      <path d="M 95.7 79.4 Q 102.0 75.2 108.3 79.4" fill="none" stroke="#2B2118" stroke-width="2.7" stroke-linecap="round"/>
+    </g>
+      <text id="hp-name" x="156" y="70" class="ui-font" font-size="19" font-weight="900" fill="#2B2118">奶蛙</text>
+      <text id="hp-status" x="206" y="70" class="ui-font" font-size="14" font-weight="700" fill="#FF3B7F">高压接敌中</text>
+      <text id="hp-numbers" x="400" y="71" text-anchor="end" class="mono-font" font-size="18" font-weight="900" fill="#2B2118">76 / 100</text>
+      <rect x="156" y="86" width="244" height="22" rx="11" fill="#F2EBD9" stroke="#2B2118" stroke-width="2.5"/>
+      <rect id="hp-fill" x="159" y="89" width="180" height="16" rx="8" fill="#FFB608"/>
+      <text x="156" y="130" class="ui-font" font-size="12" font-weight="700" fill="#5E5675">异常区 / 报错弹窗局部路线</text>
+    </g>
+
+    <!-- Top-Center: Countdown + Persistent Alert Meter -->
+    <g id="hud-timer-card" aria-label="撤离倒计时与警戒档位卡">
+      <rect x="790" y="39" width="340" height="112" rx="22" fill="#2B2118"/>
+      <rect x="790" y="34" width="340" height="112" rx="22" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+      <text id="timer-value" x="960" y="82" text-anchor="middle" class="mono-font" font-size="40" font-weight="900" fill="#2B2118">01:48</text>
+      <text id="alert-label" x="812" y="110" class="ui-font" font-size="13" font-weight="900" fill="#FF3B7F">警戒 高 (0.68)</text>
+      <text x="1108" y="110" text-anchor="end" class="ui-font" font-size="12" font-weight="700" fill="#5E5675">0.65 触发撤离拦截</text>
+      <rect x="812" y="118" width="296" height="14" rx="7" fill="#F2EBD9" stroke="#2B2118" stroke-width="2"/>
+      <rect id="alert-fill" x="814" y="120" width="198" height="10" rx="5" fill="#FF3B7F"/>
+      <!-- 0.65 threshold tick -->
+      <line x1="1003" y1="115" x2="1003" y2="135" stroke="#2B2118" stroke-width="2.5"/>
+    </g>
+
+    <!-- Top-Right: 6-Slot Backpack + Value -->
+    <g id="hud-bag-card" aria-label="6 格背包与估值卡">
+      <rect x="1536" y="39" width="336" height="112" rx="22" fill="#2B2118"/>
+      <rect x="1536" y="34" width="336" height="112" rx="22" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+      <text id="bag-title" x="1556" y="70" class="ui-font" font-size="16" font-weight="900" fill="#2B2118">背包 3 / 6</text>
+      <text id="bag-value" x="1852" y="72" text-anchor="end" class="mono-font" font-size="22" font-weight="900" fill="#8976D8">¥ 1,660</text>
+      <rect id="bag-slot-1" x="1554" y="96" width="42" height="38" rx="10" fill="#FFD166" stroke="#2B2118" stroke-width="2"/><text x="1575" y="123" text-anchor="middle" class="ui-font" font-size="18" font-weight="900" fill="#2B2118">⌘</text><rect id="bag-slot-2" x="1604" y="96" width="42" height="38" rx="10" fill="#2EE6A6" stroke="#2B2118" stroke-width="2"/><text x="1625" y="123" text-anchor="middle" class="ui-font" font-size="18" font-weight="900" fill="#2B2118">◈</text><rect id="bag-slot-3" x="1654" y="96" width="42" height="38" rx="10" fill="#2EE6A6" stroke="#2B2118" stroke-width="2"/><text x="1675" y="123" text-anchor="middle" class="ui-font" font-size="18" font-weight="900" fill="#2B2118">▣</text><rect id="bag-slot-4" x="1704" y="96" width="42" height="38" rx="10" fill="#F2EBD9" stroke="#71698F" stroke-width="2" stroke-dasharray="4 3"/><rect id="bag-slot-5" x="1754" y="96" width="42" height="38" rx="10" fill="#F2EBD9" stroke="#71698F" stroke-width="2" stroke-dasharray="4 3"/><rect id="bag-slot-6" x="1804" y="96" width="42" height="38" rx="10" fill="#F2EBD9" stroke="#71698F" stroke-width="2" stroke-dasharray="4 3"/>
+    </g>
+
+    <!-- Pause Button + Mini Radar (tucked right edge, never entering center) -->
+    <g id="hud-pause-btn" aria-label="暂停按钮">
+      <circle cx="1680" cy="202" r="28" fill="#2B2118"/>
+      <circle cx="1680" cy="198" r="28" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+      <rect x="1671" y="187" width="6" height="22" rx="3" fill="#2B2118"/>
+      <rect x="1683" y="187" width="6" height="22" rx="3" fill="#2B2118"/>
+    </g>
+
+    <g id="hud-radar-card" aria-label="撤离门方向迷你雷达">
+      <circle cx="1794" cy="236" r="66" fill="#2E2D42" fill-opacity="0.88" stroke="#FFFAE8" stroke-width="3"/>
+      <circle cx="1794" cy="236" r="38" fill="none" stroke="#FFFAE8" stroke-opacity="0.28" stroke-width="1.5"/>
+      <line x1="1794" y1="176" x2="1794" y2="296" stroke="#FFFAE8" stroke-opacity="0.22" stroke-width="1.5"/>
+      <line x1="1734" y1="236" x2="1854" y2="236" stroke="#FFFAE8" stroke-opacity="0.22" stroke-width="1.5"/>
+      <circle cx="1794" cy="236" r="6" fill="#FFB608" stroke="#2B2118" stroke-width="1.5"/>
+      <circle cx="1828" cy="204" r="7.5" fill="#00E5FF" stroke="#2B2118" stroke-width="1.5"/>
+      <circle cx="1816" cy="250" r="5.5" fill="#FF3B7F"/>
+      <text x="1794" y="324" text-anchor="middle" class="ui-font" font-size="13" font-weight="900" fill="#2B2118">撤离门 ↗</text>
+    </g>
+  </g>
+
+  
+  <g id="alert-banner" aria-label="折叠式敌波来袭预警条（仅预警或来袭时显示）">
+    <rect id="alert-banner-shadow" x="732" y="165" width="456" height="52" rx="16" fill="#2B2118"/>
+    <rect id="alert-banner-bg" x="732" y="160" width="456" height="52" rx="16" fill="#FF3B7F" stroke="#2B2118" stroke-width="3"/>
+    <rect x="746" y="171" width="54" height="30" rx="10" fill="#FFFAE8" stroke="#2B2118" stroke-width="2"/>
+    <text id="alert-banner-badge" x="773" y="191" text-anchor="middle" class="ui-font" font-size="14" font-weight="900" fill="#FF3B7F">预警</text>
+    <text id="alert-banner-title" x="814" y="184" class="ui-font" font-size="16" font-weight="900" fill="#FFFFFF">高价值箱告警 · 1.0s 后 2–3 只异常体来袭</text>
+    <text id="alert-banner-sub" x="814" y="203" class="ui-font" font-size="12" font-weight="700" fill="#FFE4EE">预警不中断读条 · 受击 / 离圈 / 松手才归零（每箱仅召 1 波）</text>
+  </g>
+  
+  <g id="edge-wave-warning" aria-label="右侧边缘来袭方向警示">
+    <rect x="1704" y="520" width="156" height="44" rx="22" fill="#FF3B7F" stroke="#2B2118" stroke-width="2.5"/>
+    <text x="1782" y="547" text-anchor="middle" class="ui-font" font-size="15" font-weight="900" fill="#FFFFFF">⚠ 敌波来袭 →</text>
+  </g>
+
+  <!-- ==================== 5. BOTTOM-LEFT VIRTUAL JOYSTICK ==================== -->
+  <g id="left-stick" aria-label="左下虚拟摇杆">
+    <circle cx="176" cy="900" r="104" fill="#2E2D42" fill-opacity="0.28" stroke="#2B2118" stroke-width="3"/>
+    <circle cx="176" cy="900" r="82" fill="none" stroke="#FFFAE8" stroke-width="2" stroke-dasharray="6 5"/>
+    <circle cx="198" cy="886" r="38" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+    <text id="joy-label" x="176" y="1028" text-anchor="middle" class="ui-font" font-size="14" font-weight="900" fill="#2B2118">移动摇杆 / 桌面 WASD</text>
+  </g>
+
+  <!-- ==================== 6. THREE-WEAPON SWITCHER (BESIDE FIRE, NOT BOTTOM-CENTER) ==================== -->
+  <g id="weapon-switcher" aria-label="三武器直切胶囊（靠近开火区，不占底部中央）">
+    <rect x="1580" y="729" width="284" height="104" rx="18" fill="#2B2118"/>
+    <rect x="1580" y="724" width="284" height="104" rx="18" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+    <text id="weapon-switcher-head" x="1594" y="747" class="ui-font" font-size="13" font-weight="900" fill="#2B2118">武器切换（自动锁向）</text>
+    <text x="1850" y="747" text-anchor="end" class="mono-font" font-size="12" font-weight="800" fill="#8976D8">1/2/3 · Q</text>
+    
+        <g id="weapon-slot-1" aria-label="武器槽 1：点射喇叭" opacity="0.82">
+          <rect x="1590" y="758" width="82" height="60" rx="12" fill="#F2EBD9" stroke="#2B2118" stroke-width="1.8"/>
+          <rect x="1596" y="764" width="18" height="18" rx="5" fill="#FFFAE8" stroke="#2B2118" stroke-width="1.5"/>
+          <text x="1605" y="777" text-anchor="middle" class="mono-font" font-size="11" font-weight="800" fill="#2B2118">1</text>
+          <text x="1631" y="798" text-anchor="middle" class="ui-font" font-size="12" font-weight="900" fill="#2B2118">点射喇叭</text>
+          <text x="1631" y="812" text-anchor="middle" class="ui-font" font-size="10" font-weight="700" fill="#5E5675">快射·直线</text>
+        </g>
+        <g id="weapon-slot-2" aria-label="武器槽 2：波波散射" opacity="0.82">
+          <rect x="1678" y="758" width="82" height="60" rx="12" fill="#F2EBD9" stroke="#2B2118" stroke-width="1.8"/>
+          <rect x="1684" y="764" width="18" height="18" rx="5" fill="#FFFAE8" stroke="#2B2118" stroke-width="1.5"/>
+          <text x="1693" y="777" text-anchor="middle" class="mono-font" font-size="11" font-weight="800" fill="#2B2118">2</text>
+          <text x="1719" y="798" text-anchor="middle" class="ui-font" font-size="12" font-weight="900" fill="#2B2118">波波散射</text>
+          <text x="1719" y="812" text-anchor="middle" class="ui-font" font-size="10" font-weight="700" fill="#5E5675">近距·5弹</text>
+        </g>
+        <g id="weapon-slot-3" aria-label="武器槽 3：404震荡炮" opacity="1">
+          <rect x="1766" y="758" width="82" height="60" rx="12" fill="#00E5FF" stroke="#2B2118" stroke-width="3"/>
+          <rect x="1772" y="764" width="18" height="18" rx="5" fill="#FFFAE8" stroke="#2B2118" stroke-width="1.5"/>
+          <text x="1781" y="777" text-anchor="middle" class="mono-font" font-size="11" font-weight="800" fill="#2B2118">3</text>
+          <text x="1807" y="798" text-anchor="middle" class="ui-font" font-size="12" font-weight="900" fill="#2B2118">404震荡炮</text>
+          <text x="1807" y="812" text-anchor="middle" class="ui-font" font-size="10" font-weight="700" fill="#2B2118">穿透·范围</text>
+        </g>
+  </g>
+
+  <!-- ==================== 7. BOTTOM-RIGHT ACTION CLUSTER ==================== -->
+  <g id="action-buttons" aria-label="右下拇指操作区（开火、闪身、同步进度互动键）">
+    <!-- Context Interact Button with synced yellow charge fill -->
+    <g id="interact-button" aria-label="情境搜刮交互按钮（同步黄色进度底纹）">
+      <rect x="1282" y="951" width="236" height="74" rx="20" fill="#2B2118"/>
+      <rect x="1282" y="946" width="236" height="74" rx="20" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+      <!-- Synced progress fill -->
+      <rect id="interact-charge-fill" x="1285" y="949" width="110" height="68" rx="17" fill="#FFB608" opacity="0.88"/>
+      <rect x="1296" y="964" width="38" height="38" rx="10" fill="#FFFAE8" stroke="#2B2118" stroke-width="2.5"/>
+      <text x="1315" y="990" text-anchor="middle" class="mono-font" font-size="18" font-weight="900" fill="#2B2118">E</text>
+      <text id="interact-label" x="1346" y="981" class="ui-font" font-size="18" font-weight="900" fill="#2B2118">按住搜刮 (48%)</text>
+      <text id="interact-hint" x="1346" y="1002" class="ui-font" font-size="12" font-weight="800" fill="#2B2118">高价值箱 · 预警继续中</text>
+    </g>
+
+    <!-- Dash Button -->
+    <g id="dash-button" aria-label="闪身按钮">
+      <circle cx="1598" cy="975" r="58" fill="#2B2118"/>
+      <circle cx="1598" cy="970" r="58" fill="#00E5FF" stroke="#2B2118" stroke-width="3"/>
+      <text x="1598" y="973" text-anchor="middle" class="ui-font" font-size="22" font-weight="900" fill="#2B2118">闪身</text>
+      <text x="1598" y="996" text-anchor="middle" class="mono-font" font-size="12" font-weight="800" fill="#2B2118">CD 1.45s</text>
+    </g>
+
+    <!-- Primary Fire Button -->
+    <g id="fire-button" aria-label="主开火按钮">
+      <circle cx="1770" cy="950" r="88" fill="#2B2118"/>
+      <circle cx="1770" cy="944" r="88" fill="#FF3B7F" stroke="#2B2118" stroke-width="3.5"/>
+      <circle cx="1770" cy="944" r="78" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3"/>
+      <text x="1770" y="950" text-anchor="middle" class="ui-font" font-size="30" font-weight="900" fill="#FFFFFF">开火</text>
+      <text x="1770" y="978" text-anchor="middle" class="ui-font" font-size="14" font-weight="800" fill="#FFE8F0">自动锁向 · J</text>
+    </g>
+  </g>
+
+  <!-- ==================== 8. MINIMAL DESIGN SPEC TAG (UPPER-LEFT MARGIN, ZERO BOTTOM-CENTER CLUTTER) ==================== -->
+  <g id="spec-annotations" aria-label="画板规格角标">
+    <rect x="48" y="162" width="540" height="30" rx="15" fill="#FFFAE8" fill-opacity="0.94" stroke="#2B2118" stroke-width="2"/>
+    <text id="spec-banner-text" x="64" y="182" class="ui-font" font-size="12" font-weight="800" fill="#2B2118">Desktop 16:9 (1920×1080) · 高价值箱 1/3 预警态（继续搜刮） ｜ 纯矢量分层</text>
+  </g>
+</svg>

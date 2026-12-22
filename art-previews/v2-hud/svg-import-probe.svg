@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" aria-label="SVG 导入 Figma 探针小样">
+  <defs>
+    <style>
+      .ui-font { font-family: "Noto Sans SC", "Inter", "PingFang SC", sans-serif; }
+    </style>
+  </defs>
+
+  <g id="probe-backdrop" aria-label="探针底板">
+    <rect id="probe-bg" x="0" y="0" width="640" height="320" rx="24" fill="#FFFAE8" stroke="#2B2118" stroke-width="4"/>
+    <text id="probe-title" x="32" y="54" class="ui-font" font-size="24" font-weight="900" fill="#2B2118">V2 HUD · SVG 导入 Figma 验证探针</text>
+    <text id="probe-subtitle" x="32" y="84" class="ui-font" font-size="14" font-weight="500" fill="#5E5675">导入后请核对：1) 分组结构是否完整  2) 下方文案是否为可编辑 Figma Text 节点</text>
+  </g>
+
+  <g id="probe-controls" aria-label="探针控件组">
+    <g id="probe-primary-button" aria-label="矩形主按钮">
+      <rect id="btn-shadow" x="32" y="130" width="248" height="68" rx="20" fill="#2B2118"/>
+      <rect id="btn-surface" x="32" y="124" width="248" height="68" rx="20" fill="#FFB608" stroke="#2B2118" stroke-width="3"/>
+      <text id="btn-label" x="156" y="166" text-anchor="middle" class="ui-font" font-size="22" font-weight="900" fill="#2B2118">开始搜刮 · 2.2s</text>
+    </g>
+
+    <g id="probe-circle-icon" aria-label="圆形操作图标">
+      <circle id="icon-shadow" cx="364" cy="164" r="40" fill="#2B2118"/>
+      <circle id="icon-ring" cx="364" cy="158" r="40" fill="#00E5FF" stroke="#2B2118" stroke-width="3"/>
+      <path id="icon-arrow" d="M 348 164 L 376 146 M 362 145 L 377 146 L 374 161" fill="none" stroke="#2B2118" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="icon-caption" x="364" y="222" text-anchor="middle" class="ui-font" font-size="14" font-weight="700" fill="#2B2118">闪身 CD 1.45s</text>
+    </g>
+
+    <g id="probe-swatch-check" aria-label="奶蛙色板校对">
+      <rect x="444" y="124" width="34" height="34" rx="8" fill="#FFB608" stroke="#2B2118" stroke-width="2"/>
+      <rect x="486" y="124" width="34" height="34" rx="8" fill="#F3E2C6" stroke="#2B2118" stroke-width="2"/>
+      <rect x="528" y="124" width="34" height="34" rx="8" fill="#1BC173" stroke="#2B2118" stroke-width="2"/>
+      <rect x="570" y="124" width="34" height="34" rx="8" fill="#FF3B7F" stroke="#2B2118" stroke-width="2"/>
+      <text id="probe-color-note" x="444" y="182" class="ui-font" font-size="13" font-weight="700" fill="#2B2118">Naiwa / Palette 同步校验</text>
+      <text id="probe-text-check" x="444" y="206" class="ui-font" font-size="13" font-weight="500" fill="#5E5675">独立 text 节点 · 禁止转曲</text>
+    </g>
+  </g>
+
+  <g id="probe-footer" aria-label="验证说明">
+    <rect x="32" y="252" width="576" height="44" rx="12" fill="#F2EBD9" stroke="#2B2118" stroke-width="2"/>
+    <text id="probe-note" x="48" y="279" class="ui-font" font-size="13" font-weight="700" fill="#2B2118">预期检验：点击「开始搜刮 · 2.2s」测试双击编辑文字；若为 Path 须如实标注限制</text>
+  </g>
+</svg>

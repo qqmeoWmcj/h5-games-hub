@@ -1,0 +1,10 @@
+{
+  "name": "h5-cyber-runner",
+  "version": "1.0.0",
+  "description": "High-octane H5 Neon Arcade Runner powered by awesome-gamedev-agent-skills and agy-fast",
+  "scripts": {
+    "start": "npx serve . -l 5173",
+    "check": "node ~/.gemini/config/plugins/agy-fast/dist/mcp-server.mjs --cli check --compact \"node -c src/*.js\""
+  },
+  "keywords": ["h5", "game", "cyberpunk", "arcade", "canvas", "gamedev"]
+}

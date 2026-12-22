@@ -1,0 +1,104 @@
+{
+  "stage": "2_filter",
+  "run_id": "20261216_110927",
+  "processed_at": "2026-12-16T11:09:53+08:00",
+  "track_id": "universal_monumental_craft",
+  "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+  "stats": {
+    "total_collected": 3,
+    "dedup_new_total": 2,
+    "accepted_knowledge": 2,
+    "accepted_visual_pool": 0,
+    "skipped_total": 1,
+    "hit_rate": 0.667
+  },
+  "skip_reason_counts": {
+    "irrelevant_to_game_scene": 1
+  },
+  "accepted_knowledge": [
+    {
+      "source_url": "https://x.com/janusch_patas/status/2124875806618869805/video/1",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2124875806618869805",
+      "author": "@janusch_patas",
+      "author_url": "https://x.com/janusch_patas",
+      "title": "Release v0.5.4.3 and the official LichtFeld Blender plugin ...",
+      "snippet": "Release v0.5.4.3 and the official LichtFeld Blender plugin is here, which lets you create and exchange datasets directly with LichtFeld Studio and even ...",
+      "content_text": "# MrNeRF\n\n## 1\n\n- **id**: 2124875806618869805\n- **username**: janusch_patas\n- **url**: https://x.com/janusch_patas/status/2124875806618869805\n- **text**: Release v0.5.4.3 and the official LichtFeld Blender plugin is here, which lets you create and exchange datasets directly with LichtFeld Studio and even train models within Blender using LFS as the backend!  \n\nThe plugin will be maintained by us and will continue to evolve over time. @franzipol  and @kmeirlaen did the bulk of the work on it. Huge thanks to both of them!  \n\nLet us know what you think! The first part of our Blender plugin tutorial will help you get started: https://t.co/ldcvYn4cBm  \n\nWe're also releasing LichtFeld Studio v0.5.4.3, a minor release that's nevertheless packed with exciting new features like:\n\nVR viewing (OpenXR) with hands and grabbing, SteadySplats rendering, collision volumes and Walk mode, gamepad navigation, user shaders, RGB/depth/normal render modes, calibration correction, pose refinement, 360 and fisheye on the fast rasterizer, training region of interest, 17% faster training steps, color variance loss, image sharpening, mip filter with 3DGUT, batch training, training panel improvements, polygon crop volumes, real-world scale, camera selection, Sequencer reveal effects, smooth camera paths, streamlined Sequencer editing, SAM2.1 video masking, masks by text, sharper datasets from video, VRAM grows on demand, large-scene performance, cross-platform project resume, more flexible datasets, SOG export, Blender link. floating windows and panels, model manager, image preview, Getting Started tutorials, headless Python scripts, plugin hot reload improvements, Python keyword arguments for operators, off-axis RGB rendering for plugins, Windows portable exe at package root, nvImageCodec 0.10\n\nThank you to everyone who contributed!  We have some very exciting things in the pipeline that we'll be releasing soon!  \n\nAs always, you can get the latest release from https://t.co/Wkuc4bSGIC by supporting the development, or you can build it from source under the GPLv3 license.  \n\n Have fun!  \n\nBlender plugin repository: https://t.co/SP4ADim9qc v0.5.4.3 release\n- **name**: MrNeRF\n- **description**: BDFL of https://t.co/5MjtfpwEU3 | Your guide to radiance fields | Host of the podcast @ViewDependent | FTP: 279 | discord: https://t.co/lrl64WGvlD\n- **created_at**: 2026-11-23T14:40:45.000Z\n\n### public_metrics\n\n- **like_count**: 146\n- **repost_count**: 25\n- **reply_count**: 6",
+      "published_raw": null,
+      "external_links": [],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "e5335581f3bffc59e66fc900",
+      "track_id": "universal_monumental_craft",
+      "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "firecrawl_scrape_fallback",
+      "fetched_at": "2026-12-16T11:09:51+08:00",
+      "asset_type": "工具与插件线索",
+      "relevance_score": 3,
+      "positive_hits": [
+        "shader",
+        "blender",
+        "scale"
+      ],
+      "craft_hits": [
+        "tutorial",
+        "pipeline",
+        "guide",
+        "shader",
+        "plugin"
+      ],
+      "ai_slop_warnings": [],
+      "route": "knowledge"
+    },
+    {
+      "source_url": "https://x.com/kiruwaaaaaa/status/2129886984134922534",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2129886984134922534",
+      "author": "kiruwaaaa (@kiruwaaaaaa)",
+      "author_url": "https://x.com/kiruwaaaaaa",
+      "title": "Post",
+      "snippet": "HOLY SH*T... Someone open-sourced 28 Blender skills for AI coding agents https://t.co/15hi2stMS5 Your agent gets the whole 3D pipeline: ...",
+      "content_text": "HOLY SH*T... Someone open-sourced 28 Blender skills for AI coding agents https://t.co/AVztYtbCLo Your agent gets the whole 3D pipeline: 📂 /blender-agent-skills ┣ 📂 Hard-Surface Modeling ┣ 📂 Sculpting ┣ 📂 PBR Materials ┣ 📂 Character Rigging ┣ 📂 Animation ┣ 📂… https://t.co/S6YviXJBrZ pic.twitter.com/aiNFIvYETZ — kiruwaaaa (@kiruwaaaaaa) December 7, 2026",
+      "published_raw": "December 7, 2026",
+      "external_links": [
+        "https://t.co/AVztYtbCLo",
+        "https://t.co/S6YviXJBrZ",
+        "https://t.co/aiNFIvYETZ"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "cab83118cff3f59a2e30bcbc",
+      "track_id": "universal_monumental_craft",
+      "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T11:09:53+08:00",
+      "asset_type": "工作流分享",
+      "relevance_score": 3,
+      "positive_hits": [
+        "pbr",
+        "material",
+        "blender"
+      ],
+      "craft_hits": [
+        "pipeline",
+        "material"
+      ],
+      "ai_slop_warnings": [],
+      "route": "knowledge"
+    }
+  ],
+  "accepted_visual": [],
+  "skipped": [
+    {
+      "source_url": "https://x.com/magnific/status/2123454061769113984",
+      "author": "Magnific (@magnific)",
+      "skip_reason": "irrelevant_to_game_scene",
+      "note": "相关性得分不足(1/2)"
+    }
+  ]
+}

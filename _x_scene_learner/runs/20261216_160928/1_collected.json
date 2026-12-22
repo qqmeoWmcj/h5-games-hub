@@ -1,0 +1,42 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261216_160928",
+  "started_at": "2026-12-16T16:09:28+08:00",
+  "finished_at": "2026-12-16T16:09:45+08:00",
+  "since_timestamp": "2026-12-16T14:13:39+08:00",
+  "track_id": "stylized_indie_gems",
+  "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:x.com -inurl:with_replies (\"b3d\" OR \"madewithunity\" OR \"gamedev\") (stylized OR diorama OR \"environment art\")"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 962,
+  "items": [
+    {
+      "source_url": "https://x.com/panthavma/status/2126606603340349822",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2126606603340349822",
+      "author": "Panthavma (Stylized Rendering & Gamedev) (@panthavma)",
+      "author_url": "https://x.com/panthavma",
+      "title": "Panthavma (Stylized Rendering & Gamedev)",
+      "snippet": "Panthavma (Stylized Rendering & Gamedev) on X: \"Ended up explaining why topology matters for cel-shading 3D models, while I intend to present this better later ...",
+      "content_text": "Ended up explaining why topology matters for cel-shading 3D models, while I intend to present this better later on my blog / channel I figured I could also just post it rn lol #npr #stylized pic.twitter.com/5r0VyrWDt6 — Panthavma (Stylized Rendering & Gamedev) (@panthavma) November 28, 2026",
+      "published_raw": "November 28, 2026",
+      "external_links": [
+        "https://t.co/5r0VyrWDt6"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "e2c1d3bd871a6dfeb24c6c14",
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T16:09:45+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

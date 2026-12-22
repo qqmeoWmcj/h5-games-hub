@@ -1,0 +1,2044 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-06T22:06:00+08:00",
+  "projectScope": "Naiwa 3D Nintendo-style H5 World Scale Expansion (Research & Preproduction Vault Only)",
+  "isolationBoundary": {
+    "allowedWriteRoot": "_nintendo_3d_vault/08_deep_study_synthesis/",
+    "untouchedCoreModules": [
+      "h5-naiwa-odyssey/",
+      "package.json",
+      "AGENTS.md",
+      ".gitignore",
+      "cookies.json"
+    ]
+  },
+  "baseline": {
+    "id": "forgotten_pond_key_art_v1",
+    "title": "遗忘池塘海岸废墟（旧版迷你单岛）",
+    "conceptVaultPath": "_nintendo_3d_vault/08_deep_study_synthesis/concepts/naiwa_forgotten_pond_key_art.jpg",
+    "conceptArtifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/naiwa_forgotten_pond_key_art.jpg",
+    "resolution": {
+      "width": 1376,
+      "height": 768,
+      "format": "jpeg",
+      "sizeLabel": "795K"
+    },
+    "worldBounds": {
+      "widthM": 24,
+      "depthM": 20,
+      "grossAreaM2": 480,
+      "playableAreaM2": 320,
+      "elevationMinM": 0,
+      "elevationMaxM": 6,
+      "elevationRangeM": 6
+    },
+    "cameraAndFog": {
+      "fovDeg": 34,
+      "pitchDeg": 34,
+      "skyHeadroomRatio": 0.08,
+      "nearM": 0.5,
+      "farM": 90,
+      "fogStartM": 42,
+      "fogEndM": 85
+    },
+    "blindCriticScores": {
+      "overall": 8.4,
+      "verdict": "PASS_BASELINE",
+      "dimensions": {
+        "spatialDepth": 8.5,
+        "nintendoLook": 8.8,
+        "purity": 9.5,
+        "protagonistReadability": 7
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "emerald_bay_grand_vista",
+      "title": "场景 01 · 辽阔翡翠海湾与古桥峡谷",
+      "referencePattern": "《星之卡比：探索发现》Natural Plains × Everbay Coast 与任天堂宏大海岸箱庭",
+      "conceptStatus": "generated_and_reviewed",
+      "conceptVaultPath": "_nintendo_3d_vault/08_deep_study_synthesis/concepts/naiwa_emerald_bay_grand_vista.jpg",
+      "conceptArtifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/naiwa_emerald_bay_grand_vista.jpg",
+      "resolution": {
+        "width": 1376,
+        "height": 768,
+        "format": "jpeg",
+        "sizeLabel": "848K"
+      },
+      "blindCriticScores": {
+        "overall": 8.1,
+        "verdict": "NEED_POLISH",
+        "targetPassThreshold": 8.5,
+        "quotaNote": "v2 精修（去除全图 2D 黑线卡通描边回归纯 3D PBR 粘土植绒材质、移除脚底青蓝发光圆环补实物理接触影、删去咖啡亭背后多余小环轨与右下裁切角）触发平台 image-generator HTTP 429 RESOURCE_EXHAUSTED（预计 ~4h36m 重置），待配额恢复后复跑生成 v2",
+        "dimensions": {
+          "macroScaleAndSky": 9.2,
+          "fourLayerDepthAndElevation": 8.7,
+          "nintendoPbrAndLighting": 6.4,
+          "protagonistAndShadow": 6.8,
+          "purity": 9.5
+        },
+        "improvementsVsBaseline": [
+          "从封闭迷你孤岛升级为辽阔翡翠海湾与双层古桥峡谷，顶部留出约三成蓝天白云，消除水塔贴顶裁切局促感",
+          "高崖石阶+金星指引→海滨栈道咖啡亭→双层瀑布古桥→对岸灯塔半岛，四层探索纵深鲜明",
+          "主角由背影改为 45° 斜侧露出奶油白圆肚皮，咖啡亭采用立体咖啡杯浮雕徽章且全程 100% 零文字乱码"
+        ],
+        "polishTodoForV2": [
+          "强制 lineless 纯 3D Octane/Blender 微缩玩具 PBR 渲染，彻底消除 2D 黑色描边与赛璐璐平涂感",
+          "移除主角脚下青蓝发光圈，改为与太阳方向一致的物理冷青蓝接触阴影(AO)",
+          "去除咖啡亭背后无终点灰轨道并缩回右下角蓝顶小屋以消除边框斜切"
+        ]
+      },
+      "worldBounds": {
+        "xMin": -60,
+        "xMax": 60,
+        "zMin": -48,
+        "zMax": 48,
+        "widthM": 120,
+        "depthM": 96,
+        "grossAreaM2": 11520,
+        "playableAreaM2": 7200,
+        "elevationMinM": 0,
+        "elevationMaxM": 28,
+        "elevationRangeM": 28,
+        "scaleMultiplierVsBaselineGross": 24,
+        "scaleMultiplierVsBaselinePlayable": 22.5
+      },
+      "cameraAndFog": {
+        "fovDeg": 38,
+        "focalLengthEqMm": 26,
+        "pitchDeg": 28,
+        "nearM": 0.5,
+        "farM": 220,
+        "fogStartM": 90,
+        "fogEndM": 205,
+        "skyHeadroomRatio": 0.3
+      },
+      "chunkStreaming": {
+        "gridCols": 4,
+        "gridRows": 4,
+        "chunkWidthM": 30,
+        "chunkDepthM": 24,
+        "activeRadiusChunks": 1,
+        "maxActiveChunks": 9,
+        "unloadDelayMs": 2500,
+        "chunks": [
+          {
+            "col": 0,
+            "row": 0,
+            "id": "c0_r0",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "cliff_spawn_stairs",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 8,
+            "desktopTriangles": 9600,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4500
+          },
+          {
+            "col": 1,
+            "row": 0,
+            "id": "c1_r0",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "boardwalk_cafe_plaza",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12800,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 6100
+          },
+          {
+            "col": 2,
+            "row": 0,
+            "id": "c2_r0",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "sandy_beach_tram_ruin",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 9,
+            "desktopTriangles": 11200,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5300
+          },
+          {
+            "col": 3,
+            "row": 0,
+            "id": "c3_r0",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "windup_car_coast_track",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 8,
+            "desktopTriangles": 10100,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4700
+          },
+          {
+            "col": 0,
+            "row": 1,
+            "id": "c0_r1",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "upper_waterfall_ledge",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 9,
+            "desktopTriangles": 11500,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5200
+          },
+          {
+            "col": 1,
+            "row": 1,
+            "id": "c1_r1",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "emerald_bay_shallow_water",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 11,
+            "desktopTriangles": 13500,
+            "mobileLowPerfDrawCalls": 7,
+            "mobileLowPerfTriangles": 6300
+          },
+          {
+            "col": 2,
+            "row": 1,
+            "id": "c2_r1",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "viaduct_south_span",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12400,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5800
+          },
+          {
+            "col": 3,
+            "row": 1,
+            "id": "c3_r1",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "coral_cove_reef",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 5,
+            "desktopTriangles": 5200,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 2500
+          },
+          {
+            "col": 0,
+            "row": 2,
+            "id": "c0_r2",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "twin_waterfall_gorge",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 9,
+            "desktopTriangles": 11400,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5100
+          },
+          {
+            "col": 1,
+            "row": 2,
+            "id": "c1_r2",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "viaduct_north_plaza",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12600,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5900
+          },
+          {
+            "col": 2,
+            "row": 2,
+            "id": "c2_r2",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "lighthouse_peninsula",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 11,
+            "desktopTriangles": 13900,
+            "mobileLowPerfDrawCalls": 7,
+            "mobileLowPerfTriangles": 6500
+          },
+          {
+            "col": 3,
+            "row": 2,
+            "id": "c3_r2",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "outer_emerald_islet",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 5,
+            "desktopTriangles": 4800,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 2300
+          },
+          {
+            "col": 0,
+            "row": 3,
+            "id": "c0_r3",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "horizon_ridge_west",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 3900,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 1900
+          },
+          {
+            "col": 1,
+            "row": 3,
+            "id": "c1_r3",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "distant_archipelago",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 4100,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 2000
+          },
+          {
+            "col": 2,
+            "row": 3,
+            "id": "c2_r3",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "open_ocean_far_north",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 3,
+            "desktopTriangles": 3100,
+            "mobileLowPerfDrawCalls": 2,
+            "mobileLowPerfTriangles": 1500
+          },
+          {
+            "col": 3,
+            "row": 3,
+            "id": "c3_r3",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "open_ocean_far_east",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 3,
+            "desktopTriangles": 3000,
+            "mobileLowPerfDrawCalls": 2,
+            "mobileLowPerfTriangles": 1500
+          }
+        ]
+      },
+      "lodTiers": {
+        "LOD0": {
+          "minM": 0,
+          "maxM": 28,
+          "rule": "全法线 PBR 材质、水体焦散白沫、完整实体碰撞代理与细粒度交互机关"
+        },
+        "LOD1": {
+          "minM": 28,
+          "maxM": 70,
+          "rule": "合批建筑简化材质、InstancedMesh 中距草树、保留桥梁与建筑碰撞代理"
+        },
+        "LOD2": {
+          "minM": 70,
+          "maxM": 160,
+          "rule": "远景低模轮廓网格、合并顶点色、关闭动态粒子与实时阴影投射"
+        },
+        "culledBeyondM": 160,
+        "instancedMeshGroups": [
+          "grass_tufts",
+          "wildflowers",
+          "star_coins",
+          "bridge_lanterns",
+          "moss_rocks"
+        ]
+      },
+      "performanceBudget": {
+        "desktopMaxDrawCalls": 95,
+        "mobileLowPerfMaxDrawCalls": 60,
+        "desktopMaxTriangles": 120000,
+        "mobileLowPerfMaxTriangles": 55000,
+        "wechatMainPackageMaxMB": 4,
+        "wechatSubpackageEstimatedMB": 2.75,
+        "webglContextCount": 1
+      },
+      "collisionSystem": {
+        "terrainHeightfieldChunkCount": 16,
+        "proxies": [
+          {
+            "id": "spawn_cliff_deck",
+            "chunk": "c0_r0",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": -54,
+              "maxX": -34,
+              "minY": 16,
+              "maxY": 18,
+              "minZ": -44,
+              "maxZ": -28
+            }
+          },
+          {
+            "id": "cafe_boardwalk_plaza",
+            "chunk": "c1_r0",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": -26,
+              "maxX": -4,
+              "minY": 2,
+              "maxY": 4,
+              "minZ": -44,
+              "maxZ": -26
+            }
+          },
+          {
+            "id": "cafe_kiosk_solid",
+            "chunk": "c1_r0",
+            "shape": "box",
+            "role": "solid",
+            "boundsM": {
+              "minX": -18,
+              "maxX": -10,
+              "minY": 4,
+              "maxY": 10,
+              "minZ": -39,
+              "maxZ": -33
+            }
+          },
+          {
+            "id": "tram_ruin_convex",
+            "chunk": "c2_r0",
+            "shape": "convex_proxy",
+            "role": "solid",
+            "boundsM": {
+              "minX": 6,
+              "maxX": 18,
+              "minY": 1,
+              "maxY": 6,
+              "minZ": -40,
+              "maxZ": -32
+            }
+          },
+          {
+            "id": "bay_water_volume",
+            "chunk": "c1_r1",
+            "shape": "box",
+            "role": "water",
+            "boundsM": {
+              "minX": -45,
+              "maxX": 45,
+              "minY": -2,
+              "maxY": 1.2,
+              "minZ": -22,
+              "maxZ": 22
+            }
+          },
+          {
+            "id": "viaduct_main_deck",
+            "chunk": "c2_r1",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": -16,
+              "maxX": 16,
+              "minY": 11,
+              "maxY": 13,
+              "minZ": -18,
+              "maxZ": 18
+            }
+          },
+          {
+            "id": "lighthouse_tower_solid",
+            "chunk": "c2_r2",
+            "shape": "cylinder",
+            "role": "solid",
+            "boundsM": {
+              "minX": 10,
+              "maxX": 18,
+              "minY": 8,
+              "maxY": 28,
+              "minZ": 10,
+              "maxZ": 18
+            }
+          },
+          {
+            "id": "world_perimeter_guard",
+            "chunk": "c0_r3",
+            "shape": "box",
+            "role": "boundary",
+            "boundsM": {
+              "minX": -60,
+              "maxX": 60,
+              "minY": 0,
+              "maxY": 32,
+              "minZ": 46,
+              "maxZ": 48
+            }
+          }
+        ],
+        "navigationGraph": {
+          "startNode": "spawn_overlook",
+          "midHubNode": "cafe_boardwalk_hub",
+          "landmarkNode": "lighthouse_summit_plaza",
+          "nodes": [
+            "spawn_overlook",
+            "cafe_boardwalk_hub",
+            "tram_sandbar_cove",
+            "viaduct_south_gate",
+            "lighthouse_summit_plaza",
+            "waterfall_zipline_return"
+          ],
+          "edges": [
+            [
+              "spawn_overlook",
+              "cafe_boardwalk_hub"
+            ],
+            [
+              "cafe_boardwalk_hub",
+              "tram_sandbar_cove"
+            ],
+            [
+              "tram_sandbar_cove",
+              "viaduct_south_gate"
+            ],
+            [
+              "cafe_boardwalk_hub",
+              "viaduct_south_gate"
+            ],
+            [
+              "viaduct_south_gate",
+              "lighthouse_summit_plaza"
+            ],
+            [
+              "lighthouse_summit_plaza",
+              "waterfall_zipline_return"
+            ],
+            [
+              "waterfall_zipline_return",
+              "spawn_overlook"
+            ]
+          ]
+        }
+      },
+      "readyPrompt": "16:9 wide-angle elevated Nintendo 3D diorama vista, lineless Octane/Blender miniature PBR clay & flocked moss texture (STRICTLY NO 2D black ink outlines, NO cel-shading). Keep 30% open sunlit blue sky headroom, zero clipped towers. In foreground cliff stairs, a small cute pastel-green frog with lotus cap in 45-degree 3/4 pose showing its cream-white belly stands with a crisp soft cool-cyan contact shadow directly under its feet (NO glowing magic ring). Overlooking emerald bay, cascading twin waterfalls, double-tiered mossy stone viaduct bridge, half-buried teal vintage tram with reflective glass windows, boardwalk cafe kiosk with 3D golden coffee cup emblem, and distant peninsula lighthouse. ZERO text, ZERO letters, ZERO UI."
+    },
+    {
+      "id": "amber_windmill_highlands",
+      "title": "场景 02 · 云端风车梯田与琥珀黄昏山城",
+      "referencePattern": "《塞尔达》高原纵深 × 《星之卡比：探索发现》立体高台机关 × 宫崎骏风车梯田山城",
+      "conceptStatus": "pending_image_quota",
+      "quotaBlockedError": "HTTP 429 RESOURCE_EXHAUSTED: image generation quota exceeded (reset after ~4h36m47s)",
+      "conceptVaultPath": "_nintendo_3d_vault/08_deep_study_synthesis/concepts/naiwa_amber_windmill_highlands.jpg",
+      "conceptArtifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/naiwa_amber_windmill_highlands.jpg",
+      "resolution": null,
+      "blindCriticScores": null,
+      "worldBounds": {
+        "xMin": -60,
+        "xMax": 60,
+        "zMin": -48,
+        "zMax": 48,
+        "widthM": 120,
+        "depthM": 96,
+        "grossAreaM2": 11520,
+        "playableAreaM2": 7680,
+        "elevationMinM": 0,
+        "elevationMaxM": 32,
+        "elevationRangeM": 32,
+        "scaleMultiplierVsBaselineGross": 24,
+        "scaleMultiplierVsBaselinePlayable": 24
+      },
+      "cameraAndFog": {
+        "fovDeg": 40,
+        "focalLengthEqMm": 24,
+        "pitchDeg": 27,
+        "nearM": 0.5,
+        "farM": 240,
+        "fogStartM": 95,
+        "fogEndM": 220,
+        "skyHeadroomRatio": 0.3
+      },
+      "chunkStreaming": {
+        "gridCols": 4,
+        "gridRows": 4,
+        "chunkWidthM": 30,
+        "chunkDepthM": 24,
+        "activeRadiusChunks": 1,
+        "maxActiveChunks": 9,
+        "unloadDelayMs": 2500,
+        "chunks": [
+          {
+            "col": 0,
+            "row": 0,
+            "id": "c0_r0",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "terrace_wheat_west",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 8,
+            "desktopTriangles": 9500,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4400
+          },
+          {
+            "col": 1,
+            "row": 0,
+            "id": "c1_r0",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "zipline_launch_steps",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 9,
+            "desktopTriangles": 10800,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5000
+          },
+          {
+            "col": 2,
+            "row": 0,
+            "id": "c2_r0",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "market_terrace_awning",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 11,
+            "desktopTriangles": 13400,
+            "mobileLowPerfDrawCalls": 7,
+            "mobileLowPerfTriangles": 6100
+          },
+          {
+            "col": 3,
+            "row": 0,
+            "id": "c3_r0",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "cliff_arch_spawn",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 8,
+            "desktopTriangles": 9800,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4500
+          },
+          {
+            "col": 0,
+            "row": 1,
+            "id": "c0_r1",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "windmill_tower_west",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12200,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5700
+          },
+          {
+            "col": 1,
+            "row": 1,
+            "id": "c1_r1",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "golden_cascade_dam",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 11,
+            "desktopTriangles": 13200,
+            "mobileLowPerfDrawCalls": 7,
+            "mobileLowPerfTriangles": 6200
+          },
+          {
+            "col": 2,
+            "row": 1,
+            "id": "c2_r1",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "suspension_rope_gorge",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 9,
+            "desktopTriangles": 11000,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5100
+          },
+          {
+            "col": 3,
+            "row": 1,
+            "id": "c3_r1",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "windmill_tower_east",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 11900,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5600
+          },
+          {
+            "col": 0,
+            "row": 2,
+            "id": "c0_r2",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "lower_valley_river",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 7,
+            "desktopTriangles": 8800,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4100
+          },
+          {
+            "col": 1,
+            "row": 2,
+            "id": "c1_r2",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "grand_aqueduct_arch",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 11,
+            "desktopTriangles": 13800,
+            "mobileLowPerfDrawCalls": 7,
+            "mobileLowPerfTriangles": 6400
+          },
+          {
+            "col": 2,
+            "row": 2,
+            "id": "c2_r2",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "upper_citadel_terrace",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12700,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5900
+          },
+          {
+            "col": 3,
+            "row": 2,
+            "id": "c3_r2",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "cloud_sea_cliff_rim",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 5,
+            "desktopTriangles": 5400,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 2500
+          },
+          {
+            "col": 0,
+            "row": 3,
+            "id": "c0_r3",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "cloud_sea_west",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 3800,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 1800
+          },
+          {
+            "col": 1,
+            "row": 3,
+            "id": "c1_r3",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "sunset_peaks_center",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 4200,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 2000
+          },
+          {
+            "col": 2,
+            "row": 3,
+            "id": "c2_r3",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "sunset_peaks_east",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 4100,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 1900
+          },
+          {
+            "col": 3,
+            "row": 3,
+            "id": "c3_r3",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "far_windmill_silhouette",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 3900,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 1800
+          }
+        ]
+      },
+      "lodTiers": {
+        "LOD0": {
+          "minM": 0,
+          "maxM": 28,
+          "rule": "木质风车细节、草麦摇曳顶点色、暖光玻璃折射与滑索碰撞代理"
+        },
+        "LOD1": {
+          "minM": 28,
+          "maxM": 70,
+          "rule": "低频风车帆布简模、InstancedMesh 梯田花卉、保留石渠桥体碰撞"
+        },
+        "LOD2": {
+          "minM": 70,
+          "maxM": 160,
+          "rule": "云海低模块、琥珀群山剪影与空气透视远雾混合"
+        },
+        "culledBeyondM": 160,
+        "instancedMeshGroups": [
+          "wheat_clusters",
+          "terrace_bushes",
+          "golden_lanterns",
+          "wooden_fences"
+        ]
+      },
+      "performanceBudget": {
+        "desktopMaxDrawCalls": 95,
+        "mobileLowPerfMaxDrawCalls": 60,
+        "desktopMaxTriangles": 120000,
+        "mobileLowPerfMaxTriangles": 55000,
+        "wechatMainPackageMaxMB": 4,
+        "wechatSubpackageEstimatedMB": 2.85,
+        "webglContextCount": 1
+      },
+      "collisionSystem": {
+        "terrainHeightfieldChunkCount": 16,
+        "proxies": [
+          {
+            "id": "cliff_arch_spawn_deck",
+            "chunk": "c3_r0",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": 34,
+              "maxX": 54,
+              "minY": 24,
+              "maxY": 26,
+              "minZ": -44,
+              "maxZ": -28
+            }
+          },
+          {
+            "id": "market_terrace_floor",
+            "chunk": "c2_r0",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": 2,
+              "maxX": 28,
+              "minY": 16,
+              "maxY": 18,
+              "minZ": -42,
+              "maxZ": -26
+            }
+          },
+          {
+            "id": "windmill_tower_west_solid",
+            "chunk": "c0_r1",
+            "shape": "cylinder",
+            "role": "solid",
+            "boundsM": {
+              "minX": -48,
+              "maxX": -38,
+              "minY": 8,
+              "maxY": 28,
+              "minZ": -18,
+              "maxZ": -8
+            }
+          },
+          {
+            "id": "rope_bridge_walkway",
+            "chunk": "c2_r1",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": -2,
+              "maxX": 26,
+              "minY": 14,
+              "maxY": 15.5,
+              "minZ": -14,
+              "maxZ": -8
+            }
+          },
+          {
+            "id": "aqueduct_bridge_deck",
+            "chunk": "c1_r2",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": -24,
+              "maxX": 18,
+              "minY": 18,
+              "maxY": 20,
+              "minZ": 4,
+              "maxZ": 14
+            }
+          },
+          {
+            "id": "gorge_dam_water",
+            "chunk": "c1_r1",
+            "shape": "box",
+            "role": "water",
+            "boundsM": {
+              "minX": -28,
+              "maxX": 4,
+              "minY": 2,
+              "maxY": 6,
+              "minZ": -20,
+              "maxZ": 4
+            }
+          },
+          {
+            "id": "highlands_perimeter_guard",
+            "chunk": "c2_r3",
+            "shape": "box",
+            "role": "boundary",
+            "boundsM": {
+              "minX": -60,
+              "maxX": 60,
+              "minY": 0,
+              "maxY": 36,
+              "minZ": 46,
+              "maxZ": 48
+            }
+          }
+        ],
+        "navigationGraph": {
+          "startNode": "cliff_arch_spawn",
+          "midHubNode": "windmill_market_plaza",
+          "landmarkNode": "grand_aqueduct_citadel",
+          "nodes": [
+            "cliff_arch_spawn",
+            "windmill_market_plaza",
+            "golden_dam_terrace",
+            "rope_bridge_crossing",
+            "grand_aqueduct_citadel",
+            "highland_zipline_return"
+          ],
+          "edges": [
+            [
+              "cliff_arch_spawn",
+              "windmill_market_plaza"
+            ],
+            [
+              "windmill_market_plaza",
+              "golden_dam_terrace"
+            ],
+            [
+              "windmill_market_plaza",
+              "rope_bridge_crossing"
+            ],
+            [
+              "golden_dam_terrace",
+              "grand_aqueduct_citadel"
+            ],
+            [
+              "rope_bridge_crossing",
+              "grand_aqueduct_citadel"
+            ],
+            [
+              "grand_aqueduct_citadel",
+              "highland_zipline_return"
+            ],
+            [
+              "highland_zipline_return",
+              "cliff_arch_spawn"
+            ]
+          ]
+        }
+      },
+      "readyPrompt": "16:9 wide-angle cinematic elevated Nintendo 3D diorama vista, strictly lineless Octane/Blender miniature PBR clay & flocked felt render (NO 2D black outlines, NO cel-shading). Reserve 30% warm amber-peach sunset sky & golden cloud sea headroom at top, nothing touching top edge. On foreground right cliff arch platform, a small cute pastel-green frog with tiny brown adventure backpack in 45-degree 3/4 pose showing its cream-white round belly casts a tight grounded lavender-violet contact shadow directly beneath its feet (NO glowing circle). Overlooking 32m vertical terraced golden-green highlands, three massive red-roofed wooden windmill water-dam towers, rope suspension bridges, glowing zipline, sunlit market stalls with 3D golden windmill emblems, cascading waterfalls, and ancient aqueduct across clouds. ZERO text, ZERO letters, ZERO numbers, ZERO UI."
+    },
+    {
+      "id": "starlight_wondaria_bay",
+      "title": "场景 03 · 繁星海岸霓虹游乐废墟",
+      "referencePattern": "《星之卡比：探索发现》Wondaria Remains 暮蓝水上乐园与镜面倒影奇观",
+      "conceptStatus": "pending_image_quota",
+      "quotaBlockedError": "HTTP 429 RESOURCE_EXHAUSTED: image generation quota exceeded (reset after ~4h36m41s)",
+      "conceptVaultPath": "_nintendo_3d_vault/08_deep_study_synthesis/concepts/naiwa_starlight_wondaria_bay.jpg",
+      "conceptArtifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/naiwa_starlight_wondaria_bay.jpg",
+      "resolution": null,
+      "blindCriticScores": null,
+      "worldBounds": {
+        "xMin": -60,
+        "xMax": 60,
+        "zMin": -48,
+        "zMax": 48,
+        "widthM": 120,
+        "depthM": 96,
+        "grossAreaM2": 11520,
+        "playableAreaM2": 6900,
+        "elevationMinM": 0,
+        "elevationMaxM": 26,
+        "elevationRangeM": 26,
+        "scaleMultiplierVsBaselineGross": 24,
+        "scaleMultiplierVsBaselinePlayable": 21.56
+      },
+      "cameraAndFog": {
+        "fovDeg": 38,
+        "focalLengthEqMm": 26,
+        "pitchDeg": 27,
+        "nearM": 0.5,
+        "farM": 220,
+        "fogStartM": 88,
+        "fogEndM": 205,
+        "skyHeadroomRatio": 0.29
+      },
+      "chunkStreaming": {
+        "gridCols": 4,
+        "gridRows": 4,
+        "chunkWidthM": 30,
+        "chunkDepthM": 24,
+        "activeRadiusChunks": 1,
+        "maxActiveChunks": 9,
+        "unloadDelayMs": 2500,
+        "chunks": [
+          {
+            "col": 0,
+            "row": 0,
+            "id": "c0_r0",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "starlight_boardwalk_spawn",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 9,
+            "desktopTriangles": 10200,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 4800
+          },
+          {
+            "col": 1,
+            "row": 0,
+            "id": "c1_r0",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "mossy_circus_tent_plaza",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 11,
+            "desktopTriangles": 13500,
+            "mobileLowPerfDrawCalls": 7,
+            "mobileLowPerfTriangles": 6200
+          },
+          {
+            "col": 2,
+            "row": 0,
+            "id": "c2_r0",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "teacup_ride_promenade",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12400,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5600
+          },
+          {
+            "col": 3,
+            "row": 0,
+            "id": "c3_r0",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "rainbow_arch_pier",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 8,
+            "desktopTriangles": 9700,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4500
+          },
+          {
+            "col": 0,
+            "row": 1,
+            "id": "c0_r1",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "west_lagoon_dock",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 8,
+            "desktopTriangles": 9200,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4300
+          },
+          {
+            "col": 1,
+            "row": 1,
+            "id": "c1_r1",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "star_fountain_island",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 11,
+            "desktopTriangles": 13800,
+            "mobileLowPerfDrawCalls": 7,
+            "mobileLowPerfTriangles": 6400
+          },
+          {
+            "col": 2,
+            "row": 1,
+            "id": "c2_r1",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "mirror_lagoon_reflection",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 6,
+            "desktopTriangles": 6400,
+            "mobileLowPerfDrawCalls": 4,
+            "mobileLowPerfTriangles": 3000
+          },
+          {
+            "col": 3,
+            "row": 1,
+            "id": "c3_r1",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "coaster_overwater_loop",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12600,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5800
+          },
+          {
+            "col": 0,
+            "row": 2,
+            "id": "c0_r2",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "petal_canal_pier",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 8,
+            "desktopTriangles": 9400,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4400
+          },
+          {
+            "col": 1,
+            "row": 2,
+            "id": "c1_r2",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "ferris_island_causeway",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12100,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5600
+          },
+          {
+            "col": 2,
+            "row": 2,
+            "id": "c2_r2",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "giant_ferris_wheel_hub",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 12,
+            "desktopTriangles": 14900,
+            "mobileLowPerfDrawCalls": 8,
+            "mobileLowPerfTriangles": 7000
+          },
+          {
+            "col": 3,
+            "row": 2,
+            "id": "c3_r2",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "east_bay_lighthouse_ruin",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 5,
+            "desktopTriangles": 5100,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 2400
+          },
+          {
+            "col": 0,
+            "row": 3,
+            "id": "c0_r3",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "starlight_hills_west",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 3900,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 1900
+          },
+          {
+            "col": 1,
+            "row": 3,
+            "id": "c1_r3",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "crescent_bay_horizon",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 3800,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 1800
+          },
+          {
+            "col": 2,
+            "row": 3,
+            "id": "c2_r3",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "starlight_hills_east",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 4000,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 1900
+          },
+          {
+            "col": 3,
+            "row": 3,
+            "id": "c3_r3",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "open_night_sea_east",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 3,
+            "desktopTriangles": 2900,
+            "mobileLowPerfDrawCalls": 2,
+            "mobileLowPerfTriangles": 1400
+          }
+        ]
+      },
+      "lodTiers": {
+        "LOD0": {
+          "minM": 0,
+          "maxM": 28,
+          "rule": "星形灯砖发光与木栈道贴图、帐篷霓虹玻璃反光、完整茶杯与喷泉碰撞"
+        },
+        "LOD1": {
+          "minM": 28,
+          "maxM": 70,
+          "rule": "摩天轮/过山车发光带简化材质、水面平面反射降采样、InstancedMesh 彩灯"
+        },
+        "LOD2": {
+          "minM": 70,
+          "maxM": 160,
+          "rule": "海岸山丘暗蓝紫剪影、单点发光贴图代替真实点光源"
+        },
+        "culledBeyondM": 160,
+        "instancedMeshGroups": [
+          "star_bricks",
+          "glow_flowers",
+          "string_lights",
+          "balloon_sculptures"
+        ]
+      },
+      "performanceBudget": {
+        "desktopMaxDrawCalls": 95,
+        "mobileLowPerfMaxDrawCalls": 60,
+        "desktopMaxTriangles": 120000,
+        "mobileLowPerfMaxTriangles": 55000,
+        "wechatMainPackageMaxMB": 4,
+        "wechatSubpackageEstimatedMB": 2.95,
+        "webglContextCount": 1
+      },
+      "collisionSystem": {
+        "terrainHeightfieldChunkCount": 16,
+        "proxies": [
+          {
+            "id": "starlight_dock_spawn",
+            "chunk": "c0_r0",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": -56,
+              "maxX": -32,
+              "minY": 2,
+              "maxY": 4,
+              "minZ": -44,
+              "maxZ": -26
+            }
+          },
+          {
+            "id": "circus_plaza_deck",
+            "chunk": "c1_r0",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": -28,
+              "maxX": -2,
+              "minY": 2,
+              "maxY": 4,
+              "minZ": -42,
+              "maxZ": -26
+            }
+          },
+          {
+            "id": "circus_tent_solid",
+            "chunk": "c1_r0",
+            "shape": "cylinder",
+            "role": "solid",
+            "boundsM": {
+              "minX": -22,
+              "maxX": -10,
+              "minY": 4,
+              "maxY": 16,
+              "minZ": -38,
+              "maxZ": -28
+            }
+          },
+          {
+            "id": "star_fountain_island_deck",
+            "chunk": "c1_r1",
+            "shape": "cylinder",
+            "role": "walkable",
+            "boundsM": {
+              "minX": -22,
+              "maxX": -6,
+              "minY": 2.5,
+              "maxY": 4.5,
+              "minZ": -18,
+              "maxZ": -4
+            }
+          },
+          {
+            "id": "lagoon_mirror_water",
+            "chunk": "c2_r1",
+            "shape": "box",
+            "role": "water",
+            "boundsM": {
+              "minX": -50,
+              "maxX": 50,
+              "minY": -2,
+              "maxY": 1,
+              "minZ": -24,
+              "maxZ": 24
+            }
+          },
+          {
+            "id": "ferris_island_base",
+            "chunk": "c2_r2",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": 2,
+              "maxX": 26,
+              "minY": 3,
+              "maxY": 5,
+              "minZ": 4,
+              "maxZ": 22
+            }
+          },
+          {
+            "id": "ferris_wheel_pillar_solid",
+            "chunk": "c2_r2",
+            "shape": "box",
+            "role": "solid",
+            "boundsM": {
+              "minX": 10,
+              "maxX": 18,
+              "minY": 5,
+              "maxY": 25,
+              "minZ": 10,
+              "maxZ": 16
+            }
+          },
+          {
+            "id": "wondaria_perimeter_guard",
+            "chunk": "c1_r3",
+            "shape": "box",
+            "role": "boundary",
+            "boundsM": {
+              "minX": -60,
+              "maxX": 60,
+              "minY": 0,
+              "maxY": 32,
+              "minZ": 46,
+              "maxZ": 48
+            }
+          }
+        ],
+        "navigationGraph": {
+          "startNode": "starlight_boardwalk_spawn",
+          "midHubNode": "star_fountain_island",
+          "landmarkNode": "giant_ferris_wheel_plaza",
+          "nodes": [
+            "starlight_boardwalk_spawn",
+            "circus_tent_promenade",
+            "star_fountain_island",
+            "coaster_arch_causeway",
+            "giant_ferris_wheel_plaza",
+            "petal_canal_boat_return"
+          ],
+          "edges": [
+            [
+              "starlight_boardwalk_spawn",
+              "circus_tent_promenade"
+            ],
+            [
+              "circus_tent_promenade",
+              "star_fountain_island"
+            ],
+            [
+              "star_fountain_island",
+              "coaster_arch_causeway"
+            ],
+            [
+              "coaster_arch_causeway",
+              "giant_ferris_wheel_plaza"
+            ],
+            [
+              "star_fountain_island",
+              "giant_ferris_wheel_plaza"
+            ],
+            [
+              "giant_ferris_wheel_plaza",
+              "petal_canal_boat_return"
+            ],
+            [
+              "petal_canal_boat_return",
+              "starlight_boardwalk_spawn"
+            ]
+          ]
+        }
+      },
+      "readyPrompt": "16:9 wide-angle elevated Nintendo 3D diorama vista in crisp luminous blue-hour twilight, strictly lineless Octane/Blender miniature PBR render (NO 2D black outlines, NO cel-shading). Reserve 29% blue-violet starlight sky with slender crescent moon & soft pastel clouds at top, Ferris wheel top well below top frame. On foreground left star-tile boardwalk, a small cute pastel-green frog wearing vintage bubble goggles cap in 45-degree 3/4 pose showing its cream-white belly casts a tight grounded indigo contact shadow directly under feet (NO glowing floor ring). Overlooking wide mirror-calm lagoon reflecting a giant vine-draped warm-gold & sakura-pink lit Ferris wheel, luminous coaster loop, mossy candy-striped circus tents, and teacup rides decorated ONLY with 3D stars/crowns/balloons. ZERO text, ZERO letters, ZERO numbers, ZERO UI."
+    },
+    {
+      "id": "crystal_snow_hotspring_valley",
+      "title": "场景 04 · 秘境水晶雪谷与地热温泉遗迹",
+      "referencePattern": "《星之卡比：探索发现》Winter Horns × 《超级马力欧：奥德赛》雪之国地热冰川峡谷",
+      "conceptStatus": "pending_image_quota",
+      "quotaBlockedError": "HTTP 429 RESOURCE_EXHAUSTED: image generation quota exceeded (reset after ~4h36m53s)",
+      "conceptVaultPath": "_nintendo_3d_vault/08_deep_study_synthesis/concepts/naiwa_crystal_snow_hotspring_valley.jpg",
+      "conceptArtifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/naiwa_crystal_snow_hotspring_valley.jpg",
+      "resolution": null,
+      "blindCriticScores": null,
+      "worldBounds": {
+        "xMin": -60,
+        "xMax": 60,
+        "zMin": -48,
+        "zMax": 48,
+        "widthM": 120,
+        "depthM": 96,
+        "grossAreaM2": 11520,
+        "playableAreaM2": 7400,
+        "elevationMinM": 0,
+        "elevationMaxM": 30,
+        "elevationRangeM": 30,
+        "scaleMultiplierVsBaselineGross": 24,
+        "scaleMultiplierVsBaselinePlayable": 23.13
+      },
+      "cameraAndFog": {
+        "fovDeg": 38,
+        "focalLengthEqMm": 26,
+        "pitchDeg": 28,
+        "nearM": 0.5,
+        "farM": 230,
+        "fogStartM": 92,
+        "fogEndM": 212,
+        "skyHeadroomRatio": 0.3
+      },
+      "chunkStreaming": {
+        "gridCols": 4,
+        "gridRows": 4,
+        "chunkWidthM": 30,
+        "chunkDepthM": 24,
+        "activeRadiusChunks": 1,
+        "maxActiveChunks": 9,
+        "unloadDelayMs": 2500,
+        "chunks": [
+          {
+            "col": 0,
+            "row": 0,
+            "id": "c0_r0",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "snow_wood_ridge_west",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 8,
+            "desktopTriangles": 9400,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4300
+          },
+          {
+            "col": 1,
+            "row": 0,
+            "id": "c1_r0",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "snow_bridge_spawn",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 9,
+            "desktopTriangles": 11100,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5100
+          },
+          {
+            "col": 2,
+            "row": 0,
+            "id": "c2_r0",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "buried_snow_tram_cove",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12300,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5700
+          },
+          {
+            "col": 3,
+            "row": 0,
+            "id": "c3_r0",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": -48,
+            "zMax": -24,
+            "themeTag": "warm_cabin_village",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 11,
+            "desktopTriangles": 13100,
+            "mobileLowPerfDrawCalls": 7,
+            "mobileLowPerfTriangles": 6000
+          },
+          {
+            "col": 0,
+            "row": 1,
+            "id": "c0_r1",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "crystal_cluster_slope",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 9,
+            "desktopTriangles": 11600,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5400
+          },
+          {
+            "col": 1,
+            "row": 1,
+            "id": "c1_r1",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "emerald_hotspring_upper",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 11,
+            "desktopTriangles": 13400,
+            "mobileLowPerfDrawCalls": 7,
+            "mobileLowPerfTriangles": 6200
+          },
+          {
+            "col": 2,
+            "row": 1,
+            "id": "c2_r1",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "emerald_hotspring_lower",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12200,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5600
+          },
+          {
+            "col": 3,
+            "row": 1,
+            "id": "c3_r1",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": -24,
+            "zMax": 0,
+            "themeTag": "pine_snow_ledge",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 8,
+            "desktopTriangles": 9800,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4500
+          },
+          {
+            "col": 0,
+            "row": 2,
+            "id": "c0_r2",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "glacier_arch_west",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 8,
+            "desktopTriangles": 10400,
+            "mobileLowPerfDrawCalls": 5,
+            "mobileLowPerfTriangles": 4800
+          },
+          {
+            "col": 1,
+            "row": 2,
+            "id": "c1_r2",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "snow_stone_viaduct",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 10,
+            "desktopTriangles": 12500,
+            "mobileLowPerfDrawCalls": 6,
+            "mobileLowPerfTriangles": 5800
+          },
+          {
+            "col": 2,
+            "row": 2,
+            "id": "c2_r2",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "ice_sanctuary_spire",
+            "walkable": true,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 11,
+            "desktopTriangles": 13900,
+            "mobileLowPerfDrawCalls": 7,
+            "mobileLowPerfTriangles": 6500
+          },
+          {
+            "col": 3,
+            "row": 2,
+            "id": "c3_r2",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": 0,
+            "zMax": 24,
+            "themeTag": "east_ice_ravine",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 5,
+            "desktopTriangles": 5200,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 2400
+          },
+          {
+            "col": 0,
+            "row": 3,
+            "id": "c0_r3",
+            "xMin": -60,
+            "xMax": -30,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "aurora_peaks_west",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 3900,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 1900
+          },
+          {
+            "col": 1,
+            "row": 3,
+            "id": "c1_r3",
+            "xMin": -30,
+            "xMax": 0,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "aurora_peaks_center",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 4100,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 2000
+          },
+          {
+            "col": 2,
+            "row": 3,
+            "id": "c2_r3",
+            "xMin": 0,
+            "xMax": 30,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "aurora_peaks_east",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 4,
+            "desktopTriangles": 4000,
+            "mobileLowPerfDrawCalls": 3,
+            "mobileLowPerfTriangles": 1900
+          },
+          {
+            "col": 3,
+            "row": 3,
+            "id": "c3_r3",
+            "xMin": 30,
+            "xMax": 60,
+            "zMin": 24,
+            "zMax": 48,
+            "themeTag": "frozen_horizon_ridge",
+            "walkable": false,
+            "hasHeightfieldCollision": true,
+            "desktopDrawCalls": 3,
+            "desktopTriangles": 3200,
+            "mobileLowPerfDrawCalls": 2,
+            "mobileLowPerfTriangles": 1500
+          }
+        ]
+      },
+      "lodTiers": {
+        "LOD0": {
+          "minM": 0,
+          "maxM": 28,
+          "rule": "蓬松积雪次表面冰蓝边缘、透明冰晶折射、温泉水汽与完整脚步雪印"
+        },
+        "LOD1": {
+          "minM": 28,
+          "maxM": 70,
+          "rule": "木屋暖窗自发光材质、合批冰晶与雪松林、保留石桥碰撞"
+        },
+        "LOD2": {
+          "minM": 70,
+          "maxM": 160,
+          "rule": "粉白夕照大雪山剪影、简化冰雕神殿尖塔与冷紫空气透视雾"
+        },
+        "culledBeyondM": 160,
+        "instancedMeshGroups": [
+          "snow_pines",
+          "ice_crystals",
+          "cabin_lanterns",
+          "hotspring_boulders"
+        ]
+      },
+      "performanceBudget": {
+        "desktopMaxDrawCalls": 95,
+        "mobileLowPerfMaxDrawCalls": 60,
+        "desktopMaxTriangles": 120000,
+        "mobileLowPerfMaxTriangles": 55000,
+        "wechatMainPackageMaxMB": 4,
+        "wechatSubpackageEstimatedMB": 2.9,
+        "webglContextCount": 1
+      },
+      "collisionSystem": {
+        "terrainHeightfieldChunkCount": 16,
+        "proxies": [
+          {
+            "id": "snow_arch_bridge_spawn",
+            "chunk": "c1_r0",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": -22,
+              "maxX": -4,
+              "minY": 14,
+              "maxY": 16,
+              "minZ": -44,
+              "maxZ": -28
+            }
+          },
+          {
+            "id": "warm_cabin_village_deck",
+            "chunk": "c3_r0",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": 32,
+              "maxX": 56,
+              "minY": 8,
+              "maxY": 10,
+              "minZ": -42,
+              "maxZ": -26
+            }
+          },
+          {
+            "id": "buried_tram_solid",
+            "chunk": "c2_r0",
+            "shape": "convex_proxy",
+            "role": "solid",
+            "boundsM": {
+              "minX": 6,
+              "maxX": 18,
+              "minY": 6,
+              "maxY": 11,
+              "minZ": -39,
+              "maxZ": -31
+            }
+          },
+          {
+            "id": "emerald_hotspring_water",
+            "chunk": "c1_r1",
+            "shape": "box",
+            "role": "water",
+            "boundsM": {
+              "minX": -26,
+              "maxX": 22,
+              "minY": 2,
+              "maxY": 5.5,
+              "minZ": -20,
+              "maxZ": -2
+            }
+          },
+          {
+            "id": "snow_stone_viaduct_deck",
+            "chunk": "c1_r2",
+            "shape": "box",
+            "role": "walkable",
+            "boundsM": {
+              "minX": -24,
+              "maxX": 4,
+              "minY": 15,
+              "maxY": 17,
+              "minZ": 2,
+              "maxZ": 14
+            }
+          },
+          {
+            "id": "ice_sanctuary_spire_solid",
+            "chunk": "c2_r2",
+            "shape": "cylinder",
+            "role": "solid",
+            "boundsM": {
+              "minX": 10,
+              "maxX": 20,
+              "minY": 12,
+              "maxY": 30,
+              "minZ": 10,
+              "maxZ": 20
+            }
+          },
+          {
+            "id": "snow_valley_perimeter_guard",
+            "chunk": "c1_r3",
+            "shape": "box",
+            "role": "boundary",
+            "boundsM": {
+              "minX": -60,
+              "maxX": 60,
+              "minY": 0,
+              "maxY": 35,
+              "minZ": 46,
+              "maxZ": 48
+            }
+          }
+        ],
+        "navigationGraph": {
+          "startNode": "snow_bridge_spawn",
+          "midHubNode": "emerald_hotspring_terraces",
+          "landmarkNode": "ice_sanctuary_spire",
+          "nodes": [
+            "snow_bridge_spawn",
+            "warm_cabin_village",
+            "emerald_hotspring_terraces",
+            "snow_stone_viaduct",
+            "ice_sanctuary_spire",
+            "crystal_slide_return"
+          ],
+          "edges": [
+            [
+              "snow_bridge_spawn",
+              "emerald_hotspring_terraces"
+            ],
+            [
+              "snow_bridge_spawn",
+              "warm_cabin_village"
+            ],
+            [
+              "warm_cabin_village",
+              "emerald_hotspring_terraces"
+            ],
+            [
+              "emerald_hotspring_terraces",
+              "snow_stone_viaduct"
+            ],
+            [
+              "snow_stone_viaduct",
+              "ice_sanctuary_spire"
+            ],
+            [
+              "ice_sanctuary_spire",
+              "crystal_slide_return"
+            ],
+            [
+              "crystal_slide_return",
+              "snow_bridge_spawn"
+            ]
+          ]
+        }
+      },
+      "readyPrompt": "16:9 wide-angle elevated Nintendo 3D diorama vista, strictly lineless Octane/Blender miniature PBR plush snow & translucent ice crystal render (NO 2D black outlines, NO cel-shading). Reserve 30% crisp winter twilight sky with soft emerald & sakura-pink aurora ribbon above distant peaks, nothing clipped at top edge. On foreground snow-covered stone-wood bridge, a small cute pastel-green frog wearing a coral-red knit scarf in 45-degree 3/4 pose showing its cream-white belly leaves round footprints and a grounded ice-blue contact shadow directly under feet (NO glowing floor ring). Overlooking wide terraced emerald geothermal hotspring pools rising gentle steam, translucent ice crystal clusters, buried vintage tram, warm-lit cozy cabins with pine/snowflake carved emblems (NO text), snowy viaduct and ice spire landmark. ZERO text, ZERO letters, ZERO numbers, ZERO UI."
+    }
+  ]
+}

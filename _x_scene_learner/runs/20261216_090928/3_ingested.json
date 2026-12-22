@@ -1,0 +1,142 @@
+{
+  "stage": "3_ingest",
+  "run_id": "20261216_090928",
+  "ingested_at": "2026-12-16T09:09:37+08:00",
+  "new_knowledge_count": 1,
+  "new_visual_count": 0,
+  "duplicate_blocked_at_ingest": 0,
+  "total_knowledge_entries": 10,
+  "total_visual_items": 0,
+  "new_entries": [
+    {
+      "entry_id": "KB-1414575D",
+      "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+      "author": "James Tusha (@signalspikedev)",
+      "fetched_at": "2026-12-16T09:09:37+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+      "keywords": [
+        "volumetric",
+        "fog",
+        "modular",
+        "godot",
+        "unreal",
+        "unity"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-1414575D",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-1414575D",
+            "track": "fantasy_floating_landscapes",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+            "keywords": [
+              "volumetric",
+              "fog",
+              "modular",
+              "godot",
+              "unreal",
+              "unity"
+            ],
+            "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+            "author": "James Tusha (@signalspikedev)"
+          },
+          "rationale": "来自 James Tusha (@signalspikedev) 的 工具与插件线索，可复用到 unreal 管线",
+          "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+          "author": "James Tusha (@signalspikedev)",
+          "entry_id": "KB-1414575D"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "godot",
+          "key": "godot_KB-1414575D",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-1414575D",
+            "track": "fantasy_floating_landscapes",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+            "keywords": [
+              "volumetric",
+              "fog",
+              "modular",
+              "godot",
+              "unreal",
+              "unity"
+            ],
+            "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+            "author": "James Tusha (@signalspikedev)"
+          },
+          "rationale": "来自 James Tusha (@signalspikedev) 的 工具与插件线索，可复用到 godot 管线",
+          "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+          "author": "James Tusha (@signalspikedev)",
+          "entry_id": "KB-1414575D"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-1414575D",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-1414575D",
+            "engines": [
+              "unreal",
+              "godot",
+              "unity"
+            ],
+            "summary": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+            "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+            "author": "James Tusha (@signalspikedev)"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+          "author": "James Tusha (@signalspikedev)",
+          "entry_id": "KB-1414575D"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_fantasy_floating_landscapes",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+          "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+          "author": "James Tusha (@signalspikedev)",
+          "entry_id": "KB-1414575D"
+        },
+        {
+          "section": "candidate_parameters",
+          "subsection": null,
+          "key": "structure_fantasy_floating_landscapes",
+          "op": "set_key",
+          "value": "优先白模体块与人类尺度参照物定纵深，复用模块化套件与 Trim Sheet 降绘制开销",
+          "rationale": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+          "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+          "author": "James Tusha (@signalspikedev)",
+          "entry_id": "KB-1414575D"
+        }
+      ],
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "engines": [
+        "unreal",
+        "godot",
+        "unity"
+      ],
+      "x_status_id": "2125457256393413061",
+      "content_fingerprint": "2981cfdd2411448c0b7fc636",
+      "image_fingerprint": null,
+      "published_raw": "November 25, 2026",
+      "external_links": [
+        "https://t.co/dRNGQ24IDn"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_090928"
+    }
+  ],
+  "new_visuals": []
+}

@@ -1,0 +1,63 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261215_224933",
+  "started_at": "2026-12-15T22:49:33+08:00",
+  "finished_at": "2026-12-15T22:49:50+08:00",
+  "since_timestamp": "2026-12-15T22:48:42+08:00",
+  "track_id": "stylized_indie_gems",
+  "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+  "tbs_used": "qdr:w",
+  "queries_executed": [
+    "site:x.com inurl:/status/ (\"indiedev\" OR \"indiegame\" OR \"godot\" OR \"unity\" OR \"b3d\") (stylized OR diorama OR painterly OR toon OR \"low poly\") (environment OR shader OR lighting OR breakdown)"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 982,
+  "items": [
+    {
+      "source_url": "https://x.com/mrdoob/all",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": null,
+      "author": "x.com",
+      "author_url": "",
+      "title": "mrdoob",
+      "snippet": "#Unity #VFX #Shader #Realtime. Content warning: Adult Content. X labeled this post as containing Adult Content. Show. 82 replies, 351 reposts, 6798 likes ...",
+      "content_text": "mrdoob #Unity #VFX #Shader #Realtime. Content warning: Adult Content. X labeled this post as containing Adult Content. Show. 82 replies, 351 reposts, 6798 likes ...",
+      "published_raw": null,
+      "external_links": [],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "aa74765123c69e3c6e285a26",
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "search_snippet",
+      "fetched_at": "2026-12-15T22:49:48+08:00"
+    },
+    {
+      "source_url": "https://x.com/andreysuperior/status/2131879439734558806",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2131879439734558806",
+      "author": "Superior (@andreysuperior)",
+      "author_url": "https://x.com/andreysuperior",
+      "title": "10 Ways to Make Money With GPT-6.3 Astra",
+      "snippet": "Here are photos of [OBJECT] from [NUMBER] angles. Make a low-poly 3D model of it for [ROBLOX / UNITY / A WEBSITE], under [NUMBER] triangles, real proportions.",
+      "content_text": "https://t.co/ZrfCLipraN — Superior (@andreysuperior) December 12, 2026",
+      "published_raw": "December 12, 2026",
+      "external_links": [
+        "https://t.co/ZrfCLipraN"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "b98c06511c4c218e44f7f744",
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-15T22:49:50+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

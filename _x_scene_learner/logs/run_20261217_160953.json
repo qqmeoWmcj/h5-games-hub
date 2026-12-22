@@ -1,0 +1,32 @@
+{
+  "run_id": "20261217_160953",
+  "started_at": "2026-12-17T16:09:53+08:00",
+  "finished_at": "2026-12-17T16:10:22+08:00",
+  "since_timestamp": "2026-12-17T15:09:52+08:00",
+  "track_id": "scifi_megastructures",
+  "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+  "collected_count": 3,
+  "dedup_new_count": 1,
+  "ingested_knowledge_count": 1,
+  "ingested_visual_count": 0,
+  "skip_reason_counts": {
+    "duplicate_content_fingerprint": 1,
+    "irrelevant_to_game_scene": 1
+  },
+  "failures": [],
+  "degraded_events": [],
+  "credits_estimated": 3,
+  "firecrawl_remaining_credits": 941,
+  "config_applied": false,
+  "config_preview_summary": {
+    "added": 1,
+    "modified": 0,
+    "removed": 0,
+    "conflicts": 0
+  },
+  "pending_diff_json": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/knowledge/pending-diffs/diff_20261217_160953.json",
+  "pending_diff_md": "_x_scene_learner/knowledge/pending-diffs/diff_20261217_160953.md",
+  "tuning_recommendations": [
+    "近 5 轮平均命中率偏低（6.7% < 20%）：建议检查日志中的跳过原因分布，收紧高噪音关键词并向 inbox/manual_urls.txt 补充高质种子帖。"
+  ]
+}

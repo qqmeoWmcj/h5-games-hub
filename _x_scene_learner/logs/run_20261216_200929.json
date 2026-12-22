@@ -1,0 +1,29 @@
+{
+  "run_id": "20261216_200929",
+  "started_at": "2026-12-16T20:09:29+08:00",
+  "finished_at": "2026-12-16T20:09:52+08:00",
+  "since_timestamp": "2026-12-16T19:36:18+08:00",
+  "track_id": "scifi_megastructures",
+  "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+  "collected_count": 3,
+  "dedup_new_count": 2,
+  "ingested_knowledge_count": 2,
+  "ingested_visual_count": 0,
+  "skip_reason_counts": {
+    "duplicate_image_fingerprint": 1
+  },
+  "failures": [],
+  "degraded_events": [],
+  "credits_estimated": 3,
+  "firecrawl_remaining_credits": 956,
+  "config_applied": false,
+  "config_preview_summary": {
+    "added": 4,
+    "modified": 0,
+    "removed": 0,
+    "conflicts": 0
+  },
+  "pending_diff_json": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/knowledge/pending-diffs/diff_20261216_200929.json",
+  "pending_diff_md": "_x_scene_learner/knowledge/pending-diffs/diff_20261216_200929.md",
+  "tuning_recommendations": []
+}

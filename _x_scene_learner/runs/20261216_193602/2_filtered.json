@@ -1,0 +1,69 @@
+{
+  "stage": "2_filter",
+  "run_id": "20261216_193602",
+  "processed_at": "2026-12-16T19:36:18+08:00",
+  "track_id": "ancient_ruins_temples",
+  "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+  "stats": {
+    "total_collected": 3,
+    "dedup_new_total": 1,
+    "accepted_knowledge": 1,
+    "accepted_visual_pool": 0,
+    "skipped_total": 2,
+    "hit_rate": 0.333
+  },
+  "skip_reason_counts": {
+    "duplicate_url": 2
+  },
+  "accepted_knowledge": [
+    {
+      "source_url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+      "domain": "80.lv",
+      "is_x": false,
+      "x_status_id": null,
+      "author": "80.lv",
+      "author_url": "",
+      "title": "How to Create a Mystical Mushroom Tree in Unreal Engine 5",
+      "snippet": "0\n\nSave\n\nCopy Link\n\nShare\n\n3D Environment Artist\n\nInterviewed by\n\n[Gloria Levine](https://80.lv/author/gloria-levine)\n\n01 December 2026\n\n# Creating a Mystical Mushroom Tree in Unreal Engine 5\n## Introduction\nI spent a year working on the project, but unfortunately, it never came out.\n\n## UVs & Topology\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n## Texturing\nOne of the challenges here was maintaining the original shape and avoiding adding too much noise; otherwise, the silhouette would be lost.\n\n[Inlightan trunk texture](https://www.youtube.com/watch?v=VssDm6pcHX0) [80 Level](https://www.youtube.com/channel/UCI8IFlI7_0xU9Dc60xoZuiA)\n\n80 Level24.3K subscribers\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\nHere's a breakdown of the layers, some of which are based on generators and masks, while others are hand-painted. I didn't use any premade tileable textures except for the one I made for the trunk.\n\n[Inlightan layers painter](https://www.youtube.com/watch?v=LLTmz8uWcUY) [80 Level](https://www.youtube.com/channel/UCI8IFlI7_0xU9Dc60xoZuiA)\n\n80 Level24.3K subscribers\n\n## Conclusion\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)",
+      "content_text": "How to Create a Mystical Mushroom Tree in Unreal Engine 5 0\n\nSave\n\nCopy Link\n\nShare\n\n3D Environment Artist\n\nInterviewed by\n\n[Gloria Levine](https://80.lv/author/gloria-levine)\n\n01 December 2026\n\n# Creating a Mystical Mushroom Tree in Unreal Engine 5\n## Introduction\nI spent a year working on the project, but unfortunately, it never came out.\n\n## UVs & Topology\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n## Texturing\nOne of the challenges here was maintaining the original shape and avoiding adding too much noise; otherwise, the silhouette would be lost.\n\n[Inlightan trunk texture](https://www.youtube.com/watch?v=VssDm6pcHX0) [80 Level](https://www.youtube.com/channel/UCI8IFlI7_0xU9Dc60xoZuiA)\n\n80 Level24.3K subscribers\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\nHere's a breakdown of the layers, some of which are based on generators and masks, while others are hand-painted. I didn't use any premade tileable textures except for the one I made for the trunk.\n\n[Inlightan layers painter](https://www.youtube.com/watch?v=LLTmz8uWcUY) [80 Level](https://www.youtube.com/channel/UCI8IFlI7_0xU9Dc60xoZuiA)\n\n80 Level24.3K subscribers\n\n## Conclusion\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)\n\n![zoom-icon](https://cdn.80.lv/static/icons/zoom-icon.svg)",
+      "published_raw": null,
+      "external_links": [],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "2a1217b8c0dfbd909b67d3cb",
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "search_snippet",
+      "fetched_at": "2026-12-16T19:36:18+08:00",
+      "asset_type": "教程长帖",
+      "relevance_score": 4,
+      "positive_hits": [
+        "environment art",
+        "3d environment",
+        "breakdown",
+        "unreal"
+      ],
+      "craft_hits": [
+        "breakdown"
+      ],
+      "ai_slop_warnings": [],
+      "route": "knowledge"
+    }
+  ],
+  "accepted_visual": [],
+  "skipped": [
+    {
+      "source_url": "https://gamesartist.co.uk/the-last-vow",
+      "author": "gamesartist.co.uk",
+      "skip_reason": "duplicate_url",
+      "note": "来源链接已收录"
+    },
+    {
+      "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+      "author": "80.lv",
+      "skip_reason": "duplicate_url",
+      "note": "来源链接已收录"
+    }
+  ]
+}

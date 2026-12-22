@@ -1,0 +1,19 @@
+{
+  "diff_id": "diff_20261217_100928",
+  "run_id": "20261217_100928",
+  "generated_at": "2026-12-17T10:09:37+08:00",
+  "status": "pending_confirmation",
+  "target_config": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/project/scene-config.json",
+  "summary": {
+    "added": 0,
+    "modified": 0,
+    "removed": 0,
+    "conflicts": 0
+  },
+  "added": [],
+  "modified": [],
+  "removed": [],
+  "conflicts": [],
+  "applied_at": null,
+  "snapshot_before_apply": null
+}

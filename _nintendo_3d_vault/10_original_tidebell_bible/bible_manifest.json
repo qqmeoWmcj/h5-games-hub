@@ -1,0 +1,721 @@
+{
+  "schemaVersion": "1.0.0",
+  "createdAt": "2026-12-08T10:59:35+08:00",
+  "title": "奶蛙：潮铃圣屿 / Tidebell Sanctuary",
+  "flowProjectId": "960a2d6d-5245-4bda-8603-cf9fd0a7fb83",
+  "flowProjectTitle": "Naiwa Tidebell Original",
+  "profile": "jackma6666",
+  "model": "nano2",
+  "aspect": "16:9",
+  "creditsBefore": 1050,
+  "deprecatedLegacyProject": "ecd24147-e812-4a27-a6c0-4f5e71dd99cf",
+  "whitelistRefs": {
+    "REF_NAIWA_SHEET": "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+    "REF_NAIWA_34": "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_2.png",
+    "REF_NAIWA_CLOSE": "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/nailoong_naiwa.png",
+    "REF_CC0_BRICK": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png",
+    "REF_CC0_ROCK": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png"
+  },
+  "selfS01Path": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg",
+  "shots": {
+    "M01": {
+      "id": "M01",
+      "batch": "P0",
+      "title": "全岛 45° 等距立体大地图总览（`--ref`: `REF_CC0_BRICK`, `REF_CC0_ROCK`）",
+      "refKeys": [
+        "REF_CC0_BRICK",
+        "REF_CC0_ROCK"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "081d6375-93ac-481f-a256-843388de1cc6",
+          "workflow_id": "9241d781-609d-4371-8318-faed63d0fe22",
+          "seed": 1990763861,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-08/081d6375-93ac-481f-a256-843388de1cc6_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/M01_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/M01_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 870980,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 118.5,
+          "createdAt": "2026-12-08T03:01:37.861581+00:00",
+          "review": {
+            "critic": "Tidebell Critic P0A",
+            "score": 8.6,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "5大互联分区完整落位(前下Z1渔湾码头/左中Z2梯田水车/中央Z3圆拱水神殿/右中Z4玄武岩双瀑裂谷/后中Z5云顶钟塔)，零文字零UI图钉零指南针",
+            "summary": "浅暖灰海岸石灰岩与深青灰玄武岩对比鲜明，自然橄榄绿苔藓与暖黄铜/氧化铜绿潮铃一致，暗部清晰无死黑，仅Z4输水管略带工程感且Z3壁龛略偏尖拱"
+          }
+        }
+      },
+      "recommendedVersion": "v1"
+    },
+    "S01": {
+      "id": "S01",
+      "batch": "P0",
+      "title": "新图 A：宏伟远景全景主视觉（`--ref`: `REF_NAIWA_SHEET`, `REF_NAIWA_34`, `REF_CC0_BRICK`, `REF_CC0_ROCK`）",
+      "refKeys": [
+        "REF_NAIWA_SHEET",
+        "REF_NAIWA_34",
+        "REF_CC0_BRICK",
+        "REF_CC0_ROCK"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "a0d096bb-16db-438a-a060-22c4e6e50eb3",
+          "workflow_id": "f2aeb4e2-f665-465b-aadd-d9733976fbe8",
+          "seed": 1143106327,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/a0d096bb-16db-438a-a060-22c4e6e50eb3_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/S01_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 822656,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_2.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 122.8,
+          "createdAt": "2026-12-09T03:51:22.109308+00:00",
+          "review": {
+            "critic": "Tidebell Critic P0A",
+            "score": 5.5,
+            "vetoTriggered": true,
+            "vetoReasons": [
+              "红线4(主角比例违例): 左下前景奶蛙垂直画高占整图约29%(28%-30%)，超出<=16.7%(1/6)上限"
+            ],
+            "scaleNote": "奶蛙垂直画高约28%-30%，位于左下铺砖石台；4层纵深、同心水纹/叶脉浮雕神殿与远景高架桥清晰，外观契合原版奶蛙",
+            "summary": "世界观建筑、材质、同心水纹/叶脉浮雕及暗部可读性极佳且零侵权，但前景奶蛙占比过大削弱尺度反差，触发红线4需重绘v2拉远镜位"
+          }
+        },
+        "v2": {
+          "version": "v2",
+          "media_name": "c46fedae-5e2c-4150-8431-d00bfb2848e7",
+          "workflow_id": "d23ff765-7f4d-4c13-b3f7-4a9b19e546ea",
+          "seed": 591124029,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/c46fedae-5e2c-4150-8431-d00bfb2848e7_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/S01_v2.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 847489,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_2.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 87.1,
+          "createdAt": "2026-12-09T03:54:14.128118+00:00",
+          "review": {
+            "critic": "Tidebell Critic P0A",
+            "score": 6.4,
+            "vetoTriggered": true,
+            "vetoReasons": [
+              "红线4(主角比例违例): 左下前景奶蛙垂直画高约20%-22%(~21%)，仍略高于<=16.7%(1/6)阈值(已达v2重绘上限，择优保留v2并如实标注)"
+            ],
+            "scaleNote": "奶蛙垂直画高约20%-22%(头顶约59%、脚底约80%-81%)，较v1(~29%)明显缩小；补齐正面奶油白腹缘与右下深青灰柱状玄武岩陡崖；4层纵深完整",
+            "summary": "外貌忠实度与双岩质(石灰岩+玄武岩)完整度优于v1，暗部可读且零侵权零UI；仅主角占比~21%略超16.7%且中央主拱顶同心水纹/叶脉浮雕较v1偏简化",
+            "acceptedAfterV2Cap": true
+          }
+        }
+      },
+      "recommendedVersion": "v2"
+    },
+    "S02": {
+      "id": "S02",
+      "batch": "P0",
+      "title": "新图 B：中景神殿主玩区与 PBR 标杆（`--ref`: `REF_NAIWA_SHEET`, `REF_NAIWA_34`, `REF_NAIWA_CLOSE`, `REF_CC0_BRICK`, `REF_CC0_ROCK`, `SELF_S01`）",
+      "refKeys": [
+        "REF_NAIWA_SHEET",
+        "REF_NAIWA_34",
+        "REF_NAIWA_CLOSE",
+        "REF_CC0_BRICK",
+        "REF_CC0_ROCK",
+        "SELF_S01"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "ab8d7d0c-f5da-4cad-b67a-26dc334df21d",
+          "workflow_id": "de57e4f3-21c4-489c-818c-fe2fbeae45fb",
+          "seed": 801393532,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/ab8d7d0c-f5da-4cad-b67a-26dc334df21d_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S02_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/S02_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 873694,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_2.png",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/nailoong_naiwa.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 313.8,
+          "createdAt": "2026-12-09T04:02:12.206128+00:00",
+          "review": {
+            "critic": "Tidebell Critic P0B",
+            "score": 8.8,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "奶蛙垂直画高约37.1%(y=379-664/768px)，未超过40%红线；嘴以上头高约占角色1/5；与S01_v2海岸石灰岩时代同源",
+            "summary": "奶蛙4指/3趾、实心翠绿眼环+纯黑瞳(零眼白高光)、无眼包、裸态及水洼倒影100%忠实；双石柱见叶脉浅浮雕、湿水洼与干燥苔藓砖粗糙度对比极强，零现代违例或文字UI"
+          }
+        }
+      },
+      "recommendedVersion": "v1"
+    },
+    "MAT01": {
+      "id": "MAT01",
+      "batch": "P0",
+      "title": "8 格 PBR 材质球与无缝地表标杆（`--ref`: `REF_CC0_BRICK`, `REF_CC0_ROCK`）",
+      "refKeys": [
+        "REF_CC0_BRICK",
+        "REF_CC0_ROCK"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "bda2c21d-982a-47c3-a0d2-e9bcfdcfbc91",
+          "workflow_id": "92ea2865-668b-4d6f-a627-5d2976c1dc30",
+          "seed": 1227209816,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/bda2c21d-982a-47c3-a0d2-e9bcfdcfbc91_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/MAT01_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/MAT01_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 700748,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 70.0,
+          "createdAt": "2026-12-09T04:03:24.203844+00:00",
+          "review": {
+            "critic": "Tidebell Critic P0B",
+            "score": 9.5,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "严格2行x4列共8组独立PBR材质球与倒角底板，视角间距统一，零文字数字",
+            "summary": "石灰岩砖/湿玄武岩/苔草砂砾/清澈焦散水/锤纹黄铜与铜绿/浮木黄麻布/深靛灰盐壳淤泥/奶蛙软胶渐变8项PBR对比极其清晰，暗部无死黑，零UI框与描边"
+          }
+        }
+      },
+      "recommendedVersion": "v1"
+    },
+    "ARC01": {
+      "id": "ARC01",
+      "batch": "P1",
+      "title": "原创建筑模块化套件与 5 大可玩机关（`--ref`: `SELF_S01`, `REF_CC0_BRICK`, `REF_CC0_ROCK`）",
+      "refKeys": [
+        "SELF_S01",
+        "REF_CC0_BRICK",
+        "REF_CC0_ROCK"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "f9b4ed26-9f3c-4339-8cc4-65b7d518df51",
+          "workflow_id": "a0b5b3c3-1934-473c-9320-460f7f8a51c4",
+          "seed": 1640745850,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/f9b4ed26-9f3c-4339-8cc4-65b7d518df51_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/ARC01_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/ARC01_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 548651,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 85.6,
+          "createdAt": "2026-12-09T04:07:26.285314+00:00",
+          "review": {
+            "critic": "Tidebell Critic P1A",
+            "score": 4.5,
+            "vetoTriggered": true,
+            "vetoReasons": [
+              "红线3(画风硬伤/零文字违例): 底部横排出现5组黑色英文标注文字，且木梯/锚桩/鼓面/水闸框带有明显2D深色轮廓描边线",
+              "红线4&5(结构与浮雕偏差): 上排6件未平齐排列、拱门为半圆非倒水滴、石阶9级非6级、主体石面缺乏清晰同心水纹/叶脉浅浮雕"
+            ],
+            "scaleNote": "共11组模块齐全(上排6建筑模块错落排列+下排5交互机关带底部英文标签)",
+            "summary": "功能辨识度与灰白石灰岩/橄榄绿苔藓/氧化铜绿配色基本延续S01_v2，但底部出现5处英文标签与局部2D暗线描边触发一票否决，需重绘v2"
+          }
+        },
+        "v2": {
+          "version": "v2",
+          "media_name": "0067c7d2-715f-4d22-a15f-e40c8919e165",
+          "workflow_id": "cc4a6322-980c-493c-ac6d-7016e9b75516",
+          "seed": 122413364,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/0067c7d2-715f-4d22-a15f-e40c8919e165_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/ARC01_v2.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/ARC01_v2.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 529725,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 86.7,
+          "createdAt": "2026-12-09T05:33:56.753440+00:00",
+          "review": {
+            "critic": "Tidebell Critic P1A",
+            "score": 8.8,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "整齐上6下5共11组模块，零文字零箭头零蓝图线；倒水滴拱门+6级半圆阶+石柱组合+低残垣+U形带水石渠+铜绿水闸框对齐平齐",
+            "summary": "彻底清除v1底部5组英文标签，补全倒水滴拱、同心水纹/波浪/叶脉浅浮雕及与S01_v2同源的海岸石灰岩/氧化铜绿质感，仅保留极细轻度轮廓修饰线(不触发2D描边红线)"
+          }
+        }
+      },
+      "recommendedVersion": "v2"
+    },
+    "CHR01": {
+      "id": "CHR01",
+      "batch": "P1",
+      "title": "主角奶蛙 6 组核心动作与表情（`--ref`: `REF_NAIWA_SHEET`, `REF_NAIWA_34`, `REF_NAIWA_CLOSE`）",
+      "refKeys": [
+        "REF_NAIWA_SHEET",
+        "REF_NAIWA_34",
+        "REF_NAIWA_CLOSE"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "57934f6c-655b-4253-a758-0228cb1e0055",
+          "workflow_id": "a228047c-3732-44df-9d54-1ed89d768e12",
+          "seed": 878571199,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/57934f6c-655b-4253-a758-0228cb1e0055_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/CHR01_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/CHR01_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 368431,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_2.png",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/nailoong_naiwa.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 72.7,
+          "createdAt": "2026-12-09T04:08:41.005640+00:00",
+          "review": {
+            "critic": "Tidebell Critic P1B",
+            "score": 6.5,
+            "vetoTriggered": true,
+            "vetoReasons": [
+              "红线2(奶蛙失真/多指): 上右格(高跳顶点)与下右格(胜利轻跳)高举的左右4只手掌均错误生成为5根分离手指(违反4指圆钝手套手契约)，且该两格姿态高度雷同"
+            ],
+            "scaleNote": "严格2行x3列共6个全身动作，零文字零边框零水印；全部6格双脚均为3趾，上左/上中/下左为4指，上右/下右为5指",
+            "summary": "身材比例、黄橙渐变、奶油白椭圆腹、深灰褐四肢渐变、零眼白高光翠绿环眼与光头裸态均高度还原，但上右与下右两格举手出现5指且动作雷同，需重绘v2"
+          }
+        },
+        "v2": {
+          "version": "v2",
+          "media_name": "39aae5aa-4f7d-4376-bb30-07676d6fd2ab",
+          "workflow_id": "10d08d82-0d8f-4fda-98d5-71a393e64908",
+          "seed": 208859118,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/39aae5aa-4f7d-4376-bb30-07676d6fd2ab_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/CHR01_v2.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/CHR01_v2.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 386736,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_2.png",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/nailoong_naiwa.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 114.7,
+          "createdAt": "2026-12-09T05:13:30.660546+00:00",
+          "review": {
+            "critic": "Tidebell Critic P1B",
+            "score": 9.5,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "严格2行x3列共6格全身动作，零文字边框；全部6格逐只手严格4指圆钝手套手、双脚3趾，上右高跃屈膝与下右低跃招手姿态完全拉开",
+            "summary": "彻底修复v1上右/下右5指错指，全部6格严格4指3趾、光头裸态零穿戴、头身比1/5、零眼白高光翠绿环眼+黑瞳与自然AO影100%契合原版契约"
+          }
+        }
+      },
+      "recommendedVersion": "v2"
+    },
+    "NPC01": {
+      "id": "NPC01",
+      "batch": "P1",
+      "title": "3 位原创岛屿友方 NPC（`--ref`: `REF_NAIWA_SHEET`, `SELF_S01`）",
+      "refKeys": [
+        "REF_NAIWA_SHEET",
+        "SELF_S01"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "5a30d3cb-f27c-4aae-8009-01b25164ea35",
+          "workflow_id": "ad1b7fd7-b401-43cd-9b1b-472f6a4aa155",
+          "seed": 1659257011,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/5a30d3cb-f27c-4aae-8009-01b25164ea35_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/NPC01_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/NPC01_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 388925,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 72.0,
+          "createdAt": "2026-12-09T04:09:54.996439+00:00",
+          "review": {
+            "critic": "Tidebell Critic P1A",
+            "score": 9.3,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "单行横排3位原创非人NPC(每位正/背双视角，共6个3D模型)，间隔清晰、零文字",
+            "summary": "石龟长老(同心水纹苔藓石灰岩龟壳+黄围巾+黄铜音叉)、螺壳货架行商、小水滴灵Pip(半透明青蓝水滴+铜绿铃帽配嫩叶)均原创且无第三方克隆，纯3D PBR零描边零文字"
+          }
+        }
+      },
+      "recommendedVersion": "v1"
+    },
+    "ENM01": {
+      "id": "ENM01",
+      "batch": "P1",
+      "title": "4 种原创普通敌方怪物（`--ref`: `SELF_S01`, `REF_CC0_ROCK`）",
+      "refKeys": [
+        "SELF_S01",
+        "REF_CC0_ROCK"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "a07dac99-b467-4f2a-b29c-82ab8982082a",
+          "workflow_id": "6e44810f-ca9d-4256-b02f-1a1eb8e38430",
+          "seed": 1341579795,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/a07dac99-b467-4f2a-b29c-82ab8982082a_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/ENM01_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/ENM01_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 447375,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 235.0,
+          "createdAt": "2026-12-09T04:13:52.009670+00:00",
+          "review": {
+            "critic": "Tidebell Critic P1A",
+            "score": 9.1,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "单行横排4种独立原创敌怪(盐壳卷甲虫/裂纹陶罐水偶/海螺喷嘴炮台/苔翼滑翔蝠)，数量完整、零文字",
+            "summary": "4种敌怪原创无克隆无血腥骷髅，精准落地深靛灰盐壳淤泥、氧化铜绿箍带、湿润玄武岩底座与同心螺旋石灰岩面具，纯3D PBR零文字零粗黑描边"
+          }
+        }
+      },
+      "recommendedVersion": "v1"
+    },
+    "SKN01": {
+      "id": "SKN01",
+      "batch": "P2",
+      "title": "主角 6 套可更换外观皮肤（`--ref`: `REF_NAIWA_SHEET`, `REF_NAIWA_34`, `REF_NAIWA_CLOSE`）",
+      "refKeys": [
+        "REF_NAIWA_SHEET",
+        "REF_NAIWA_34",
+        "REF_NAIWA_CLOSE"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "69291bcc-1d29-416d-8cbd-1b8436df6d74",
+          "workflow_id": "17b22062-20c1-45f7-b3e8-ba2c37c80980",
+          "seed": 718518420,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/69291bcc-1d29-416d-8cbd-1b8436df6d74_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/SKN01_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/SKN01_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 399524,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_2.png",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/nailoong_naiwa.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 98.7,
+          "createdAt": "2026-12-09T05:15:11.460857+00:00",
+          "review": {
+            "critic": "Tidebell Critic P2A",
+            "score": 8.2,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "2行x3列共6套外观皮肤(第1格保持光头裸态基准，第2-6格原创皮肤无荷叶帽无绿皮无遮眼，零文字数字)",
+            "summary": "第1格原版裸态高度还原，第2-6格原创配饰与材质变体(亚麻围巾铜铃/圆锥草帽油布肩披/铜绿头环腰带/珊瑚潜望镜/青瓷金缮苔藓)严格无荷叶帽且不遮眼；仅2/3/5格脚部退化为无趾纯色圆脚"
+          }
+        }
+      },
+      "recommendedVersion": "v1"
+    },
+    "VFX01": {
+      "id": "VFX01",
+      "batch": "P2",
+      "title": "主角 5 大核心技能 VFX 关键帧（`--ref`: `REF_NAIWA_SHEET`, `SELF_S01`）",
+      "refKeys": [
+        "REF_NAIWA_SHEET",
+        "SELF_S01"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "0f70cf9b-6705-4ed5-a31e-16b17ebb6b17",
+          "workflow_id": "f6d12e0f-176a-45ea-9ee5-edfceb0fc089",
+          "seed": 1785242540,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/0f70cf9b-6705-4ed5-a31e-16b17ebb6b17_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/VFX01_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/VFX01_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 591807,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 123.9,
+          "createdAt": "2026-12-09T05:17:17.390834+00:00",
+          "review": {
+            "critic": "Tidebell Critic P2A",
+            "score": 4.5,
+            "vetoTriggered": true,
+            "vetoReasons": [
+              "红线3(画风硬伤/2D描边): 全图5格角色、石台与水浪边缘均有明显2D黑色赛璐璐描边，脱离原版无描边3D软胶质感",
+              "红线4(技能结构与嘴型偏离): 第5格大招仅见2道绕身黄铜音环(缺第3道)且奶蛙呈大张黑口"
+            ],
+            "scaleNote": "上3下2共5格技能动作完整，全5格奶蛙光头裸态、零文字拟声词零紫粉闪电",
+            "summary": "5格动作辨识度与无文字表现合格，但全图呈2D黑线描边风格且第5格少1道音环+张大黑口，需按pure borderless 3D重绘v2"
+          }
+        },
+        "v2": {
+          "version": "v2",
+          "media_name": "2c128f02-7b5d-4aba-9f69-afbb1180aa28",
+          "workflow_id": "11dfae4b-10a2-4f92-827e-4f37f666b3ab",
+          "seed": 521337626,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/2c128f02-7b5d-4aba-9f69-afbb1180aa28_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/VFX01_v2.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/VFX01_v2.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 653258,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 102.8,
+          "createdAt": "2026-12-09T05:24:33.072905+00:00",
+          "review": {
+            "critic": "Tidebell Critic P2A",
+            "score": 8.5,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "上3下2共5格纯3D体积水/声波特效，全5格奶蛙裸态光头、4指3趾、闭合一字阴影嘴缝、零文字拟声词；第5格水柱环绕2道黄铜音环(微瑕少1道)",
+            "summary": "彻底消除v1的2D黑色赛璐璐描边与第5格张大黑口问题，全5格均为无描边3D软胶与半透明3D水效，仅第5格黄铜音环为2道且第1格为站立姿势"
+          }
+        }
+      },
+      "recommendedVersion": "v2"
+    },
+    "S03": {
+      "id": "S03",
+      "batch": "P2",
+      "title": "次级生态氛围对比双联图（`--ref`: `SELF_S01`, `REF_NAIWA_SHEET`, `REF_CC0_BRICK`, `REF_CC0_ROCK`）",
+      "refKeys": [
+        "SELF_S01",
+        "REF_NAIWA_SHEET",
+        "REF_CC0_BRICK",
+        "REF_CC0_ROCK"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "6a5d10b7-6bba-4153-b18c-67c3ba45cf39",
+          "workflow_id": "61b4b18a-0819-4bc7-b725-7de456c7a47d",
+          "seed": 765481445,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/6a5d10b7-6bba-4153-b18c-67c3ba45cf39_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S03_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/S03_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 881407,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_08_close_moss_rock_blend_pbr.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 155.6,
+          "createdAt": "2026-12-09T05:30:13.669136+00:00",
+          "review": {
+            "critic": "Tidebell Critic P2B",
+            "score": 9.1,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "16:9正中4px纯白竖向分隔细线左右对半双联；左Z1浅铃渔湾奶蛙约10%，右Z4雾钟裂谷奶蛙约9%(全裸光头无脚环)",
+            "summary": "左联晨光暖调渔湾与右联深青灰湿润玄武岩双瀑深谷冷暖对比鲜明，暗部岩层石阶木架清晰可读，建筑石灰岩圆顶、高架石桥与黄铜灯具与S01_v2高度同源，零文字零描边"
+          }
+        }
+      },
+      "recommendedVersion": "v1"
+    },
+    "BOS01": {
+      "id": "BOS01",
+      "batch": "P1",
+      "title": "关底 Boss「沉潮古钟巨像」（`--ref`: `SELF_S01`, `REF_NAIWA_SHEET`, `REF_CC0_BRICK`）",
+      "refKeys": [
+        "SELF_S01",
+        "REF_NAIWA_SHEET",
+        "REF_CC0_BRICK"
+      ],
+      "versions": {
+        "v1": {
+          "version": "v1",
+          "media_name": "84df78dd-79f5-4659-9b98-c6ff74b79668",
+          "workflow_id": "8498a1cc-9ba1-4cfd-bc4d-f245e53eaeea",
+          "seed": 1208936634,
+          "sourceLocalPath": "/Users/jackma/Downloads/gflow-cli/images/2026-12-09/84df78dd-79f5-4659-9b98-c6ff74b79668_1.jpg",
+          "vaultPath": "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/BOS01_v1.jpg",
+          "artifactPath": "/Users/jackma/.gemini/antigravity/brain/646af4e4-6de4-472d-b131-074813b12a42/tidebell_original_concepts/BOS01_v1.jpg",
+          "dimensions": {
+            "width": 1376,
+            "height": 768,
+            "format": "jpeg"
+          },
+          "sizeBytes": 698410,
+          "refs": [
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/10_original_tidebell_bible/concepts/S01_v2.jpg",
+            "/Users/jackma/Jackma/H5小游戏合集/h5-naiwa-odyssey/art-refs/raw/naiwa_ref_sheet.png",
+            "/Users/jackma/Jackma/H5小游戏合集/_nintendo_3d_vault/09_grand_scene_preprod/refs/ref_07_close_mossy_brick_pbr.png"
+          ],
+          "route": "ui",
+          "visibility": "headed",
+          "warnings": [],
+          "elapsedSec": 206.6,
+          "createdAt": "2026-12-09T05:37:29.459050+00:00",
+          "review": {
+            "critic": "Tidebell Critic P1B",
+            "score": 9.5,
+            "vetoTriggered": false,
+            "vetoReasons": [],
+            "scaleNote": "左65%大号3/4立绘+右35%正侧/正背双正交转视图；Boss右脚旁站立约1/8高的裸态光头黄色梨形奶蛙参照",
+            "summary": "倒置氧化铜绿与锤纹暖黄铜巨钟躯干(附藤壶海藻)+石灰岩柱鼓链臂+湿玄武岩短腿+颈部圆黄铜共振眼核+背部龟裂盐壳淤泥圆形弱点，纯3D PBR零文字零描边零克隆"
+          }
+        }
+      },
+      "recommendedVersion": "v1"
+    }
+  },
+  "creditsAfterM01": 1050,
+  "costPerImageMeasured": 0
+}

@@ -1,0 +1,28 @@
+{
+  "stage": "2_filter",
+  "run_id": "20261217_100928",
+  "processed_at": "2026-12-17T10:09:37+08:00",
+  "track_id": "scifi_megastructures",
+  "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+  "stats": {
+    "total_collected": 1,
+    "dedup_new_total": 0,
+    "accepted_knowledge": 0,
+    "accepted_visual_pool": 0,
+    "skipped_total": 1,
+    "hit_rate": 0.0
+  },
+  "skip_reason_counts": {
+    "duplicate_url": 1
+  },
+  "accepted_knowledge": [],
+  "accepted_visual": [],
+  "skipped": [
+    {
+      "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+      "author": "Kirk Borne (@KirkDBorne)",
+      "skip_reason": "duplicate_url",
+      "note": "来源链接已收录"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "updatedAt": "2026-12-06T00:55:36.516Z",
+  "category": "ui_packs_cc0",
+  "items": [
+    {
+      "id": "kenney:crosshair-pack",
+      "title": "Crosshair Pack",
+      "source": "kenney",
+      "category": "ui_packs_cc0",
+      "tags": [
+        "kenney",
+        "cc0",
+        "2d",
+        "hud",
+        "game ui",
+        "ui"
+      ],
+      "format": "PNG / SVG / Vector",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/crosshair-pack",
+      "previewUrl": "https://kenney.nl/media/pages/assets/crosshair-pack/6aac591d3a-1677697135/preview-400x.png",
+      "localPreview": "03_nintendo_ui_refs/previews/kenney__crosshair-pack.png",
+      "aestheticScore": 2,
+      "visualHighlights": "美学关键词命中: hud, game ui",
+      "reuseAdvice": "复用圆角控件、图标图集与弹跳缩放缓动（scale 0.92→1.06→1.0）搭建轻快 HUD",
+      "collectedAt": "2026-12-05T17:53:30.629Z"
+    },
+    {
+      "id": "kenney:input-prompts",
+      "title": "Input Prompts",
+      "source": "kenney",
+      "category": "ui_packs_cc0",
+      "tags": [
+        "kenney",
+        "cc0",
+        "input",
+        "2d",
+        "hud",
+        "game ui",
+        "ui"
+      ],
+      "format": "PNG / SVG / Vector",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/input-prompts",
+      "previewUrl": "https://kenney.nl/media/pages/assets/input-prompts/147fa257f7-1709558167/preview-steam-deck-400x.png",
+      "localPreview": "03_nintendo_ui_refs/previews/kenney__input-prompts.png",
+      "aestheticScore": 2,
+      "visualHighlights": "美学关键词命中: hud, game ui",
+      "reuseAdvice": "复用圆角控件、图标图集与弹跳缩放缓动（scale 0.92→1.06→1.0）搭建轻快 HUD",
+      "collectedAt": "2026-12-05T18:25:08.942Z"
+    },
+    {
+      "id": "kenney:mobile-controls",
+      "title": "Mobile Controls",
+      "source": "kenney",
+      "category": "ui_packs_cc0",
+      "tags": [
+        "kenney",
+        "cc0",
+        "2d",
+        "hud",
+        "game ui",
+        "ui"
+      ],
+      "format": "PNG / SVG / Vector",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/mobile-controls",
+      "previewUrl": "https://kenney.nl/media/pages/assets/mobile-controls/90787b1c18-1754738442/preview-400x.png",
+      "localPreview": "03_nintendo_ui_refs/previews/kenney__mobile-controls.png",
+      "aestheticScore": 2,
+      "visualHighlights": "美学关键词命中: hud, game ui",
+      "reuseAdvice": "复用圆角控件、图标图集与弹跳缩放缓动（scale 0.92→1.06→1.0）搭建轻快 HUD",
+      "collectedAt": "2026-12-05T18:25:11.552Z"
+    },
+    {
+      "id": "kenney:ui-pack-pixel-adventure",
+      "title": "UI Pack - Pixel Adventure",
+      "source": "kenney",
+      "category": "ui_packs_cc0",
+      "tags": [
+        "kenney",
+        "cc0",
+        "ui",
+        "2d",
+        "hud",
+        "game ui"
+      ],
+      "format": "PNG / SVG / Vector",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/ui-pack-pixel-adventure",
+      "previewUrl": "https://kenney.nl/media/pages/assets/ui-pack-pixel-adventure/07714c9849-1725434429/sample-400x.png",
+      "localPreview": "03_nintendo_ui_refs/previews/kenney__ui-pack-pixel-adventure.png",
+      "aestheticScore": 2,
+      "visualHighlights": "圆润游戏 UI / 弹跳反馈",
+      "reuseAdvice": "复用圆角控件、图标图集与弹跳缩放缓动（scale 0.92→1.06→1.0）搭建轻快 HUD",
+      "collectedAt": "2026-12-05T18:25:14.797Z"
+    },
+    {
+      "id": "kenney:ui-pack-sci-fi",
+      "title": "UI Pack - Sci-Fi",
+      "source": "kenney",
+      "category": "ui_packs_cc0",
+      "tags": [
+        "kenney",
+        "cc0",
+        "ui",
+        "2d",
+        "hud",
+        "game ui"
+      ],
+      "format": "PNG / SVG / Vector",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/ui-pack-sci-fi",
+      "previewUrl": "https://kenney.nl/media/pages/assets/ui-pack-sci-fi/00227142e5-1724181103/sample-400x.png",
+      "localPreview": "03_nintendo_ui_refs/previews/kenney__ui-pack-sci-fi.png",
+      "aestheticScore": 2,
+      "visualHighlights": "圆润游戏 UI / 弹跳反馈",
+      "reuseAdvice": "复用圆角控件、图标图集与弹跳缩放缓动（scale 0.92→1.06→1.0）搭建轻快 HUD",
+      "collectedAt": "2026-12-05T18:25:17.103Z"
+    },
+    {
+      "id": "kenney:ui-pack-adventure",
+      "title": "UI Pack - Adventure",
+      "source": "kenney",
+      "category": "ui_packs_cc0",
+      "tags": [
+        "kenney",
+        "cc0",
+        "ui",
+        "2d",
+        "hud",
+        "game ui"
+      ],
+      "format": "PNG / SVG / Vector",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/ui-pack-adventure",
+      "previewUrl": "https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample-400x.png",
+      "localPreview": "03_nintendo_ui_refs/previews/kenney__ui-pack-adventure.png",
+      "aestheticScore": 2,
+      "visualHighlights": "圆润游戏 UI / 弹跳反馈",
+      "reuseAdvice": "复用圆角控件、图标图集与弹跳缩放缓动（scale 0.92→1.06→1.0）搭建轻快 HUD",
+      "collectedAt": "2026-12-05T18:25:21.741Z"
+    },
+    {
+      "id": "kenney:board-game-icons",
+      "title": "Board Game Icons",
+      "source": "kenney",
+      "category": "ui_packs_cc0",
+      "tags": [
+        "kenney",
+        "cc0",
+        "board",
+        "2d",
+        "hud",
+        "game ui",
+        "ui"
+      ],
+      "format": "PNG / SVG / Vector",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/board-game-icons",
+      "previewUrl": "https://kenney.nl/media/pages/assets/board-game-icons/d5c5bd2f28-1674933139/preview-400x.png",
+      "localPreview": "03_nintendo_ui_refs/previews/kenney__board-game-icons.png",
+      "aestheticScore": 2,
+      "visualHighlights": "美学关键词命中: hud, game ui",
+      "reuseAdvice": "复用圆角控件、图标图集与弹跳缩放缓动（scale 0.92→1.06→1.0）搭建轻快 HUD",
+      "collectedAt": "2026-12-05T18:25:28.301Z"
+    }
+  ]
+}

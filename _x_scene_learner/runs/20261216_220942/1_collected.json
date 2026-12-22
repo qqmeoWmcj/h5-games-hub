@@ -1,0 +1,87 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261216_220942",
+  "started_at": "2026-12-16T22:09:42+08:00",
+  "finished_at": "2026-12-16T22:09:55+08:00",
+  "since_timestamp": "2026-12-16T21:09:44+08:00",
+  "track_id": "stylized_indie_gems",
+  "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:x.com -inurl:with_replies (\"threejs\" OR \"godot\" OR \"indiedev\") (lighting OR shader OR volumetric OR AAA)"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 952,
+  "items": [
+    {
+      "source_url": "https://x.com/jettelly/status/2125847020145406217",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2125847020145406217",
+      "author": "Jettelly Inc. (@jettelly)",
+      "author_url": "https://x.com/jettelly",
+      "title": "Jettelly Inc. on X: \"Why are the treetops turning purple? ...",
+      "snippet": "Our Godot shader uses camera distance to blend in a second color We walk through how to use camera distance in The Godot Shaders Bible paperback.",
+      "content_text": "Why are the treetops turning purple? Our Godot shader uses camera distance to blend in a second color 🌲 We walk through how to use camera distance in The Godot Shaders Bible paperback. ✨ https://t.co/JkodR2xxXF #godot #shaders #gamedev pic.twitter.com/LjIVBeiGTW — Jettelly Inc. (@jettelly) November 26, 2026",
+      "published_raw": "November 26, 2026",
+      "external_links": [
+        "https://t.co/JkodR2xxXF",
+        "https://t.co/LjIVBeiGTW"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "051fc1fe838fc1aa3d51484a",
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T22:09:54+08:00"
+    },
+    {
+      "source_url": "https://x.com/threejs/reposts",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": null,
+      "author": "x.com",
+      "author_url": "",
+      "title": "Reposts by Three.js (@threejs) / X",
+      "snippet": "My racing game is online, and I'm on the grid right now. Come race me. Free to play in your browser, built with @threejs. Up to eight drivers a race. Beat me if ...",
+      "content_text": "Reposts by Three.js (@threejs) / X My racing game is online, and I'm on the grid right now. Come race me. Free to play in your browser, built with @threejs. Up to eight drivers a race. Beat me if ...",
+      "published_raw": null,
+      "external_links": [],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "0be4c66a3faac558a39c2435",
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "search_snippet",
+      "fetched_at": "2026-12-16T22:09:54+08:00"
+    },
+    {
+      "source_url": "https://x.com/jettelly/status/2128962256490975462",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2128962256490975462",
+      "author": "Jettelly Inc. (@jettelly)",
+      "author_url": "https://x.com/jettelly",
+      "title": "Jettelly Inc. on X: \"Learning shaders in Unity or Godot? ...",
+      "snippet": "Learning shaders in Unity or Godot? Here's a peek inside both Shader Bibles. Which one would you open first? #unity3d #godot #shaders #gamedev.",
+      "content_text": "Learning shaders in Unity or Godot? Here’s a peek inside both Shader Bibles. 📖 Which one would you open first? 👀 #unity3d #godot #shaders #gamedev pic.twitter.com/zst3sde2S1 — Jettelly Inc. (@jettelly) December 4, 2026",
+      "published_raw": "December 4, 2026",
+      "external_links": [
+        "https://t.co/zst3sde2S1"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "d6a405724826b2810aec4f6b",
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T22:09:55+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

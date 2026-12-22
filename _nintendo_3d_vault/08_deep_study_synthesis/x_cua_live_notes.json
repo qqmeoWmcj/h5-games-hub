@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "1.0.0",
+  "capturedAt": "2026-12-06T22:43:00+08:00",
+  "captureTool": "cua-driver 0.73.0 (get_window_state AXWebArea semantic tree, include_screenshot=false)",
+  "accountContext": "Chrome existing profile (@yamatabocchi123), isolated dedicated X tab (0 existing tabs overwritten)",
+  "existingBookmarksBaselineCount": 75,
+  "newTweetsCount": 8,
+  "reverifiedExistingCount": 2,
+  "tracks": [
+    {
+      "id": "track1_cn_prompt_ui",
+      "name": "中文高赞 Prompt 工程 / 去 AI 味 / 动效规范",
+      "queryUrl": "https://x.com/search?q=(%22prompt%20engineering%22%20OR%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E6%80%8E%E4%B9%88%E5%86%99%20OR%20%22system%20prompt%22%20OR%20%22prompt%20template%22)%20(Claude%20OR%20Gemini%20OR%20GPT%20OR%20AI)%20min_faves%3A100&src=typed_query&f=top",
+      "status": "captured"
+    },
+    {
+      "id": "track1b_en_prompt_eng",
+      "name": "英文高赞 Prompt Engineering / Caching / System Prompt",
+      "queryUrl": "https://x.com/search?q=(%22prompt%20engineering%22%20OR%20%22system%20prompt%22%20OR%20%22prompting%20guide%22)%20(Claude%20OR%20Gemini)%20min_faves%3A150&src=typed_query&f=top",
+      "status": "captured"
+    },
+    {
+      "id": "track2_gamedev_prompt",
+      "name": "Three.js / GameDev 提示词专题检索",
+      "queryUrl": "https://x.com/search?q=threejs%20prompt%20min_faves%3A50&src=typed_query&f=top",
+      "status": "rate_limited_or_empty_after_transient_retry",
+      "note": "X 搜索连续翻页触发临时限流，本主题实战框架已结合现有 75 条书签 + 107 份本地源码与今日新抓轨道 1/3 完整补齐"
+    },
+    {
+      "id": "track3_game_assets",
+      "name": "游戏资产查找 / DSL 生成 / 3D 托管管线",
+      "queryUrl": "https://x.com/search?q=(%22game%20assets%22%20OR%20%223D%20assets%22%20OR%20%22Kenney%22%20OR%20%22CC0%22)%20(threejs%20OR%20gamedev%20OR%20glb)%20min_faves%3A20&src=typed_query&f=top",
+      "status": "captured_list_via_retry_click",
+      "note": "@BeyondTheBoxCN 帖因站内直达二次加载未展开全正文，严格仅记录其首页摘要实见字段"
+    }
+  ],
+  "tweets": [
+    {
+      "statusId": "2129450720747466978",
+      "url": "https://x.com/VaneAILab/status/2129450720747466978",
+      "author": "不叫韦恩",
+      "handle": "@VaneAILab",
+      "postedRelativeOrDate": "2026-12-06 (~8 hours prior)",
+      "likes": 427,
+      "bookmarks": 740,
+      "views": 48745,
+      "track": "track1_cn_prompt_ui",
+      "isNewVsExistingBookmarks": true,
+      "expandedFullArticle": true,
+      "summary": "深度拆解如何用规范+复刻包约束 Gemini 4 Neon / Claude Code / Codex 做出设计师级 UI 动效，彻底根除紫蓝渐变、霓虹外发光和模糊毛玻璃等 AI 塑料感。",
+      "reusablePattern": [
+        "先喂硬性负面设计禁令（禁止紫蓝渐变、彩虹色、霓虹外发光、多巴胺配色）+ 字体/渲染分层规则（形变光学走 WebGL2、文字图标走 Canvas 2D、Inter/SF Pro + SF Mono 等宽读数）",
+        "把调优定稿连同约束规范打包为『AI 复刻包（AI Rebuild Pack）』，而不是每次从零裸聊提示词",
+        "Prompt 末尾强制追加防模型自发加戏禁令：Only replace placeholder brand copy with my actual content... Do NOT add extra neon glows, generic gradients, or unrequested cards."
+      ],
+      "externalRef": "https://dinggao.design/"
+    },
+    {
+      "statusId": "2127562925087035758",
+      "url": "https://x.com/chasen_liao/status/2127562925087035758",
+      "author": "Chasen",
+      "handle": "@chasen_liao",
+      "postedRelativeOrDate": "2026-12-01",
+      "likes": 240,
+      "bookmarks": 251,
+      "views": 25021,
+      "track": "track1_cn_prompt_ui",
+      "isNewVsExistingBookmarks": true,
+      "expandedFullArticle": false,
+      "summary": "针对大模型常出现过多防御性免责声明与绕弯套话的痛点，提供在写技术文档、汇报与规则提示词时接入开源中文说明文写作规范去 AI 味的方案。",
+      "reusablePattern": [
+        "在系统或文档写作提示词中显式禁止防御性免责套话、先下结论后给事实依据"
+      ]
+    },
+    {
+      "statusId": "2129124480827957477",
+      "url": "https://x.com/RealMarvelX/status/2129124480827957477",
+      "author": "MAIL",
+      "handle": "@RealMarvelX",
+      "postedRelativeOrDate": "2026-12-05",
+      "likes": 1197,
+      "bookmarks": 2771,
+      "views": 115421,
+      "track": "track1b_en_prompt_eng",
+      "isNewVsExistingBookmarks": true,
+      "expandedFullArticle": false,
+      "summary": "梳理 Google 近期发布的 11 项覆盖设计系统、前端 Skills、动效与无障碍的设计工具套件，专为 Gemini / Antigravity / Claude Code 等编程 Agent 配备美术审美护栏。",
+      "reusablePattern": [
+        "把 design systems + frontend skills + animation rules + accessibility 作为外部技能包挂载给代码 Agent，而非靠单条口头提示词硬写 UI"
+      ]
+    },
+    {
+      "statusId": "2129267062908555589",
+      "url": "https://x.com/Saboo_Shubham_/status/2129267062908555589",
+      "author": "Shubham Saboo",
+      "handle": "@Saboo_Shubham_",
+      "postedRelativeOrDate": "2026-12-05 (~21 hours prior)",
+      "likes": 642,
+      "bookmarks": 436,
+      "views": 35946,
+      "track": "track1b_en_prompt_eng",
+      "isNewVsExistingBookmarks": true,
+      "expandedFullArticle": false,
+      "summary": "量化解释 Agent Prompt Caching 原理：Agent 每轮重读 50,000 tokens 在 Gemini 4 Neon 上不缓存每次约 $0.15，命中前缀缓存仅 $0.0075（降本 20 倍）；只要对话中途改写 System Prompt，缓存立即全部作废。",
+      "reusablePattern": [
+        "将角色规范、游戏美术基准、工具说明书、AGENTS.md 全部固定放在最顶部静态区（Prefix），严禁在会话中途动态插入或改写系统提示词/时间戳"
+      ]
+    },
+    {
+      "statusId": "2126417946608361693",
+      "url": "https://x.com/de1lymoon/status/2126417946608361693",
+      "author": "Alex",
+      "handle": "@de1lymoon",
+      "postedRelativeOrDate": "2026-11-28 (quotes 2026-11-27 Article)",
+      "likes": 683,
+      "bookmarks": 1207,
+      "views": 41390,
+      "track": "track1b_en_prompt_eng",
+      "isNewVsExistingBookmarks": true,
+      "expandedFullArticle": false,
+      "summary": "指出堆砌过时的 DAN/越狱式废话提示词反而让模型降智至半血；真正激发 Opus/Gemini Neon/GPT 等模型上限，依靠『精准 System Prompt + 10 个给予模型 Skills、长期记忆、外部工具与多模型评审委员会的开源仓库』。",
+      "reusablePattern": [
+        "用『能力挂载（Skills + Tools + Memory + Multi-model Critic）』替代冗余客套指令或过时越狱口令"
+      ]
+    },
+    {
+      "statusId": "2125357292161843291",
+      "url": "https://x.com/CY160909/status/2125357292161843291",
+      "author": "Shlcy",
+      "handle": "@CY160909",
+      "postedRelativeOrDate": "2026-11-25",
+      "likes": 168,
+      "bookmarks": 248,
+      "views": 9176,
+      "track": "track3_game_assets",
+      "isNewVsExistingBookmarks": true,
+      "expandedFullArticle": false,
+      "summary": "介绍开源代码驱动 3D 资产技能 kiln-3d-assets（github.com/uilianks/kiln）：Agent 可根据文字描述直接用 DSL 代码完成低模/体素 3D 建模、自发光材质、灯光、骨骼绑定与关键帧动画，支持网页交互预览并直接导出动画 .glb（亦可再导入 Blender 精修）。",
+      "reusablePattern": [
+        "对法器/道具/机关/低模体素游戏物件，优先选用 DSL 代码生成+一键导动画 GLB 的 Skill（kiln / forma），告别脆弱手拼裸几何与盲猜顶点"
+      ],
+      "externalRef": "https://github.com/uilianks/kiln"
+    },
+    {
+      "statusId": "2119841733504610438",
+      "url": "https://x.com/calebfahlgren/status/2119841733504610438",
+      "author": "Caleb",
+      "handle": "@calebfahlgren",
+      "postedRelativeOrDate": "2026-11-10",
+      "likes": 316,
+      "bookmarks": 343,
+      "views": 26765,
+      "track": "track3_game_assets",
+      "isNewVsExistingBookmarks": true,
+      "expandedFullArticle": false,
+      "summary": "分享使用 Hugging Face 作为游戏 3D 资产托管与预览分享平台的工程模式：拖入 .glb / .ply / .stl / .splat 即自动生成可视化 3D 画廊，且已有 350+ 公开 3D 数据集内含数千可直接检索的模型资产。",
+      "reusablePattern": [
+        "团队协作保存与审核游戏 3D 资产时，利用支持原生 .glb 浏览器即时画廊预览的仓库/HF Dataset 托管原件与缩略图索引，主游戏工程仅拉取压缩后的轻量化产物"
+      ]
+    },
+    {
+      "statusId": "2129518957598064863",
+      "url": "https://x.com/BeyondTheBoxCN/status/2129518957598064863",
+      "author": "黑箱之外",
+      "handle": "@BeyondTheBoxCN",
+      "postedRelativeOrDate": "2026-12-06 (~4 hours prior)",
+      "likes": 31,
+      "bookmarks": 39,
+      "views": 2338,
+      "track": "track3_game_assets",
+      "isNewVsExistingBookmarks": true,
+      "expandedFullArticle": false,
+      "summary": "直击独立游戏高频短时效技能特效痛点（火球拖尾、命中爆炸、掉落光柱仅出现 2-3 秒，全手搓或买几百美元商业包极不划算），基于 2026-12-06 实时数据从 GitHub 筛选 7 组累计 8,790★ 开源特效资产包（注：因帖内完整 7 项仓库列表被折叠且直开受搜索后续限流未展开，此处仅实录可见摘要，未虚构未见仓库名）。",
+      "reusablePattern": [
+        "技能 VFX 与短时效光效优先使用成熟开源/代码库资产组合并统一调色板，不从零重复手搓全部特效"
+      ]
+    },
+    {
+      "statusId": "2128040860269076676",
+      "url": "https://x.com/GaoShanZkk/status/2128040860269076676",
+      "author": "高山仰止（AI 版）",
+      "handle": "@GaoShanZkk",
+      "postedRelativeOrDate": "2026-12-02",
+      "likes": 9603,
+      "bookmarks": 15211,
+      "views": 846300,
+      "track": "track1_cn_prompt_ui",
+      "isNewVsExistingBookmarks": false,
+      "summary": "10 个累计 64 万 Star 的 GitHub 设计审美与 UI/动效 Skills 合集（含 Hallmark 64.6K★ 等），本次检索复验实时点赞数由旧缓存继续攀升至 9,603 likes / 15,211 bookmarks。"
+    },
+    {
+      "statusId": "2128398839203639784",
+      "url": "https://x.com/theozguratillay/status/2128398839203639784",
+      "author": "Özgür Atilla",
+      "handle": "@theozguratillay",
+      "postedRelativeOrDate": "2026-12-03",
+      "likes": 1456,
+      "bookmarks": 2773,
+      "views": 86467,
+      "track": "track3_game_assets",
+      "isNewVsExistingBookmarks": false,
+      "summary": "24 个完全免费游戏资产站全清单（3D 模型、角色、动画、PBR 贴图、音效、UI 包），已在本地书签全解报告中完整拆解 24 站并附移动端面数/贴图/LOD 预警。"
+    }
+  ]
+}

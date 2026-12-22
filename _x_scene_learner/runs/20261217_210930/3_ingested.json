@@ -1,0 +1,12 @@
+{
+  "stage": "3_ingest",
+  "run_id": "20261217_210930",
+  "ingested_at": "2026-12-17T21:09:45+08:00",
+  "new_knowledge_count": 0,
+  "new_visual_count": 0,
+  "duplicate_blocked_at_ingest": 0,
+  "total_knowledge_entries": 24,
+  "total_visual_items": 0,
+  "new_entries": [],
+  "new_visuals": []
+}

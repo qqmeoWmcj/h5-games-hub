@@ -1,0 +1,26 @@
+# 任天堂风格 3D 灵感收件箱（每行一个 URL，支持 # 注释与行内中文标签/备注）
+# 示例格式：
+#   https://x.com/username/status/1234567890 [水面倒影/卡通渲染]
+#   https://github.com/pmndrs/drei [ContactShadows/RoundedBox]
+#
+# 注意：本工具严禁硬爬 X/Twitter 登录墙；遇到 X 链接时仅尝试公开 oEmbed 提取外链，
+#       若无法访问则会安全保留记录供人工补充对应 GitHub/Demo 链接。
+
+https://threejs.org/examples/ [Three.js 官方示例库/移轴景深与卡通着色参考]
+
+# [来自X书签]
+https://github.com/majidmanzarpour/threejs-game-skills [Three.js游戏全栈10套Skill/VFX起步包/Playwright验收]
+https://github.com/img2threejs/img2threejs [参考图重建纯代码Three.js模型/多视角防穿模门控]
+https://github.com/wheresryan22/anatomy [等距3D交互SVG与WebGL着色器/几何防穿模审计]
+https://github.com/wrong-nebula/forma [1.7MB纯Rust无头3D B-rep建模引擎/GLB导出/MCP]
+https://github.com/microsoft/TRELLIS.2 [微软4B开源图生3D模型/O-Voxel与全PBR材质GLB]
+https://github.com/EL4CTEO/blender-skills [28套Blender 5.3建模材质烘焙NPR与游戏优化Skill]
+https://github.com/ProfRino/Blender-MCP-Assembly-Skill [Blender MCP防穿模防错位3D装配几何规范]
+https://github.com/gamedev-skills/awesome-gamedev-agent-skills [79个跨12引擎游戏开发Skill/含Three.js与着色器]
+https://github.com/ZSeven-W/dsh-game-studio [2D与3D体素Three.js模板/自动试玩与微信小游戏<4MB导出]
+https://github.com/patch-gg/pixelfx [244种纯代码像素特效/雪碧图序列与顿帧打击演出]
+https://github.com/dimforge/rapier [Rust高性能2D与3D游戏物理引擎/支持Web与Bevy]
+https://oyasumi-gamedev.com/tools/ [基于真实地图与高程数据的3D街区与场景构图搭建]
+https://github.com/DavidHDev/react-bits [215+React动画组件与Shader背景/5大创意资产工具]
+https://github.com/emilkowalski/skills [Emil Kowalski 20套UI动效与缓动曲线审美Skill]
+https://transitions.dev/ [48+即复制CSS交互过渡与AI UI生成动效库]

@@ -1,0 +1,43 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261217_100928",
+  "started_at": "2026-12-17T10:09:28+08:00",
+  "finished_at": "2026-12-17T10:09:37+08:00",
+  "since_timestamp": "2026-12-17T09:26:33+08:00",
+  "track_id": "scifi_megastructures",
+  "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:x.com -inurl:with_replies (\"environment art\" OR \"ue5\" OR \"b3d\") (megastructure OR brutalist OR workflow OR lighting)"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 949,
+  "items": [
+    {
+      "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2127258815716614408",
+      "author": "Kirk Borne (@KirkDBorne)",
+      "author_url": "https://x.com/KirkDBorne",
+      "title": "Kirk Borne",
+      "snippet": "Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: https://t.co/CmrHQlxl8e from @",
+      "content_text": "Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: https://t.co/CmrHQlxl8e from @PacktPublishing pic.twitter.com/qMgQcCanul — Kirk Borne (@KirkDBorne) November 30, 2026",
+      "published_raw": "November 30, 2026",
+      "external_links": [
+        "https://t.co/CmrHQlxl8e",
+        "https://t.co/qMgQcCanul"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "fb9d1c6d9184b940b757cf29",
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-17T10:09:37+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

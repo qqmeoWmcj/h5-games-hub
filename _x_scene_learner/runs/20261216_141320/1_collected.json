@@ -1,0 +1,49 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261216_141320",
+  "started_at": "2026-12-16T14:13:20+08:00",
+  "finished_at": "2026-12-16T14:13:39+08:00",
+  "since_timestamp": "2026-12-16T13:09:38+08:00",
+  "track_id": "fantasy_floating_landscapes",
+  "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:80.lv OR site:gamesartist.co.uk (sanctuary OR landscape OR cliffs) environment lighting breakdown"
+  ],
+  "credits_estimated": 2,
+  "firecrawl_remaining_credits": 964,
+  "items": [
+    {
+      "source_url": "https://gamesartist.co.uk/cliffside-beach",
+      "domain": "gamesartist.co.uk",
+      "is_x": false,
+      "x_status_id": null,
+      "author": "gamesartist.co.uk",
+      "author_url": "",
+      "title": "Cliffside Beach",
+      "snippet": "# Cliffside Beach\n- [Environment](https://gamesartist.co.uk/category/environment/)\n\n![siarra-garza-mainshot](https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-mainshot.jpg)\n\n![110](https://gamesartist.co.uk/wp-content/uploads/2026/12/110.jpg)\n\n### Siarra Garza\n#### Environment Artist\n- ![](https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/icons/artstation.png)\n\n#### Introduction\n![siarra-garza-beautyshot2](https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-beautyshot2.jpg)\n\n![siarra-garza-beautyshot4](https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-beautyshot4.jpg)\n\n![siarra-garza-beautyshot5](https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-beautyshot5.jpg)\n\n![sergey-vasnev-sergey-vasnev-img-2932](https://gamesartist.co.uk/wp-content/uploads/2026/12/sergey-vasnev-sergey-vasnev-img-2932.jpg)\n\n![Rock-Reference-Sheet](https://gamesartist.co.uk/wp-content/uploads/2026/12/Rock-Reference-Sheet.jpg)\n\n![Landscape-Reference-Sheet](https://gamesartist.co.uk/wp-content/uploads/2026/12/Landscape-Reference-Sheet.jpg)\n\n![Foliage-Reference-Sheet](https://gamesartist.co.uk/wp-content/uploads/2026/12/Foliage-Reference-Sheet.jpg)\n\n![Blockout-Screenshot](https://gamesartist.co.uk/wp-content/uploads/2026/12/Blockout-Screenshot.jpg)\n\n![blockout-to-final](https://gamesartist.co.uk/wp-content/uploads/2026/12/blockout-to-final.jpg)\n\n![tree-branch-breakdown](https://gamesartist.co.uk/wp-content/uploads/2026/12/tree-branch-breakdown.jpg)\n\n![landscape-displacement-breakdown](https://gamesartist.co.uk/wp-content/uploads/2026/12/landscape-displacement-breakdown.jpg)\n\nOf course, after some tedious mesh cleanup from the decimation, I was ready to make some UVs.\n\nThis way, you don’t have to deal with denser geo when UVing.\n\nFrom there, I was able to break up details in my cliffs to have edge highlights, different normals in the crevices vs. open surfaces, and also have a bit of color variation through the different albedos.\n\nI had issues trying to match the lighting in the reference because the lights/shadows didn’t quite match the sun direction.\n\nI ultimately chose to try and match the reference as closely as I could, but that meant I needed to fake the lighting.\n\n![fog-shadows](https://gamesartist.co.uk/wp-content/uploads/2026/12/fog-shadows.jpg)\n\nI made the fog black, then layered the cards in the cliffs to force the look of some shadows being cast.\n\n![lighting-breakdown](https://gamesartist.co.uk/wp-content/uploads/2026/12/lighting-breakdown.jpg)\n\nI also utilized an HDRI backdrop from Poly Haven’s HDRI library. I prioritized finding one that matched the sky color and cloud formations from the reference.\n\nI also used tricks such as layering fog on top of the water to fake some depth, and used spotlights and point lights to make the warmth from the sun reach further out to the foreground.\n\n**Conclusion**\n\n![siarra-garza-silhouette](https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-silhouette.jpg)\n\n## Read more articles\n[![Main-render](https://gamesartist.co.uk/wp-content/uploads/2026/07/Main-render.jpg)\\\n\\\n05th July 2026 \\\n\\\n**Ruined Stairways**\\\n\\\nEnvironment Breakdown \\\n\\\nNore Pollentier](https://gamesartist.co.uk/ruined-stairways/)\n\n[![Shot_01-1](https://gamesartist.co.uk/wp-content/uploads/2023/10/Shot_01-1.png)\\\n\\\n06th October 2023 \\\n\\\n**Starlight Manor**\\\n\\\nEnvironment Breakdown \\\n\\\nAnastasiya Osichkina](https://gamesartist.co.uk/starlight-manor/)",
+      "content_text": "[![](https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/svgs/logo.svg)](https://gamesartist.co.uk/)\n\n- [Articles](https://gamesartist.co.uk/articles/)\n  - [Environment](https://gamesartist.co.uk/category/environment/)\n  - [Props](https://gamesartist.co.uk/category/props/)\n  - [Hard-Surface](https://gamesartist.co.uk/category/hard-surface/)\n  - [Character](https://gamesartist.co.uk/category/character/)\n  - [Material](https://gamesartist.co.uk/category/material/)\n  - [Stylized](https://gamesartist.co.uk/category/stylized/)\n- [Donate](https://www.buymeacoffee.com/GamesArtistUK)\n- [Community](https://linktr.ee/gamesartist)\n- [Partners](https://gamesartist.co.uk/partners/)\n- [Team](https://gamesartist.co.uk/team/)\n\n[![](https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/svgs/logo.svg)](https://gamesartist.co.uk/)\n\n- [Articles](https://gamesartist.co.uk/articles/)\n  - [Environment](https://gamesartist.co.uk/category/environment/)\n  - [Props](https://gamesartist.co.uk/category/props/)\n  - [Hard-Surface](https://gamesartist.co.uk/category/hard-surface/)\n  - [Character](https://gamesartist.co.uk/category/character/)\n  - [Material](https://gamesartist.co.uk/category/material/)\n  - [Stylized](https://gamesartist.co.uk/category/stylized/)\n- [Donate](https://www.buymeacoffee.com/GamesArtistUK)\n- [Community](https://linktr.ee/gamesartist)\n- [Partners](https://gamesartist.co.uk/partners/)\n- [Team](https://gamesartist.co.uk/team/)\n\n[Home](https://gamesartist.co.uk/) / [Articles](https://gamesartist.co.uk/articles/) / [Texturing](https://gamesartist.co.uk/category/texturing/) / **Cliffside Beach**\n\n# Cliffside Beach\n\n- [Environment](https://gamesartist.co.uk/category/environment/)\n- [Texturing](https://gamesartist.co.uk/category/texturing/)\n\n07th December 2026\n\n![siarra-garza-mainshot](https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-mainshot.jpg)\n\n![110](https://gamesartist.co.uk/wp-content/uploads/2026/12/110.jpg)\n\n### Siarra Garza\n\n#### Environment Artist\n\n- ![](https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/icons/artstation.png)\n\n[ArtStation](https://www.artstation.com/siarragarza)\n\n\n#### Introduction\n\nHello everyone! I’m Siarra, a 3D Environment Artist from Colorado. I graduated not long ago with a BFA in Game Art at Ringling College of Art and Design.\n\nVideo games have always been a way for me to escape reality as a kid, and I am now working to be a part of that world creation\n\nas an adult.\n\nDuring my free time, I love to hike the Rocky Mountains and play board games with my friends.\n\nIt’s my dream to be a part of a passionate team making an idea come to life. I personally love lush environments, so foliage creation has become my favorite part of environment art.\n\n#### Contents\n\n- Goals & References\n- Tools\n- Blockout & Composition\n- Sculpting & Foliage\n- Texturing & Shaders\n- Final Touches & Presentation\n- Conclusion\n\n![siarra-garza-beautyshot2](https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-beautyshot2.jpg)\n\n![siarra-garza-beautyshot3](https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-beautyshot3.jpg)\n\n![siarra-garza-beautyshot4](https://gamesartist.co.uk/wp-content/",
+      "published_raw": null,
+      "external_links": [],
+      "image_urls": [
+        "https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/svgs/logo.svg",
+        "https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/svgs/logo.svg",
+        "https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-mainshot.jpg",
+        "https://gamesartist.co.uk/wp-content/uploads/2026/12/110.jpg",
+        "https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/icons/artstation.png",
+        "https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-beautyshot2.jpg",
+        "https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-beautyshot3.jpg",
+        "https://gamesartist.co.uk/wp-content/uploads/2026/12/siarra-garza-beautyshot4.jpg"
+      ],
+      "image_fingerprint": "6ca80481f7c17f5f6ee5af62",
+      "content_fingerprint": "6c0850fbbbda50ebfa726c0b",
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "firecrawl_scrape_article",
+      "fetched_at": "2026-12-16T14:13:39+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

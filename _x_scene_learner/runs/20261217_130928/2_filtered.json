@@ -1,0 +1,28 @@
+{
+  "stage": "2_filter",
+  "run_id": "20261217_130928",
+  "processed_at": "2026-12-17T13:09:34+08:00",
+  "track_id": "universal_monumental_craft",
+  "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+  "stats": {
+    "total_collected": 1,
+    "dedup_new_total": 0,
+    "accepted_knowledge": 0,
+    "accepted_visual_pool": 0,
+    "skipped_total": 1,
+    "hit_rate": 0.0
+  },
+  "skip_reason_counts": {
+    "duplicate_url": 1
+  },
+  "accepted_knowledge": [],
+  "accepted_visual": [],
+  "skipped": [
+    {
+      "source_url": "https://x.com/UnrealEngine/status/2131404121995727111",
+      "author": "Unreal Engine (@UnrealEngine)",
+      "skip_reason": "duplicate_url",
+      "note": "来源链接已收录"
+    }
+  ]
+}

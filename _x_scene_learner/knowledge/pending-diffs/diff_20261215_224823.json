@@ -1,0 +1,54 @@
+{
+  "diff_id": "diff_20261215_224823",
+  "run_id": "20261215_224823",
+  "generated_at": "2026-12-15T22:48:42+08:00",
+  "status": "rolled_back",
+  "target_config": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/project/scene-config.json",
+  "summary": {
+    "added": 2,
+    "modified": 0,
+    "removed": 0,
+    "conflicts": 0
+  },
+  "added": [
+    {
+      "path": "engine_workflows.threejs_web",
+      "op": "append_unique",
+      "value": {
+        "entry_id": "KB-8E1D0B98",
+        "track": "ancient_ruins_temples",
+        "asset_type": "工作流分享",
+        "takeaway": "提取其「布光与大气纵深、材质与着色表现」做法：@TokenGremlin used GPT-6.3 Astra to Builds a Complete Dark Fantasy RPG in Three.js GPT-6.3 Astr…",
+        "keywords": [
+          "3d environment",
+          "lighting",
+          "material",
+          "monumental",
+          "cathedral",
+          "three.js"
+        ],
+        "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+        "author": "FHILY👑 (@Oluwaphilemon1)"
+      },
+      "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+      "author": "FHILY👑 (@Oluwaphilemon1)",
+      "rationale": "来自 FHILY👑 (@Oluwaphilemon1) 的 工作流分享，可复用到 threejs_web 管线"
+    },
+    {
+      "path": "material_and_lighting.lighting_ancient_ruins_temples",
+      "section": "material_and_lighting",
+      "key": "lighting_ancient_ruins_temples",
+      "op": "set_key",
+      "old_value": null,
+      "new_value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+      "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+      "author": "FHILY👑 (@Oluwaphilemon1)",
+      "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：@TokenGremlin used GPT-6.3 Astra to Builds a Complete Dark Fantasy RPG in Three.js GPT-6.3 Astr…"
+    }
+  ],
+  "modified": [],
+  "removed": [],
+  "conflicts": [],
+  "applied_at": "2026-12-15T22:49:25+08:00",
+  "snapshot_before_apply": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/project/snapshots/scene-config_20261215_224925_before_diff_20261215_224823.json"
+}

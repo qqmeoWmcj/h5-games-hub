@@ -1,0 +1,42 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261217_193440",
+  "started_at": "2026-12-17T19:34:40+08:00",
+  "finished_at": "2026-12-17T19:34:50+08:00",
+  "since_timestamp": "2026-12-17T17:09:35+08:00",
+  "track_id": "stylized_indie_gems",
+  "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:x.com -inurl:with_replies (\"threejs\" OR \"godot\" OR \"indiedev\") (lighting OR shader OR volumetric OR AAA)"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 937,
+  "items": [
+    {
+      "source_url": "https://x.com/jettelly/status/2128962256490975462",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2128962256490975462",
+      "author": "Jettelly Inc. (@jettelly)",
+      "author_url": "https://x.com/jettelly",
+      "title": "Jettelly Inc. on X: \"Learning shaders in Unity or Godot? ...",
+      "snippet": "Learning shaders in Unity or Godot? Here's a peek inside both Shader Bibles. Which one would you open first? #unity3d #godot #shaders #gamedev.",
+      "content_text": "Learning shaders in Unity or Godot? Here’s a peek inside both Shader Bibles. 📖 Which one would you open first? 👀 #unity3d #godot #shaders #gamedev pic.twitter.com/zst3sde2S1 — Jettelly Inc. (@jettelly) December 4, 2026",
+      "published_raw": "December 4, 2026",
+      "external_links": [
+        "https://t.co/zst3sde2S1"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "d6a405724826b2810aec4f6b",
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-17T19:34:50+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

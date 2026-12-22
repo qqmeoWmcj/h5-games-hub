@@ -1,0 +1,240 @@
+{
+  "version": "1.0.0",
+  "network": {
+    "autoDetectMacOsSystemProxy": true
+  },
+  "limits": {
+    "maxTotalTargetsPerRun": 120,
+    "maxFileSizeBytes": 15728640,
+    "requestDelayMs": [2000, 5000],
+    "requestTimeoutMs": 25000,
+    "maxRetries": 2,
+    "maxFilesPerRepo": 10,
+    "maxSnippetLinesPerFile": 220,
+    "downloadPreviewImages": true,
+    "maxPreviewImageBytes": 3145728
+  },
+  "testMode": {
+    "maxSeedRepos": 2,
+    "maxExpandedRepos": 3,
+    "maxCc0PerSource": 3,
+    "maxInboxItems": 5,
+    "maxFilesPerRepo": 6,
+    "requestDelayMs": [600, 1200]
+  },
+  "aestheticFilter": {
+    "minScore": 2,
+    "positiveKeywords": {
+      "strong": [
+        "diorama",
+        "miniature",
+        "toon",
+        "cel-shading",
+        "cel shading",
+        "tilt-shift",
+        "tilt shift",
+        "bokeh",
+        "stylized water",
+        "stylized grass",
+        "toy",
+        "clay",
+        "pastel",
+        "cozy",
+        "nintendo",
+        "animal crossing",
+        "zelda",
+        "mario",
+        "squash and stretch",
+        "contact shadow"
+      ],
+      "medium": [
+        "stylized",
+        "low poly",
+        "low-poly",
+        "cartoon",
+        "vibrant",
+        "cute",
+        "isometric",
+        "platformer",
+        "island",
+        "foam",
+        "shoreline",
+        "hemisphere",
+        "outline",
+        "shader",
+        "hud",
+        "game ui",
+        "juice",
+        "mini"
+      ]
+    },
+    "negativeKeywords": [
+      "photorealistic",
+      "realistic",
+      "cyberpunk",
+      "horror",
+      "gore",
+      "blood",
+      "zombie",
+      "apocalypse",
+      "gritty",
+      "noir",
+      "dark souls",
+      "scary",
+      "military",
+      "tactical",
+      "nsfw",
+      "dystopia",
+      "synthwave",
+      "spooktober"
+    ]
+  },
+  "github": {
+    "minStars": 50,
+    "updatedWithinDays": 730,
+    "perQueryMaxResults": 12,
+    "seedRepos": [
+      "sloemo01/diorama",
+      "educlopez/diorama",
+      "ZyFou/ProceduralTerrains",
+      "SahilK-027/Elemental-Serenity",
+      "chongdashu/threejs-forest-census"
+    ],
+    "searchQueries": [
+      {
+        "id": "diorama_miniature",
+        "dimension": "光影/着色器",
+        "query": "threejs diorama in:name,description,topics",
+        "maxRepos": 8
+      },
+      {
+        "id": "miniature_threejs",
+        "dimension": "光影/着色器",
+        "query": "threejs miniature in:name,description,topics",
+        "maxRepos": 6
+      },
+      {
+        "id": "toon_shader",
+        "dimension": "着色器",
+        "query": "threejs toon in:name,description,topics",
+        "maxRepos": 8
+      },
+      {
+        "id": "stylized_water",
+        "dimension": "着色器",
+        "query": "threejs \"stylized water\" in:name,description,topics",
+        "maxRepos": 8
+      },
+      {
+        "id": "stylized_grass",
+        "dimension": "着色器",
+        "query": "threejs \"stylized grass\" in:name,description,topics",
+        "maxRepos": 8
+      },
+      {
+        "id": "tiltshift_lowpoly",
+        "dimension": "光影",
+        "query": "threejs \"low poly\" in:name,description,topics",
+        "maxRepos": 8
+      },
+      {
+        "id": "r3f_stylized_game",
+        "dimension": "着色器",
+        "query": "\"react-three-fiber\" stylized in:name,description,topics",
+        "maxRepos": 8
+      },
+      {
+        "id": "r3f_game_platformer",
+        "dimension": "光影/着色器",
+        "query": "\"react-three-fiber\" game in:name,description,topics",
+        "maxRepos": 8
+      },
+      {
+        "id": "cartoon_game_ui",
+        "dimension": "UI",
+        "query": "threejs hud in:name,description,topics",
+        "maxRepos": 8
+      }
+    ],
+    "targetFilePatterns": [
+      "lighting",
+      "light",
+      "shader",
+      "water",
+      "toon",
+      "cel",
+      "postprocessing",
+      "postprocess",
+      "bokeh",
+      "tilt",
+      "camera",
+      "shadow",
+      "grass",
+      "foliage",
+      "sky",
+      "material",
+      "hud",
+      "ui"
+    ],
+    "allowedCodeExtensions": [
+      ".js",
+      ".mjs",
+      ".ts",
+      ".jsx",
+      ".tsx",
+      ".glsl",
+      ".vert",
+      ".frag",
+      ".wgsl",
+      ".css"
+    ],
+    "ignorePathSegments": [
+      "node_modules",
+      "dist",
+      "build",
+      "vendor",
+      ".min.",
+      "assets/fonts",
+      "public/draco"
+    ]
+  },
+  "cc0Sources": {
+    "kenney": {
+      "enabled": true,
+      "urls": {
+        "3d": "https://kenney.nl/assets/category:3D",
+        "ui": "https://kenney.nl/assets/tag:interface"
+      },
+      "maxPages": 3,
+      "maxItems": 30
+    },
+    "quaternius": {
+      "enabled": true,
+      "baseUrl": "https://quaternius.com/",
+      "maxItems": 25
+    },
+    "polyPizza": {
+      "enabled": true,
+      "baseUrl": "https://poly.pizza",
+      "keywords": [
+        "cute tree",
+        "stylized house",
+        "low poly island",
+        "cartoon character",
+        "toy prop"
+      ],
+      "maxItems": 20
+    },
+    "kaykit": {
+      "enabled": true,
+      "baseUrl": "https://kaylousberg.itch.io/",
+      "maxItems": 15
+    }
+  },
+  "inbox": {
+    "linksFile": "inbox_links.txt",
+    "imagesDir": "inbox_images",
+    "tryTwitterOembed": true,
+    "imageExtensions": [".png", ".jpg", ".jpeg", ".webp"]
+  }
+}

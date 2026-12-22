@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>CYBER RUNNER 2099 - H5 Neon Arcade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-wrapper">
+    <div id="canvas-container">
+      <canvas id="gameCanvas" width="960" height="540"></canvas>
+      
+      <!-- Top HUD (Anchor Top-Left & Top-Right) -->
+      <div id="hud-overlay" class="ui-layer">
+        <div class="hud-left">
+          <div class="hud-stat">
+            <span class="label">SCORE</span>
+            <span id="scoreVal" class="value glow-cyan">0</span>
+          </div>
+          <div class="hud-stat">
+            <span class="label">COMBO</span>
+            <span id="comboVal" class="value glow-magenta">x1.0</span>
+          </div>
+        </div>
+
+        <div class="hud-center">
+          <div class="energy-bar-wrap">
+            <div class="energy-label">BOOST DASH</div>
+            <div class="energy-track">
+              <div id="energyFill" class="energy-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-right">
+          <div class="hud-stat">
+            <span class="label">HIGH SCORE</span>
+            <span id="highScoreVal" class="value glow-yellow">0</span>
+          </div>
+          <div class="hud-stat">
+            <span class="label">SHIELD</span>
+            <div id="shieldHearts" class="shield-hearts">❤❤❤</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Start Screen Overlay -->
+      <div id="title-screen" class="ui-overlay active">
+        <div class="title-box">
+          <h1 class="glitch-text glow-magenta" data-text="CYBER RUNNER">CYBER RUNNER</h1>
+          <p class="subtitle glow-cyan">H5 NEON ARCADE // POWERED BY GAMEDEV SKILLS</p>
+          <div class="instructions">
+            <div class="key-guide">
+              <span><b>[W / SPACE / ↑]</b> 跳跃 / 二段跳</span>
+              <span><b>[S / ↓]</b> 贴地滑铲 (钻过激光)</span>
+              <span><b>[SHIFT / J]</b> 冲刺充能爆发 (无敌穿透)</span>
+            </div>
+          </div>
+          <button id="startBtn" class="cyber-btn glow-cyan">启动游戏 [START RUN]</button>
+          <div class="settings-bar">
+            <label><input type="checkbox" id="shakeToggle" checked> 震屏反馈 (Screen Shake)</label>
+            <label><input type="checkbox" id="soundToggle" checked> 音效 (SFX)</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game Over Overlay -->
+      <div id="gameover-screen" class="ui-overlay">
+        <div class="gameover-box">
+          <h2 class="glow-magenta">CONNECTION LOST</h2>
+          <p class="gameover-reason" id="gameoverReason">遭遇障碍撞击</p>
+          <div class="final-stats">
+            <div>本次得分: <span id="finalScore" class="glow-cyan">0</span></div>
+            <div>最高纪录: <span id="finalHighScore" class="glow-yellow">0</span></div>
+            <div>收集晶核: <span id="finalCoins" class="glow-cyan">0</span></div>
+          </div>
+          <button id="restartBtn" class="cyber-btn glow-magenta">重新连接 [REBOOT]</button>
+        </div>
+      </div>
+
+      <!-- Mobile Touch Controls for H5 -->
+      <div id="touch-controls" class="ui-layer">
+        <div class="touch-group touch-left">
+          <button id="touchSlide" class="touch-btn">▼ SLIDE</button>
+        </div>
+        <div class="touch-group touch-right">
+          <button id="touchDash" class="touch-btn dash-btn">⚡ DASH</button>
+          <button id="touchJump" class="touch-btn jump-btn">▲ JUMP</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="src/audio.js"></script>
+  <script src="src/particles.js"></script>
+  <script src="src/entities.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>

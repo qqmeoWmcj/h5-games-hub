@@ -1,0 +1,31 @@
+{
+  "run_id": "20261216_110927",
+  "started_at": "2026-12-16T11:09:27+08:00",
+  "finished_at": "2026-12-16T11:09:53+08:00",
+  "since_timestamp": "2026-12-16T10:12:37+08:00",
+  "track_id": "universal_monumental_craft",
+  "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+  "collected_count": 3,
+  "dedup_new_count": 2,
+  "ingested_knowledge_count": 2,
+  "ingested_visual_count": 0,
+  "skip_reason_counts": {
+    "irrelevant_to_game_scene": 1
+  },
+  "failures": [],
+  "degraded_events": [
+    "X oEmbed 核验失败(oembed_http_404)，保留公开索引摘要: https://x.com/janusch_patas/status/2124875806618869805/video/1"
+  ],
+  "credits_estimated": 2,
+  "firecrawl_remaining_credits": 972,
+  "config_applied": false,
+  "config_preview_summary": {
+    "added": 3,
+    "modified": 0,
+    "removed": 0,
+    "conflicts": 0
+  },
+  "pending_diff_json": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/knowledge/pending-diffs/diff_20261216_110927.json",
+  "pending_diff_md": "_x_scene_learner/knowledge/pending-diffs/diff_20261216_110927.md",
+  "tuning_recommendations": []
+}

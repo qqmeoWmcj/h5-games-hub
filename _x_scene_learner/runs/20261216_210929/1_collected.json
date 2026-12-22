@@ -1,0 +1,89 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261216_210929",
+  "started_at": "2026-12-16T21:09:29+08:00",
+  "finished_at": "2026-12-16T21:09:44+08:00",
+  "since_timestamp": "2026-12-16T20:09:52+08:00",
+  "track_id": "fantasy_floating_landscapes",
+  "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:x.com -inurl:with_replies (\"environment art\" OR \"level design\" OR \"godot\") (landscape OR sanctuary OR volumetric OR fog)"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 953,
+  "items": [
+    {
+      "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2125457256393413061",
+      "author": "James Tusha (@signalspikedev)",
+      "author_url": "https://x.com/signalspikedev",
+      "title": "Post",
+      "snippet": "The goal is to release it with support for Unity, Unreal, and Godot all at the same time. It specifically delivers ultra high performance, modular design, ...",
+      "content_text": "The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unreal, and Godot all at the same time. It specifically delivers ultra high performance, modular design,… pic.twitter.com/dRNGQ24IDn — James Tusha (@signalspikedev) November 25, 2026",
+      "published_raw": "November 25, 2026",
+      "external_links": [
+        "https://t.co/dRNGQ24IDn"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "2981cfdd2411448c0b7fc636",
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T21:09:40+08:00"
+    },
+    {
+      "source_url": "https://x.com/gladimdim/status/2132024466511216922",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2132024466511216922",
+      "author": "Dmytro Gladkyi 🔳 (@gladimdim)",
+      "author_url": "https://x.com/gladimdim",
+      "title": "Dmytro Gladkyi 🔳 on X",
+      "snippet": "I have no idea how either of those work in Godot or even theoretically. I just knew the names from watching youtube game reviewers. Now I have volumetric fog ...",
+      "content_text": "does anyone speak differently to their agents? Haha. I asked exactly like that to cook RTX/Frame Gen for my game. \"Astra, do RTX shit, like frame generation, ray tracing and other stuff you can do\". That's it. I have no idea how either of those work in Godot or even… https://t.co/mME3CtadwW pic.twitter.com/bY7wQW7D6m — Dmytro Gladkyi 🔳 (@gladimdim) December 13, 2026",
+      "published_raw": "December 13, 2026",
+      "external_links": [
+        "https://t.co/mME3CtadwW",
+        "https://t.co/bY7wQW7D6m"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "d889358edc707af50705bb0a",
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T21:09:42+08:00"
+    },
+    {
+      "source_url": "https://x.com/heyrimsha/status/2127329199367364962",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2127329199367364962",
+      "author": "Rimsha Bhardwaj (@heyrimsha)",
+      "author_url": "https://x.com/heyrimsha",
+      "title": "Rimsha Bhardwaj (@heyrimsha) on ...",
+      "snippet": "Terrain3D Build detailed Godot landscapes with terrain sculpting, texture painting, foliage, and heightmap imports. Includes a scripting API. github.com ...",
+      "content_text": "Game developers are going to love this. I found 10 ridiculously powerful GitHub repos that can help you turn ChatGPT and Codex into your own game development toolkit. We're talking AAA-style games, not another Flappy Bird clone: 1. GameFactory-3A A coding-agent framework for… pic.twitter.com/PylvEvf9xp — Rimsha Bhardwaj (@heyrimsha) November 30, 2026",
+      "published_raw": "November 30, 2026",
+      "external_links": [
+        "https://t.co/PylvEvf9xp"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "582297b8648b34c41a82e506",
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T21:09:44+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

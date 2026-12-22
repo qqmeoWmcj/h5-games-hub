@@ -1,0 +1,88 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261216_171859",
+  "started_at": "2026-12-16T17:19:00+08:00",
+  "finished_at": "2026-12-16T17:19:12+08:00",
+  "since_timestamp": "2026-12-16T16:09:45+08:00",
+  "track_id": "universal_monumental_craft",
+  "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:x.com -inurl:with_replies (\"environment art\" OR \"3d environment\") (\"trim sheet\" OR \"modular\" OR \"geometry nodes\" OR workflow)"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 960,
+  "items": [
+    {
+      "source_url": "https://x.com/UnrealEngine/status/2131404121995727111",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2131404121995727111",
+      "author": "Unreal Engine (@UnrealEngine)",
+      "author_url": "https://x.com/UnrealEngine",
+      "title": "Unreal Engine on X",
+      "snippet": "... 3D Environment Artist @CutroneJulian, based on a concept by Zhipei Fu. The fantasy market town was built in Unreal Engine 5 using modular kits, sculpted and ...",
+      "content_text": "Golden Hour Market is a piece by 3D Environment Artist @CutroneJulian , based on a concept by Zhipei Fu. The fantasy market town was built in Unreal Engine 5 using modular kits, sculpted and tiled materials and much more 🏘️ \"Level Instances and Packed Level Actors were a game… pic.twitter.com/y0A4PmzSRL — Unreal Engine (@UnrealEngine) December 11, 2026",
+      "published_raw": "December 11, 2026",
+      "external_links": [
+        "https://t.co/y0A4PmzSRL"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "0803b0c05189df0525cd9d08",
+      "track_id": "universal_monumental_craft",
+      "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T17:19:09+08:00"
+    },
+    {
+      "source_url": "https://x.com/zer0point_eth/status/2132430387276128536",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2132430387276128536",
+      "author": "Zero (@zer0point_eth)",
+      "author_url": "https://x.com/zer0point_eth",
+      "title": "Zero on X: \"Mastering complex 3D environment workflows ...",
+      "snippet": "Mastering complex 3D environment workflows in Blender is getting wild with Fable 5.2 By ... workflow: → prompt Fable 5.2 to architect large-scale st…",
+      "content_text": "Mastering complex 3D environment workflows in Blender is getting wild with Fable 5.2 By combining advanced language model reasoning with native 3D plugins, massive environment design is becoming fully autonomous Here is the exact developer workflow: → prompt Fable 5.2 to… pic.twitter.com/pqi5kPkPMe — Zero (@zer0point_eth) December 14, 2026",
+      "published_raw": "December 14, 2026",
+      "external_links": [
+        "https://t.co/pqi5kPkPMe"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "9650ed38e381d2fe1a81305e",
+      "track_id": "universal_monumental_craft",
+      "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T17:19:11+08:00"
+    },
+    {
+      "source_url": "https://x.com/WorkWithIndies/status/2126036775776727261",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2126036775776727261",
+      "author": "Work With Indies ❤️💛💚 (@WorkWithIndies)",
+      "author_url": "https://x.com/WorkWithIndies",
+      "title": "Work With Indies ❤️💛💚 on X: \"Seedbound is hiring a 3D ...",
+      "snippet": "Seedbound is hiring a 3D Environment Modeler to help build stylized, modular biomes for their roguelike strategy game! 🛰️ Remote, Freelance $1000–2650 ...",
+      "content_text": "Seedbound is hiring a 3D Environment Modeler to help build stylized, modular biomes for their roguelike strategy game! 🛰️ Remote, Freelance 💵 $1,000–2,650 per biome 🎨 Blender 5.1 or newer XP required Work With Seedbound and apply: https://t.co/E6diZnyouJ — Work With Indies ❤️💛💚 (@WorkWithIndies) November 26, 2026",
+      "published_raw": "November 26, 2026",
+      "external_links": [
+        "https://t.co/E6diZnyouJ"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "5be97ee82af6911f33b4862c",
+      "track_id": "universal_monumental_craft",
+      "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T17:19:12+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

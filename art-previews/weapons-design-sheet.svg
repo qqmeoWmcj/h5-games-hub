@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960" role="img" aria-label="奶蛙异常区 武器装备与消耗品全套设计稿">
+  <defs>
+    <pattern id="pop-dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="#2B2118" fill-opacity="0.08"/>
+    </pattern>
+    <pattern id="warn-hatch" width="14" height="14" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <rect width="7" height="14" fill="#FFD166"/>
+      <rect x="7" width="7" height="14" fill="#FF3B7F"/>
+    </pattern>
+  </defs>
+
+  <g id="board-background">
+    <rect width="1440" height="960" fill="#2E2D42"/>
+    <rect x="20" y="20" width="1400" height="920" rx="22" fill="#FFFAE8" stroke="#2B2118" stroke-width="5"/>
+    <rect x="24" y="24" width="1392" height="912" rx="18" fill="url(#pop-dots)"/>
+  </g>
+
+  <g id="board-header">
+    <g transform="translate(52, 46) skewX(-8)">
+      <rect width="310" height="32" rx="6" fill="#2B2118"/>
+      <text x="16" y="22" fill="#FFD166" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="900">ARSENAL &amp; LOOT SHEET · V4</text>
+    </g>
+    <text x="52" y="114" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="34" font-weight="900">《奶蛙异常区》武器、弹反大招与掉落物矢量定型稿</text>
+    <text x="52" y="142" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="15" font-weight="700">软胶微缩玩具质感 · #2B2118 墨线硬投影 · 4阶品质色码（普通#2EE6A6 / 精良#00E5FF / 稀有#B57CFF / 传说#FFD166）</text>
+
+    <!-- 右上角标准色票与零眼白约束卡 -->
+    <g id="palette-swatches" transform="translate(1030, 52)">
+      <rect x="0" y="4" width="358" height="84" rx="14" fill="#2B2118"/>
+      <rect x="0" y="0" width="358" height="84" rx="14" fill="#F2EBD9" stroke="#2B2118" stroke-width="3"/>
+      <text x="16" y="24" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="900">IP 红线与四阶品质色标</text>
+      <circle cx="32" cy="54" r="14" fill="#FFB608" stroke="#2B2118" stroke-width="2.5"/>
+      <circle cx="68" cy="54" r="14" fill="#F3E2C6" stroke="#2B2118" stroke-width="2.5"/>
+      <circle cx="104" cy="54" r="14" fill="#1BC173" stroke="#2B2118" stroke-width="2.5"/>
+      <circle cx="152" cy="54" r="14" fill="#2EE6A6" stroke="#2B2118" stroke-width="2.5"/>
+      <circle cx="188" cy="54" r="14" fill="#00E5FF" stroke="#2B2118" stroke-width="2.5"/>
+      <circle cx="224" cy="54" r="14" fill="#B57CFF" stroke="#2B2118" stroke-width="2.5"/>
+      <circle cx="260" cy="54" r="14" fill="#FFD166" stroke="#2B2118" stroke-width="2.5"/>
+      <circle cx="304" cy="54" r="14" fill="#FF3B7F" stroke="#2B2118" stroke-width="2.5"/>
+    </g>
+  </g>
+
+  <!-- SECTION 1: 三把核心玩具武器正视图与机关拆解 -->
+  <g id="section-core-weapons" transform="translate(52, 174)">
+    <!-- 卡片 1: 啵啵泡泡枪 -->
+    <g id="card-bubble-pistol">
+      <rect x="0" y="6" width="424" height="390" rx="18" fill="#2B2118"/>
+      <rect x="0" y="0" width="424" height="390" rx="18" fill="#FFFFFF" stroke="#2B2118" stroke-width="3.5"/>
+      <rect x="14" y="14" width="396" height="220" rx="12" fill="#E6FCFF" stroke="#2B2118" stroke-width="2.5"/>
+      <text x="26" y="40" fill="#007A8C" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="900">[1] BUBBLE_PISTOL · CD 0.175s</text>
+
+      <!-- 啵啵泡泡枪精细矢量 -->
+      <g id="art-bubble-pistol" transform="translate(88, 64)">
+        <!-- 透明波波珍珠球弹仓 -->
+        <circle cx="118" cy="34" r="32" fill="#7DF8FF" stroke="#2B2118" stroke-width="3.5"/>
+        <circle cx="106" cy="28" r="9" fill="#FFFAE8" stroke="#2B2118" stroke-width="2"/>
+        <circle cx="128" cy="38" r="8" fill="#FFB608" stroke="#2B2118" stroke-width="2"/>
+        <circle cx="114" cy="48" r="7" fill="#FF3B7F" stroke="#2B2118" stroke-width="2"/>
+        <!-- 枪身主体 -->
+        <rect x="34" y="54" width="166" height="52" rx="22" fill="#00E5FF" stroke="#2B2118" stroke-width="4"/>
+        <!-- 尾部气压表 -->
+        <circle cx="24" cy="76" r="18" fill="#FFFAE8" stroke="#2B2118" stroke-width="3.5"/>
+        <path d="M24 76 L32 68" stroke="#FF3B7F" stroke-width="3" stroke-linecap="round"/>
+        <!-- 奶蛙黄握把与扳机护圈 -->
+        <path d="M62 104 L46 154 L84 154 L96 104 Z" fill="#FFB608" stroke="#2B2118" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="110" cy="118" r="15" fill="none" stroke="#2B2118" stroke-width="4"/>
+        <!-- 双层喇叭泡泡喷口 -->
+        <ellipse cx="204" cy="80" rx="14" ry="30" fill="#FFFAE8" stroke="#2B2118" stroke-width="3.5"/>
+        <ellipse cx="218" cy="80" rx="9" ry="20" fill="#FFD166" stroke="#2B2118" stroke-width="3"/>
+        <!-- 飞出泡泡与4层破防图示 -->
+        <circle cx="256" cy="68" r="14" fill="#00E5FF" fill-opacity="0.7" stroke="#2B2118" stroke-width="2.5"/>
+        <circle cx="251" cy="63" r="4" fill="#FFFFFF"/>
+        <path d="M282 54 L290 66 L304 62 L294 74 L304 86 L290 82 L282 94 L274 82 L260 86 L270 74 L260 62 L274 66 Z" fill="#FFD166" stroke="#2B2118" stroke-width="2"/>
+      </g>
+
+      <text x="20" y="268" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="22" font-weight="900">啵啵泡泡枪（高速破防）</text>
+      <text x="20" y="294" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="14" font-weight="700">· 4 发叠加触发「啵啵破防」范围爆伤 (+24)</text>
+      <text x="20" y="316" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="14" font-weight="700">· 紫/金高阶分裂双小泡 + 高频微震弹道</text>
+      <!-- 4阶边框色条 -->
+      <g transform="translate(20, 336)">
+        <rect x="0" y="0" width="90" height="34" rx="8" fill="#2EE6A6" stroke="#2B2118" stroke-width="2.5"/><text x="45" y="22" text-anchor="middle" fill="#2B2118" font-size="12" font-weight="900">绿 11伤</text>
+        <rect x="98" y="0" width="90" height="34" rx="8" fill="#00E5FF" stroke="#2B2118" stroke-width="2.5"/><text x="143" y="22" text-anchor="middle" fill="#2B2118" font-size="12" font-weight="900">蓝 14伤</text>
+        <rect x="196" y="0" width="90" height="34" rx="8" fill="#B57CFF" stroke="#2B2118" stroke-width="2.5"/><text x="241" y="22" text-anchor="middle" fill="#FFFAE8" font-size="12" font-weight="900">紫 18伤</text>
+        <rect x="294" y="0" width="90" height="34" rx="8" fill="#FFD166" stroke="#2B2118" stroke-width="2.5"/><text x="339" y="22" text-anchor="middle" fill="#2B2118" font-size="12" font-weight="900">金 24伤</text>
+      </g>
+    </g>
+
+    <!-- 卡片 2: 巨型拍拍掌 -->
+    <g id="card-mega-slap" transform="translate(454, 0)">
+      <rect x="0" y="6" width="424" height="390" rx="18" fill="#2B2118"/>
+      <rect x="0" y="0" width="424" height="390" rx="18" fill="#FFFFFF" stroke="#2B2118" stroke-width="3.5"/>
+      <rect x="14" y="14" width="396" height="220" rx="12" fill="#FFF3D1" stroke="#2B2118" stroke-width="2.5"/>
+      <text x="26" y="40" fill="#9E6200" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="900">[2] MEGA_SLAP · 3-HIT &amp; DEFLECT</text>
+
+      <!-- 奶蛙四指大手拍拍掌 -->
+      <g id="art-mega-slap" transform="translate(112, 46)">
+        <!-- 挥拍扇形运动弧 -->
+        <path d="M-40 90 Q10 10 130 22" fill="none" stroke="#FF3B7F" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>
+        <!-- 握把与护环 -->
+        <rect x="86" y="120" width="28" height="58" rx="10" fill="#2B2118"/>
+        <ellipse cx="100" cy="176" rx="18" ry="8" fill="#FFD166" stroke="#2B2118" stroke-width="3"/>
+        <rect x="78" y="114" width="44" height="16" rx="6" fill="#4E4A6D" stroke="#2B2118" stroke-width="3"/>
+        <!-- 四指蛙掌主拍 -->
+        <path d="M58 58 L32 42 C24 38 18 48 26 56 L52 78 L46 106 C46 116 56 122 68 122 L132 122 C144 122 152 114 152 102 L152 54 C152 44 140 44 136 52 L136 62 L130 28 C128 18 114 18 112 28 L110 56 L102 18 C100 8 86 8 84 18 L84 56 L72 28 C70 18 56 20 56 32 Z" fill="#FFB608" stroke="#2B2118" stroke-width="4" stroke-linejoin="round"/>
+        <!-- 指尖深褐渐层（呼应奶蛙四指特征） -->
+        <circle cx="28" cy="48" r="10" fill="#5A4D3C"/>
+        <circle cx="64" cy="28" r="10" fill="#5A4D3C"/>
+        <circle cx="93" cy="18" r="10.5" fill="#5A4D3C"/>
+        <circle cx="121" cy="27" r="10" fill="#5A4D3C"/>
+        <!-- 奶油柔胶手心肉垫 -->
+        <ellipse cx="100" cy="88" rx="28" ry="22" fill="#F3E2C6" stroke="#2B2118" stroke-width="2.5"/>
+        <!-- 棒球反弹来袭红弹幕示意 -->
+        <polygon points="188,62 204,78 188,94 172,78" fill="#FF3B7F" stroke="#2B2118" stroke-width="3"/>
+        <path d="M196 46 Q216 34 234 52" fill="none" stroke="#00E5FF" stroke-width="4" stroke-linecap="round"/>
+      </g>
+
+      <text x="20" y="268" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="22" font-weight="900">巨型拍拍掌（反弹 · 壁咚）</text>
+      <text x="20" y="294" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="14" font-weight="700">· 左右三连重拍：第3段范围/伤害 ×1.55</text>
+      <text x="20" y="316" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="14" font-weight="700">· 挥拍可「棒球反弹」红弹幕；撞墙触发「壁咚暴击」</text>
+      <g transform="translate(20, 336)">
+        <rect x="0" y="0" width="90" height="34" rx="8" fill="#2EE6A6" stroke="#2B2118" stroke-width="2.5"/><text x="45" y="22" text-anchor="middle" fill="#2B2118" font-size="12" font-weight="900">绿 21伤</text>
+        <rect x="98" y="0" width="90" height="34" rx="8" fill="#00E5FF" stroke="#2B2118" stroke-width="2.5"/><text x="143" y="22" text-anchor="middle" fill="#2B2118" font-size="12" font-weight="900">蓝 27伤</text>
+        <rect x="196" y="0" width="90" height="34" rx="8" fill="#B57CFF" stroke="#2B2118" stroke-width="2.5"/><text x="241" y="22" text-anchor="middle" fill="#FFFAE8" font-size="12" font-weight="900">紫 35伤</text>
+        <rect x="294" y="0" width="90" height="34" rx="8" fill="#FFD166" stroke="#2B2118" stroke-width="2.5"/><text x="339" y="22" text-anchor="middle" fill="#2B2118" font-size="12" font-weight="900">金 45伤</text>
+      </g>
+    </g>
+
+    <!-- 卡片 3: 故障吸管炮 -->
+    <g id="card-glitch-beam" transform="translate(908, 0)">
+      <rect x="0" y="6" width="424" height="390" rx="18" fill="#2B2118"/>
+      <rect x="0" y="0" width="424" height="390" rx="18" fill="#FFFFFF" stroke="#2B2118" stroke-width="3.5"/>
+      <rect x="14" y="14" width="396" height="220" rx="12" fill="#FFE6F0" stroke="#2B2118" stroke-width="2.5"/>
+      <text x="26" y="40" fill="#B51752" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="900">[3] GLITCH_BEAM · GRAVITY VORTEX</text>
+
+      <!-- 波波大口径弯折吸管炮 -->
+      <g id="art-glitch-beam" transform="translate(46, 60)">
+        <rect x="16" y="72" width="188" height="44" rx="14" fill="#FF3B7F" stroke="#2B2118" stroke-width="4"/>
+        <!-- 条纹环与弯折风琴环 -->
+        <rect x="52" y="66" width="18" height="56" rx="5" fill="#00E5FF" stroke="#2B2118" stroke-width="3"/>
+        <rect x="92" y="66" width="18" height="56" rx="5" fill="#FFD166" stroke="#2B2118" stroke-width="3"/>
+        <rect x="180" y="68" width="16" height="52" rx="4" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+        <!-- 侧挂薄荷故障能量盒 -->
+        <rect x="64" y="34" width="66" height="34" rx="8" fill="#2EE6A6" stroke="#2B2118" stroke-width="3.5"/>
+        <text x="97" y="56" text-anchor="middle" fill="#2B2118" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="900">404</text>
+        <!-- 上扬吸管斜口 -->
+        <path d="M196 72 L268 42 L286 78 L204 114 Z" fill="#FF3B7F" stroke="#2B2118" stroke-width="4" stroke-linejoin="round"/>
+        <ellipse cx="277" cy="60" rx="10" ry="22" transform="rotate(-24 277 60)" fill="#FFFAE8" stroke="#2B2118" stroke-width="3.5"/>
+        <!-- 引力聚怪漩涡射线 -->
+        <circle cx="316" cy="52" r="22" fill="none" stroke="#B57CFF" stroke-width="3.5" stroke-dasharray="8 6"/>
+        <circle cx="316" cy="52" r="10" fill="#00E5FF" stroke="#2B2118" stroke-width="2.5"/>
+      </g>
+
+      <text x="20" y="268" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="22" font-weight="900">故障吸管炮（贯穿 · 聚怪）</text>
+      <text x="20" y="294" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="14" font-weight="700">· 穿透路径全敌，终点引发「引力聚怪」二段爆破</text>
+      <text x="20" y="316" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="14" font-weight="700">· 紫/金留下 3.0s 故障减速区，接 2 拍掌一锅端</text>
+      <g transform="translate(20, 336)">
+        <rect x="0" y="0" width="90" height="34" rx="8" fill="#2EE6A6" stroke="#2B2118" stroke-width="2.5"/><text x="45" y="22" text-anchor="middle" fill="#2B2118" font-size="12" font-weight="900">绿 26+24</text>
+        <rect x="98" y="0" width="90" height="34" rx="8" fill="#00E5FF" stroke="#2B2118" stroke-width="2.5"/><text x="143" y="22" text-anchor="middle" fill="#2B2118" font-size="12" font-weight="900">蓝 34+31</text>
+        <rect x="196" y="0" width="90" height="34" rx="8" fill="#B57CFF" stroke="#2B2118" stroke-width="2.5"/><text x="241" y="22" text-anchor="middle" fill="#FFFAE8" font-size="12" font-weight="900">紫 43+40</text>
+        <rect x="294" y="0" width="90" height="34" rx="8" fill="#FFD166" stroke="#2B2118" stroke-width="2.5"/><text x="339" y="22" text-anchor="middle" fill="#2B2118" font-size="12" font-weight="900">金 56+52</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- SECTION 2: 弹反与大招 + 消耗品/门禁卡 + 四款贩卖机挂件 -->
+  <g id="section-skills-and-drops" transform="translate(52, 594)">
+    <!-- 大招与弹反机制卡 -->
+    <g id="card-ult-parry">
+      <rect x="0" y="6" width="440" height="316" rx="18" fill="#2B2118"/>
+      <rect x="0" y="0" width="440" height="316" rx="18" fill="#FFFFFF" stroke="#2B2118" stroke-width="3.5"/>
+      <rect x="14" y="14" width="412" height="44" rx="10" fill="url(#warn-hatch)" stroke="#2B2118" stroke-width="2.5"/>
+      <rect x="24" y="20" width="236" height="32" rx="6" fill="#2B2118"/>
+      <text x="142" y="41" text-anchor="middle" fill="#FFD166" font-family="Noto Sans SC, sans-serif" font-size="15" font-weight="900">SPACE 肚皮弹反 · Q 嘎嘎千斤坠</text>
+
+      <!-- 零眼白大招剪影 -->
+      <g transform="translate(36, 76)">
+        <ellipse cx="74" cy="148" rx="64" ry="20" fill="#FFD166" fill-opacity="0.45" stroke="#FF3B7F" stroke-width="3" stroke-dasharray="8 6"/>
+        <path d="M74 26 C60 26 53 38 50 52 C42 66 26 82 26 106 C26 130 44 146 74 146 C104 146 122 130 122 106 C122 82 106 66 98 52 C95 38 88 26 74 26 Z" fill="#FFB608" stroke="#2B2118" stroke-width="3.5"/>
+        <ellipse cx="74" cy="108" rx="30" ry="26" fill="#F3E2C6"/>
+        <circle cx="59" cy="48" r="8" fill="#1BC173" stroke="#2B2118" stroke-width="2.4"/>
+        <circle cx="89" cy="48" r="8" fill="#1BC173" stroke="#2B2118" stroke-width="2.4"/>
+        <circle cx="60" cy="48" r="3.8" fill="#000000"/>
+        <circle cx="88" cy="48" r="3.8" fill="#000000"/>
+        <path d="M62 62 Q74 75 86 62" fill="#2B2118"/>
+      </g>
+      <g transform="translate(194, 86)">
+        <text x="0" y="24" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="18" font-weight="900">1. DUANG! 肚皮弹反</text>
+        <text x="0" y="48" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700">· 红金圈亮起按 Space 触发完美弹反</text>
+        <text x="0" y="68" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700">· 震飞小怪与弹幕，返还 68% 闪避冷却</text>
+        <text x="0" y="108" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="18" font-weight="900">2. 狂热 Q 嘎嘎千斤坠</text>
+        <text x="0" y="132" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700">· 狂热 100% 腾空砸地 6.2m 全屏清弹</text>
+        <text x="0" y="152" fill="#43394F" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="700">· 播放「嘎嘎滴辣虾」并回复 +20 HP</text>
+        <text x="0" y="172" fill="#B51752" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="900">· 严格零眼白铁律 / 抱肚震波冲击</text>
+      </g>
+    </g>
+
+    <!-- 快捷补给、门禁卡与碎片设计 -->
+    <g id="card-consumables" transform="translate(466, 0)">
+      <rect x="0" y="6" width="440" height="316" rx="18" fill="#2B2118"/>
+      <rect x="0" y="0" width="440" height="316" rx="18" fill="#FFFFFF" stroke="#2B2118" stroke-width="3.5"/>
+      <text x="22" y="38" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="20" font-weight="900">补给品、404 门禁卡与异常掉落</text>
+
+      <!-- 快乐水 -->
+      <g transform="translate(26, 62)">
+        <rect x="0" y="0" width="122" height="232" rx="14" fill="#E6FCFF" stroke="#2B2118" stroke-width="2.5"/>
+        <rect x="34" y="36" width="54" height="84" rx="12" fill="#00E5FF" stroke="#2B2118" stroke-width="3.5"/>
+        <rect x="34" y="60" width="54" height="26" fill="#FFFAE8" stroke="#2B2118" stroke-width="2.5"/>
+        <ellipse cx="61" cy="36" rx="22" ry="7" fill="#FFD166" stroke="#2B2118" stroke-width="2.5"/>
+        <circle cx="88" cy="24" r="7" fill="#FF3B7F" stroke="#2B2118" stroke-width="2"/>
+        <text x="61" y="152" text-anchor="middle" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="15" font-weight="900">冰镇快乐水</text>
+        <text x="61" y="174" text-anchor="middle" fill="#43394F" font-size="12" font-weight="700">键 F · 回 42 血</text>
+        <text x="61" y="194" text-anchor="middle" fill="#007A8C" font-size="12" font-weight="900">+8s 免伤泡盾</text>
+        <text x="61" y="214" text-anchor="middle" fill="#43394F" font-size="11" font-weight="700">硬扛偷箱不中断</text>
+      </g>
+
+      <!-- 薄荷糖 -->
+      <g transform="translate(159, 62)">
+        <rect x="0" y="0" width="122" height="232" rx="14" fill="#E6FCF2" stroke="#2B2118" stroke-width="2.5"/>
+        <polygon points="18,78 36,64 36,92" fill="#2EE6A6" stroke="#2B2118" stroke-width="3" stroke-linejoin="round"/>
+        <polygon points="104,78 86,64 86,92" fill="#2EE6A6" stroke="#2B2118" stroke-width="3" stroke-linejoin="round"/>
+        <rect x="34" y="54" width="54" height="48" rx="14" fill="#2EE6A6" stroke="#2B2118" stroke-width="3.5"/>
+        <circle cx="61" cy="78" r="11" fill="#FFFAE8" stroke="#2B2118" stroke-width="2.5"/>
+        <text x="61" y="152" text-anchor="middle" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="15" font-weight="900">清凉薄荷糖</text>
+        <text x="61" y="174" text-anchor="middle" fill="#43394F" font-size="12" font-weight="700">键 R · 降 25%警戒</text>
+        <text x="61" y="194" text-anchor="middle" fill="#087F5B" font-size="12" font-weight="900">+5.5s 疾跑×1.24</text>
+        <text x="61" y="214" text-anchor="middle" fill="#43394F" font-size="11" font-weight="700">压警戒防大闹钟</text>
+      </g>
+
+      <!-- 404门禁卡与碎片 -->
+      <g transform="translate(292, 62)">
+        <rect x="0" y="0" width="122" height="232" rx="14" fill="#FFF7D6" stroke="#2B2118" stroke-width="2.5"/>
+        <rect x="18" y="42" width="86" height="54" rx="8" fill="#FFD166" stroke="#2B2118" stroke-width="3"/>
+        <rect x="18" y="53" width="86" height="12" fill="#2B2118"/>
+        <rect x="28" y="72" width="22" height="14" rx="3" fill="#00E5FF" stroke="#2B2118" stroke-width="2"/>
+        <polygon points="88,108 102,126 74,126" fill="#B57CFF" stroke="#2B2118" stroke-width="2.5"/>
+        <text x="61" y="152" text-anchor="middle" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="15" font-weight="900">404 门禁金卡</text>
+        <text x="61" y="174" text-anchor="middle" fill="#43394F" font-size="12" font-weight="700">刷开北侧金库</text>
+        <text x="61" y="194" text-anchor="middle" fill="#9E6200" font-size="12" font-weight="900">闹钟怪/贩卖机掉</text>
+        <text x="61" y="214" text-anchor="middle" fill="#43394F" font-size="11" font-weight="700">紫金碎片 ¥120~180</text>
+      </g>
+    </g>
+
+    <!-- 四枚异常护身挂件 -->
+    <g id="card-charms" transform="translate(932, 0)">
+      <rect x="0" y="6" width="400" height="316" rx="18" fill="#2B2118"/>
+      <rect x="0" y="0" width="400" height="316" rx="18" fill="#F2EBD9" stroke="#2B2118" stroke-width="3.5"/>
+      <text x="22" y="38" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="20" font-weight="900">拍贩卖机掉落 · 4 款局内挂件</text>
+
+      <g transform="translate(20, 58)">
+        <rect x="0" y="0" width="360" height="54" rx="12" fill="#FFFAE8" stroke="#2B2118" stroke-width="2.5"/>
+        <circle cx="28" cy="27" r="16" fill="#FFD166" stroke="#2B2118" stroke-width="2.5"/><text x="28" y="32" text-anchor="middle" font-size="14" font-weight="900">贴</text>
+        <text x="56" y="24" fill="#2B2118" font-size="15" font-weight="900">黄金加速贴纸</text>
+        <text x="56" y="42" fill="#43394F" font-size="12" font-weight="700">搜刮开箱与撤离闸口蓄力速度 +45%</text>
+      </g>
+      <g transform="translate(20, 122)">
+        <rect x="0" y="0" width="360" height="54" rx="12" fill="#FFFAE8" stroke="#2B2118" stroke-width="2.5"/>
+        <circle cx="28" cy="27" r="16" fill="#B57CFF" stroke="#2B2118" stroke-width="2.5"/><text x="28" y="32" text-anchor="middle" fill="#FFFAE8" font-size="14" font-weight="900">隐</text>
+        <text x="56" y="24" fill="#2B2118" font-size="15" font-weight="900">马赛克隐身衣</text>
+        <text x="56" y="42" fill="#43394F" font-size="12" font-weight="700">Space 闪身后进入 2.4 秒脱战隐身状态</text>
+      </g>
+      <g transform="translate(20, 186)">
+        <rect x="0" y="0" width="360" height="54" rx="12" fill="#FFFAE8" stroke="#2B2118" stroke-width="2.5"/>
+        <circle cx="28" cy="27" r="16" fill="#2EE6A6" stroke="#2B2118" stroke-width="2.5"/><text x="28" y="32" text-anchor="middle" font-size="14" font-weight="900">静</text>
+        <text x="56" y="24" fill="#2B2118" font-size="15" font-weight="900">降噪大耳机</text>
+        <text x="56" y="42" fill="#43394F" font-size="12" font-weight="700">普通箱零噪音，高价箱警报延后至 2/3</text>
+      </g>
+      <g transform="translate(20, 250)">
+        <rect x="0" y="0" width="360" height="54" rx="12" fill="#FFFAE8" stroke="#2B2118" stroke-width="2.5"/>
+        <circle cx="28" cy="27" r="16" fill="#00E5FF" stroke="#2B2118" stroke-width="2.5"/><text x="28" y="32" text-anchor="middle" font-size="14" font-weight="900">磁</text>
+        <text x="56" y="24" fill="#2B2118" font-size="15" font-weight="900">磁力大肚兜</text>
+        <text x="56" y="42" fill="#43394F" font-size="12" font-weight="700">掉落物吸取扩大至 5.2m，重负惩罚减半</text>
+      </g>
+    </g>
+  </g>
+</svg>

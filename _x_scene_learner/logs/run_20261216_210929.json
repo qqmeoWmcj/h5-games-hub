@@ -1,0 +1,30 @@
+{
+  "run_id": "20261216_210929",
+  "started_at": "2026-12-16T21:09:29+08:00",
+  "finished_at": "2026-12-16T21:09:44+08:00",
+  "since_timestamp": "2026-12-16T20:09:52+08:00",
+  "track_id": "fantasy_floating_landscapes",
+  "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+  "collected_count": 3,
+  "dedup_new_count": 1,
+  "ingested_knowledge_count": 1,
+  "ingested_visual_count": 0,
+  "skip_reason_counts": {
+    "duplicate_url": 1,
+    "irrelevant_to_game_scene": 1
+  },
+  "failures": [],
+  "degraded_events": [],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 953,
+  "config_applied": false,
+  "config_preview_summary": {
+    "added": 2,
+    "modified": 0,
+    "removed": 0,
+    "conflicts": 0
+  },
+  "pending_diff_json": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/knowledge/pending-diffs/diff_20261216_210929.json",
+  "pending_diff_md": "_x_scene_learner/knowledge/pending-diffs/diff_20261216_210929.md",
+  "tuning_recommendations": []
+}

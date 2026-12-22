@@ -1,0 +1,38 @@
+# 依赖与构建产物（含所有 H5 子项目）
+**/node_modules/
+**/dist/
+**/.vite/
+art-previews/
+**/public/
+
+# 隔离非 H5 独立项目与无关大目录（需要做 Godot 时请直接把 godot-tidebell-demo 作为独立工作区打开）
+godot-tidebell-demo/
+盒子姬/
+盒子姬 /
+_art_ref/
+.agents/
+
+# 隔离参考资料库与运行日志（保留 _x_scene_learner/knowledge 与 project 供按需直读）
+_nintendo_3d_vault/
+_x_scene_learner/runs/
+_x_scene_learner/logs/
+_x_scene_learner/inbox/
+
+# 敏感文件防误读
+cookies.json
+
+# 二进制与大体积媒体
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+*.mp3
+*.wav
+*.ogg
+*.glb
+*.gltf
+*.fbx
+*.blend
+*.zip
+*.qkdownloading

@@ -1,0 +1,95 @@
+{
+  "updatedAt": "2026-12-06T00:55:36.516Z",
+  "category": "terrain_blocks",
+  "items": [
+    {
+      "id": "kaykit:kaykit-platformer",
+      "title": "KayKit - Platformer Pack",
+      "source": "kaykit",
+      "category": "terrain_blocks",
+      "tags": [
+        "kaykit",
+        "cc0",
+        "itch.io",
+        "low poly",
+        "platformer"
+      ],
+      "format": "GLTF / FBX / OBJ",
+      "license": "CC0 1.0 (Free Pack on itch.io)",
+      "pageUrl": "https://kaylousberg.itch.io/kaykit-platformer",
+      "previewUrl": "https://img.itch.zone/aW1nLzMzMzA2Nzg5LmpwZw==/315x250%23c/Vc7GKK.jpg",
+      "localPreview": "02_3d_models_cc0/previews/kaykit__kaykit-platformer.jpg",
+      "aestheticScore": 2,
+      "visualHighlights": "美学关键词命中: low poly, platformer",
+      "reuseAdvice": "导入 `.glb` 后开启光滑法线与低粗糙度标准/卡通材质，配合圆形接触阴影直接拼装关卡",
+      "collectedAt": "2026-12-05T17:54:08.502Z"
+    },
+    {
+      "id": "kenney:platformer-kit",
+      "title": "Platformer Kit",
+      "source": "kenney",
+      "category": "terrain_blocks",
+      "tags": [
+        "kenney",
+        "cc0",
+        "3d",
+        "stylized",
+        "low-poly",
+        "platformer"
+      ],
+      "format": "GLB / FBX / OBJ",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/platformer-kit",
+      "previewUrl": "https://kenney.nl/media/pages/assets/platformer-kit/12fa6cafde-1775122247/sample-400x.png",
+      "localPreview": "02_3d_models_cc0/previews/kenney__platformer-kit.png",
+      "aestheticScore": 3,
+      "visualHighlights": "美学关键词命中: stylized, low-poly, platformer",
+      "reuseAdvice": "导入 `.glb` 后开启光滑法线与低粗糙度标准/卡通材质，配合圆形接触阴影直接拼装关卡",
+      "collectedAt": "2026-12-05T18:24:23.021Z"
+    },
+    {
+      "id": "kaykit:kaykit-medieval-hexagon",
+      "title": "KayKit - Medieval Hexagon Pack",
+      "source": "kaykit",
+      "category": "terrain_blocks",
+      "tags": [
+        "kaykit",
+        "cc0",
+        "itch.io",
+        "stylized",
+        "low-poly"
+      ],
+      "format": "GLTF / FBX / OBJ",
+      "license": "CC0 1.0 (Free Pack on itch.io)",
+      "pageUrl": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+      "previewUrl": "https://img.itch.zone/aW1nLzMzMzA2NzcyLmpwZw==/315x250%23c/vI5q81.jpg",
+      "localPreview": "02_3d_models_cc0/previews/kaykit__kaykit-medieval-hexagon.jpg",
+      "aestheticScore": 2,
+      "visualHighlights": "美学关键词命中: stylized, low-poly",
+      "reuseAdvice": "导入 `.glb` 后开启光滑法线与低粗糙度标准/卡通材质，配合圆形接触阴影直接拼装关卡",
+      "collectedAt": "2026-12-05T18:32:49.778Z"
+    },
+    {
+      "id": "kaykit:block-bits",
+      "title": "KayKit : Block Bits",
+      "source": "kaykit",
+      "category": "terrain_blocks",
+      "tags": [
+        "kaykit",
+        "cc0",
+        "itch.io",
+        "stylized",
+        "low-poly"
+      ],
+      "format": "GLTF / FBX / OBJ",
+      "license": "CC0 1.0 (Free Pack on itch.io)",
+      "pageUrl": "https://kaylousberg.itch.io/block-bits",
+      "previewUrl": "https://img.itch.zone/aW1nLzMzMzA2NzUwLmpwZw==/315x250%23c/tePQqy.jpg",
+      "localPreview": "02_3d_models_cc0/previews/kaykit__block-bits.jpg",
+      "aestheticScore": 2,
+      "visualHighlights": "美学关键词命中: stylized, low-poly",
+      "reuseAdvice": "导入 `.glb` 后开启光滑法线与低粗糙度标准/卡通材质，配合圆形接触阴影直接拼装关卡",
+      "collectedAt": "2026-12-05T18:33:14.224Z"
+    }
+  ]
+}

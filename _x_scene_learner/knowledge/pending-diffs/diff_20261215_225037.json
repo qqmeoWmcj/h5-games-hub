@@ -1,0 +1,117 @@
+{
+  "diff_id": "diff_20261215_225037",
+  "run_id": "20261215_225037",
+  "generated_at": "2026-12-15T22:50:48+08:00",
+  "status": "pending_confirmation",
+  "target_config": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/project/scene-config.json",
+  "summary": {
+    "added": 5,
+    "modified": 0,
+    "removed": 0,
+    "conflicts": 0
+  },
+  "added": [
+    {
+      "path": "engine_workflows.unreal",
+      "op": "append_unique",
+      "value": {
+        "entry_id": "KB-9417D718",
+        "track": "scifi_megastructures",
+        "asset_type": "工作流分享",
+        "takeaway": "提取其「工具插件与管线效率」做法：Nocturne is a macabre personal 3D Environment project in UE5 from 3D Environment Artist Quim Vila. The piece was used as a means with which the artist could improve their stylized…",
+        "keywords": [
+          "environment art",
+          "3d environment",
+          "workflow",
+          "stylized",
+          "unreal",
+          "ue5"
+        ],
+        "source_url": "https://x.com/UnrealEngine/status/2126330724978741432",
+        "author": "Unreal Engine (@UnrealEngine)"
+      },
+      "source_url": "https://x.com/UnrealEngine/status/2126330724978741432",
+      "author": "Unreal Engine (@UnrealEngine)",
+      "rationale": "来自 Unreal Engine (@UnrealEngine) 的 工作流分享，可复用到 unreal 管线"
+    },
+    {
+      "path": "engine_workflows.unreal",
+      "op": "append_unique",
+      "value": {
+        "entry_id": "KB-4DC50588",
+        "track": "scifi_megastructures",
+        "asset_type": "教程长帖",
+        "takeaway": "提取其「布光与大气纵深」做法：Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: from @PacktPublishing pic.twitter.com/qMgQcCanul — K…",
+        "keywords": [
+          "lighting",
+          "unreal",
+          "ue5",
+          "guide"
+        ],
+        "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+        "author": "Kirk Borne (@KirkDBorne)"
+      },
+      "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+      "author": "Kirk Borne (@KirkDBorne)",
+      "rationale": "来自 Kirk Borne (@KirkDBorne) 的 教程长帖，可复用到 unreal 管线"
+    },
+    {
+      "path": "engine_workflows.unreal",
+      "op": "append_unique",
+      "value": {
+        "entry_id": "KB-DACEF00A",
+        "track": "scifi_megastructures",
+        "asset_type": "工作流分享",
+        "takeaway": "提取其「工具插件与管线效率」做法：Mocap > Blender > UE5 workflow has worked out, at least for now. I still need to finish the character UV unwrapping and texturing, as well as the draft motion creation and camera…",
+        "keywords": [
+          "workflow",
+          "ue5",
+          "blender",
+          "unreal"
+        ],
+        "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+        "author": "Flat (@Flat00829978)"
+      },
+      "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+      "author": "Flat (@Flat00829978)",
+      "rationale": "来自 Flat (@Flat00829978) 的 工作流分享，可复用到 unreal 管线"
+    },
+    {
+      "path": "engine_workflows.blender",
+      "op": "append_unique",
+      "value": {
+        "entry_id": "KB-DACEF00A",
+        "track": "scifi_megastructures",
+        "asset_type": "工作流分享",
+        "takeaway": "提取其「工具插件与管线效率」做法：Mocap > Blender > UE5 workflow has worked out, at least for now. I still need to finish the character UV unwrapping and texturing, as well as the draft motion creation and camera…",
+        "keywords": [
+          "workflow",
+          "ue5",
+          "blender",
+          "unreal"
+        ],
+        "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+        "author": "Flat (@Flat00829978)"
+      },
+      "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+      "author": "Flat (@Flat00829978)",
+      "rationale": "来自 Flat (@Flat00829978) 的 工作流分享，可复用到 blender 管线"
+    },
+    {
+      "path": "material_and_lighting.lighting_scifi_megastructures",
+      "section": "material_and_lighting",
+      "key": "lighting_scifi_megastructures",
+      "op": "set_key",
+      "old_value": null,
+      "new_value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+      "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+      "author": "Kirk Borne (@KirkDBorne)",
+      "rationale": "提取其「布光与大气纵深」做法：Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: from @PacktPublishing pic.twitter.com/qMgQcCanul — K…"
+    }
+  ],
+  "modified": [],
+  "removed": [],
+  "conflicts": [],
+  "applied_at": null,
+  "snapshot_before_apply": null
+}

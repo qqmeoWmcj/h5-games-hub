@@ -1,0 +1,233 @@
+{
+  "stage": "3_ingest",
+  "run_id": "20261215_230406",
+  "ingested_at": "2026-12-15T23:04:28+08:00",
+  "new_knowledge_count": 2,
+  "new_visual_count": 0,
+  "duplicate_blocked_at_ingest": 0,
+  "total_knowledge_entries": 9,
+  "total_visual_items": 0,
+  "new_entries": [
+    {
+      "entry_id": "KB-36BE5166",
+      "source_url": "https://gamesartist.co.uk/the-last-vow",
+      "author": "gamesartist.co.uk",
+      "fetched_at": "2026-12-15T23:04:23+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+      "keywords": [
+        "breakdown",
+        "lighting",
+        "material",
+        "stylized",
+        "unreal",
+        "unity",
+        "blockout",
+        "scale",
+        "article",
+        "bake"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-36BE5166",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-36BE5166",
+            "track": "ancient_ruins_temples",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+            "keywords": [
+              "breakdown",
+              "lighting",
+              "material",
+              "stylized",
+              "unreal",
+              "unity"
+            ],
+            "source_url": "https://gamesartist.co.uk/the-last-vow",
+            "author": "gamesartist.co.uk"
+          },
+          "rationale": "来自 gamesartist.co.uk 的 工具与插件线索，可复用到 unreal 管线",
+          "source_url": "https://gamesartist.co.uk/the-last-vow",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-36BE5166"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "unity",
+          "key": "unity_KB-36BE5166",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-36BE5166",
+            "track": "ancient_ruins_temples",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+            "keywords": [
+              "breakdown",
+              "lighting",
+              "material",
+              "stylized",
+              "unreal",
+              "unity"
+            ],
+            "source_url": "https://gamesartist.co.uk/the-last-vow",
+            "author": "gamesartist.co.uk"
+          },
+          "rationale": "来自 gamesartist.co.uk 的 工具与插件线索，可复用到 unity 管线",
+          "source_url": "https://gamesartist.co.uk/the-last-vow",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-36BE5166"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-36BE5166",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-36BE5166",
+            "engines": [
+              "unreal",
+              "unity"
+            ],
+            "summary": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+            "source_url": "https://gamesartist.co.uk/the-last-vow",
+            "author": "gamesartist.co.uk"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://gamesartist.co.uk/the-last-vow",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-36BE5166"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_ancient_ruins_temples",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+          "source_url": "https://gamesartist.co.uk/the-last-vow",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-36BE5166"
+        },
+        {
+          "section": "candidate_parameters",
+          "subsection": null,
+          "key": "structure_ancient_ruins_temples",
+          "op": "set_key",
+          "value": "优先白模体块与人类尺度参照物定纵深，复用模块化套件与 Trim Sheet 降绘制开销",
+          "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+          "source_url": "https://gamesartist.co.uk/the-last-vow",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-36BE5166"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "unreal",
+        "unity"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "1a7594b687949b41202c6315",
+      "image_fingerprint": "612c13fa66bfc1680be7403e",
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_230406"
+    },
+    {
+      "entry_id": "KB-8233BEA8",
+      "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+      "author": "80.lv",
+      "fetched_at": "2026-12-15T23:04:28+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「布光与大气纵深、体量关系与模块化构图」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+      "keywords": [
+        "environment art",
+        "game environment",
+        "3d environment",
+        "workflow",
+        "lighting",
+        "atmosphere",
+        "unreal",
+        "composition",
+        "process",
+        "course",
+        "article"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-8233BEA8",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-8233BEA8",
+            "track": "ancient_ruins_temples",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、体量关系与模块化构图」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+            "keywords": [
+              "environment art",
+              "game environment",
+              "3d environment",
+              "workflow",
+              "lighting",
+              "atmosphere"
+            ],
+            "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+            "author": "80.lv"
+          },
+          "rationale": "来自 80.lv 的 工具与插件线索，可复用到 unreal 管线",
+          "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+          "author": "80.lv",
+          "entry_id": "KB-8233BEA8"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-8233BEA8",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-8233BEA8",
+            "engines": [
+              "unreal"
+            ],
+            "summary": "提取其「布光与大气纵深、体量关系与模块化构图」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+            "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+            "author": "80.lv"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+          "author": "80.lv",
+          "entry_id": "KB-8233BEA8"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_ancient_ruins_temples",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深、体量关系与模块化构图」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+          "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+          "author": "80.lv",
+          "entry_id": "KB-8233BEA8"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "d9c5fc39584701a416bc22e9",
+      "image_fingerprint": "38235f078a247539fe809003",
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_230406"
+    }
+  ],
+  "new_visuals": []
+}

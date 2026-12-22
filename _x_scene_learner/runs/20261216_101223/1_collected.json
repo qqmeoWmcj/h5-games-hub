@@ -1,0 +1,89 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261216_101223",
+  "started_at": "2026-12-16T10:12:23+08:00",
+  "finished_at": "2026-12-16T10:12:37+08:00",
+  "since_timestamp": "2026-12-16T09:09:37+08:00",
+  "track_id": "stylized_indie_gems",
+  "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:x.com -inurl:with_replies (\"threejs\" OR \"godot\" OR \"indiedev\") (lighting OR shader OR volumetric OR AAA)"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 974,
+  "items": [
+    {
+      "source_url": "https://x.com/jettelly/status/2125847020145406217",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2125847020145406217",
+      "author": "Jettelly Inc. (@jettelly)",
+      "author_url": "https://x.com/jettelly",
+      "title": "Jettelly Inc. on X: \"Why are the treetops turning purple? ...",
+      "snippet": "Our Godot shader uses camera distance to blend in a second color We walk through how to use camera distance in The Godot Shaders Bible paperback.",
+      "content_text": "Why are the treetops turning purple? Our Godot shader uses camera distance to blend in a second color 🌲 We walk through how to use camera distance in The Godot Shaders Bible paperback. ✨ https://t.co/JkodR2xxXF #godot #shaders #gamedev pic.twitter.com/LjIVBeiGTW — Jettelly Inc. (@jettelly) November 26, 2026",
+      "published_raw": "November 26, 2026",
+      "external_links": [
+        "https://t.co/JkodR2xxXF",
+        "https://t.co/LjIVBeiGTW"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "051fc1fe838fc1aa3d51484a",
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T10:12:34+08:00"
+    },
+    {
+      "source_url": "https://x.com/jettelly/status/2128962256490975462",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2128962256490975462",
+      "author": "Jettelly Inc. (@jettelly)",
+      "author_url": "https://x.com/jettelly",
+      "title": "Jettelly Inc. on X: \"Learning shaders in Unity or Godot? ...",
+      "snippet": "Learning shaders in Unity or Godot? Here's a peek inside both Shader Bibles. Which one would you open first? #unity3d #godot #shaders #gamedev.",
+      "content_text": "Learning shaders in Unity or Godot? Here’s a peek inside both Shader Bibles. 📖 Which one would you open first? 👀 #unity3d #godot #shaders #gamedev pic.twitter.com/zst3sde2S1 — Jettelly Inc. (@jettelly) December 4, 2026",
+      "published_raw": "December 4, 2026",
+      "external_links": [
+        "https://t.co/zst3sde2S1"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "d6a405724826b2810aec4f6b",
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T10:12:36+08:00"
+    },
+    {
+      "source_url": "https://x.com/benhouston3d/status/2122411091439583724",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2122411091439583724",
+      "author": "Ben Houston (@benhouston3d)",
+      "author_url": "https://x.com/benhouston3d",
+      "title": "Post",
+      "snippet": "... ThreeJS quality to that of recent AAA game engines ... Right now I'm using Threepp, which is really neat, but I miss some of the lighting I had in Godot (and esp ...",
+      "content_text": "I am on a quest to improve #ThreeJS quality to that of recent AAA game engines. It isn't a simple thing. Here is an overview of what I am doing and why: https://t.co/XWgsNuXbRe — Ben Houston (@benhouston3d) November 16, 2026",
+      "published_raw": "November 16, 2026",
+      "external_links": [
+        "https://t.co/XWgsNuXbRe"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "5edcbe62f73a1866719a9f87",
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T10:12:37+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

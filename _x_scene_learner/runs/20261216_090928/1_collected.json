@@ -1,0 +1,42 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261216_090928",
+  "started_at": "2026-12-16T09:09:28+08:00",
+  "finished_at": "2026-12-16T09:09:37+08:00",
+  "since_timestamp": "2026-12-15T23:09:33+08:00",
+  "track_id": "fantasy_floating_landscapes",
+  "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:x.com -inurl:with_replies (\"environment art\" OR \"level design\" OR \"godot\") (landscape OR sanctuary OR volumetric OR fog)"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 975,
+  "items": [
+    {
+      "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2125457256393413061",
+      "author": "James Tusha (@signalspikedev)",
+      "author_url": "https://x.com/signalspikedev",
+      "title": "Post",
+      "snippet": "The goal is to release it with support for Unity, Unreal, and Godot all at the same time. It specifically delivers ultra high performance, modular design, ...",
+      "content_text": "The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unreal, and Godot all at the same time. It specifically delivers ultra high performance, modular design,… pic.twitter.com/dRNGQ24IDn — James Tusha (@signalspikedev) November 25, 2026",
+      "published_raw": "November 25, 2026",
+      "external_links": [
+        "https://t.co/dRNGQ24IDn"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "2981cfdd2411448c0b7fc636",
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T09:09:37+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

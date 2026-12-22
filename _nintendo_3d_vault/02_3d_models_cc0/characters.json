@@ -1,0 +1,142 @@
+{
+  "updatedAt": "2026-12-06T00:55:36.513Z",
+  "category": "characters",
+  "items": [
+    {
+      "id": "kenney:animated-characters-protagonists",
+      "title": "Animated Characters Protagonists",
+      "source": "kenney",
+      "category": "characters",
+      "tags": [
+        "kenney",
+        "cc0",
+        "animated",
+        "3d",
+        "stylized",
+        "low-poly"
+      ],
+      "format": "GLB / FBX / OBJ",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/animated-characters-protagonists",
+      "previewUrl": "https://kenney.nl/media/pages/assets/animated-characters-protagonists/98921ae406-1796037479/preview-400x.png",
+      "localPreview": "02_3d_models_cc0/previews/kenney__animated-characters-protagonists.png",
+      "aestheticScore": 2,
+      "visualHighlights": "美学关键词命中: stylized, low-poly",
+      "reuseAdvice": "导入 `.glb` 后开启光滑法线与低粗糙度标准/卡通材质，配合圆形接触阴影直接拼装关卡",
+      "collectedAt": "2026-12-05T17:53:03.831Z"
+    },
+    {
+      "id": "kenney:mini-characters",
+      "title": "Mini Characters",
+      "source": "kenney",
+      "category": "characters",
+      "tags": [
+        "kenney",
+        "cc0",
+        "mini",
+        "3d",
+        "stylized",
+        "low-poly"
+      ],
+      "format": "GLB / FBX / OBJ",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/mini-characters",
+      "previewUrl": "https://kenney.nl/media/pages/assets/mini-characters/357d1a9452-1794046878/preview-400x.png",
+      "localPreview": null,
+      "aestheticScore": 3,
+      "visualHighlights": "高饱和玩具/粘土光滑质感",
+      "reuseAdvice": "导入 `.glb` 后开启光滑法线与低粗糙度标准/卡通材质，配合圆形接触阴影直接拼装关卡",
+      "collectedAt": "2026-12-05T17:53:13.839Z"
+    },
+    {
+      "id": "kenney:blocky-characters",
+      "title": "Blocky Characters",
+      "source": "kenney",
+      "category": "characters",
+      "tags": [
+        "kenney",
+        "cc0",
+        "3d",
+        "stylized",
+        "low-poly"
+      ],
+      "format": "GLB / FBX / OBJ",
+      "license": "CC0 1.0",
+      "pageUrl": "https://kenney.nl/assets/blocky-characters",
+      "previewUrl": "https://kenney.nl/media/pages/assets/blocky-characters/4ace046751-1749547441/preview-400x.png",
+      "localPreview": "02_3d_models_cc0/previews/kenney__blocky-characters.png",
+      "aestheticScore": 2,
+      "visualHighlights": "美学关键词命中: stylized, low-poly",
+      "reuseAdvice": "导入 `.glb` 后开启光滑法线与低粗糙度标准/卡通材质，配合圆形接触阴影直接拼装关卡",
+      "collectedAt": "2026-12-05T18:24:54.648Z"
+    },
+    {
+      "id": "kaykit:kaykit-adventurers",
+      "title": "KayKit - Character Pack : Adventurers",
+      "source": "kaykit",
+      "category": "characters",
+      "tags": [
+        "kaykit",
+        "cc0",
+        "itch.io",
+        "stylized",
+        "low poly",
+        "low-poly"
+      ],
+      "format": "GLTF / FBX / OBJ",
+      "license": "CC0 1.0 (Free Pack on itch.io)",
+      "pageUrl": "https://kaylousberg.itch.io/kaykit-adventurers",
+      "previewUrl": "https://img.itch.zone/aW1nLzMzMzA2NzA0LnBuZw==/315x250%23c/01FyOO.png",
+      "localPreview": "02_3d_models_cc0/previews/kaykit__kaykit-adventurers.png",
+      "aestheticScore": 3,
+      "visualHighlights": "美学关键词命中: stylized, low poly, low-poly",
+      "reuseAdvice": "导入 `.glb` 后开启光滑法线与低粗糙度标准/卡通材质，配合圆形接触阴影直接拼装关卡",
+      "collectedAt": "2026-12-05T18:32:39.037Z"
+    },
+    {
+      "id": "kaykit:kaykit-character-animations",
+      "title": "KayKit - Character Animations",
+      "source": "kaykit",
+      "category": "characters",
+      "tags": [
+        "kaykit",
+        "cc0",
+        "itch.io",
+        "stylized",
+        "low-poly"
+      ],
+      "format": "GLTF / FBX / OBJ",
+      "license": "CC0 1.0 (Free Pack on itch.io)",
+      "pageUrl": "https://kaylousberg.itch.io/kaykit-character-animations",
+      "previewUrl": "https://img.itch.zone/aW1nLzMzMzA2NzU3LnBuZw==/315x250%23c/ewUdNE.png",
+      "localPreview": "02_3d_models_cc0/previews/kaykit__kaykit-character-animations.png",
+      "aestheticScore": 2,
+      "visualHighlights": "美学关键词命中: stylized, low-poly",
+      "reuseAdvice": "导入 `.glb` 后开启光滑法线与低粗糙度标准/卡通材质，配合圆形接触阴影直接拼装关卡",
+      "collectedAt": "2026-12-05T18:32:43.116Z"
+    },
+    {
+      "id": "kaykit:kaykit-skeletons",
+      "title": "KayKit - Character Pack : Skeletons",
+      "source": "kaykit",
+      "category": "characters",
+      "tags": [
+        "kaykit",
+        "cc0",
+        "itch.io",
+        "stylized",
+        "low poly",
+        "low-poly"
+      ],
+      "format": "GLTF / FBX / OBJ",
+      "license": "CC0 1.0 (Free Pack on itch.io)",
+      "pageUrl": "https://kaylousberg.itch.io/kaykit-skeletons",
+      "previewUrl": "https://img.itch.zone/aW1nLzMzMzA2ODAwLmpwZw==/315x250%23c/Fb8i7t.jpg",
+      "localPreview": "02_3d_models_cc0/previews/kaykit__kaykit-skeletons.jpg",
+      "aestheticScore": 3,
+      "visualHighlights": "美学关键词命中: stylized, low poly, low-poly",
+      "reuseAdvice": "导入 `.glb` 后开启光滑法线与低粗糙度标准/卡通材质，配合圆形接触阴影直接拼装关卡",
+      "collectedAt": "2026-12-05T18:32:46.240Z"
+    }
+  ]
+}

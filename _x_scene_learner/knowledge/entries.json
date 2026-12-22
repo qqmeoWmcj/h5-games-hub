@@ -1,0 +1,1822 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-17T22:10:17+08:00",
+  "entries": [
+    {
+      "entry_id": "KB-8E1D0B98",
+      "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+      "author": "FHILY👑 (@Oluwaphilemon1)",
+      "fetched_at": "2026-12-15T22:48:37+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「布光与大气纵深、材质与着色表现」做法：@TokenGremlin used GPT-6.3 Astra to Builds a Complete Dark Fantasy RPG in Three.js GPT-6.3 Astr…",
+      "keywords": [
+        "3d environment",
+        "lighting",
+        "material",
+        "monumental",
+        "cathedral",
+        "three.js",
+        "threejs_web"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "threejs_web",
+          "key": "threejs_web_KB-8E1D0B98",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-8E1D0B98",
+            "track": "ancient_ruins_temples",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「布光与大气纵深、材质与着色表现」做法：@TokenGremlin used GPT-6.3 Astra to Builds a Complete Dark Fantasy RPG in Three.js GPT-6.3 Astr…",
+            "keywords": [
+              "3d environment",
+              "lighting",
+              "material",
+              "monumental",
+              "cathedral",
+              "three.js"
+            ],
+            "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+            "author": "FHILY👑 (@Oluwaphilemon1)"
+          },
+          "rationale": "来自 FHILY👑 (@Oluwaphilemon1) 的 工作流分享，可复用到 threejs_web 管线",
+          "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+          "author": "FHILY👑 (@Oluwaphilemon1)",
+          "entry_id": "KB-8E1D0B98"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_ancient_ruins_temples",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：@TokenGremlin used GPT-6.3 Astra to Builds a Complete Dark Fantasy RPG in Three.js GPT-6.3 Astr…",
+          "source_url": "https://x.com/Oluwaphilemon1/status/2131556564767064428",
+          "author": "FHILY👑 (@Oluwaphilemon1)",
+          "entry_id": "KB-8E1D0B98"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "threejs_web"
+      ],
+      "x_status_id": "2131556564767064428",
+      "content_fingerprint": "96a5d708c01a002ef6f2d6db",
+      "image_fingerprint": null,
+      "published_raw": "December 12, 2026",
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_224823"
+    },
+    {
+      "entry_id": "KB-9417D718",
+      "source_url": "https://x.com/UnrealEngine/status/2126330724978741432",
+      "author": "Unreal Engine (@UnrealEngine)",
+      "fetched_at": "2026-12-15T22:50:46+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「工具插件与管线效率」做法：Nocturne is a macabre personal 3D Environment project in UE5 from 3D Environment Artist Quim Vila. The piece was used as a means with which the artist could improve their stylized…",
+      "keywords": [
+        "environment art",
+        "3d environment",
+        "workflow",
+        "stylized",
+        "unreal",
+        "ue5"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-9417D718",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-9417D718",
+            "track": "scifi_megastructures",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「工具插件与管线效率」做法：Nocturne is a macabre personal 3D Environment project in UE5 from 3D Environment Artist Quim Vila. The piece was used as a means with which the artist could improve their stylized…",
+            "keywords": [
+              "environment art",
+              "3d environment",
+              "workflow",
+              "stylized",
+              "unreal",
+              "ue5"
+            ],
+            "source_url": "https://x.com/UnrealEngine/status/2126330724978741432",
+            "author": "Unreal Engine (@UnrealEngine)"
+          },
+          "rationale": "来自 Unreal Engine (@UnrealEngine) 的 工作流分享，可复用到 unreal 管线",
+          "source_url": "https://x.com/UnrealEngine/status/2126330724978741432",
+          "author": "Unreal Engine (@UnrealEngine)",
+          "entry_id": "KB-9417D718"
+        }
+      ],
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": "2126330724978741432",
+      "content_fingerprint": "330ce4c720963ac25a4ea9d7",
+      "image_fingerprint": null,
+      "published_raw": "November 27, 2026",
+      "external_links": [
+        "https://t.co/W630DJDOrW"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_225037"
+    },
+    {
+      "entry_id": "KB-4DC50588",
+      "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+      "author": "Kirk Borne (@KirkDBorne)",
+      "fetched_at": "2026-12-15T22:50:47+08:00",
+      "asset_type": "教程长帖",
+      "what_i_want": "提取其「布光与大气纵深」做法：Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: from @PacktPublishing pic.twitter.com/qMgQcCanul — K…",
+      "keywords": [
+        "lighting",
+        "unreal",
+        "ue5",
+        "guide"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-4DC50588",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-4DC50588",
+            "track": "scifi_megastructures",
+            "asset_type": "教程长帖",
+            "takeaway": "提取其「布光与大气纵深」做法：Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: from @PacktPublishing pic.twitter.com/qMgQcCanul — K…",
+            "keywords": [
+              "lighting",
+              "unreal",
+              "ue5",
+              "guide"
+            ],
+            "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+            "author": "Kirk Borne (@KirkDBorne)"
+          },
+          "rationale": "来自 Kirk Borne (@KirkDBorne) 的 教程长帖，可复用到 unreal 管线",
+          "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+          "author": "Kirk Borne (@KirkDBorne)",
+          "entry_id": "KB-4DC50588"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_scifi_megastructures",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深」做法：Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: from @PacktPublishing pic.twitter.com/qMgQcCanul — K…",
+          "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+          "author": "Kirk Borne (@KirkDBorne)",
+          "entry_id": "KB-4DC50588"
+        }
+      ],
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": "2127258815716614408",
+      "content_fingerprint": "fb9d1c6d9184b940b757cf29",
+      "image_fingerprint": null,
+      "published_raw": "November 30, 2026",
+      "external_links": [
+        "https://t.co/CmrHQlxl8e",
+        "https://t.co/qMgQcCanul"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_225037"
+    },
+    {
+      "entry_id": "KB-DACEF00A",
+      "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+      "author": "Flat (@Flat00829978)",
+      "fetched_at": "2026-12-15T22:50:48+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「工具插件与管线效率」做法：Mocap > Blender > UE5 workflow has worked out, at least for now. I still need to finish the character UV unwrapping and texturing, as well as the draft motion creation and camera…",
+      "keywords": [
+        "workflow",
+        "ue5",
+        "blender",
+        "unreal"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-DACEF00A",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-DACEF00A",
+            "track": "scifi_megastructures",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「工具插件与管线效率」做法：Mocap > Blender > UE5 workflow has worked out, at least for now. I still need to finish the character UV unwrapping and texturing, as well as the draft motion creation and camera…",
+            "keywords": [
+              "workflow",
+              "ue5",
+              "blender",
+              "unreal"
+            ],
+            "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+            "author": "Flat (@Flat00829978)"
+          },
+          "rationale": "来自 Flat (@Flat00829978) 的 工作流分享，可复用到 unreal 管线",
+          "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+          "author": "Flat (@Flat00829978)",
+          "entry_id": "KB-DACEF00A"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "blender",
+          "key": "blender_KB-DACEF00A",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-DACEF00A",
+            "track": "scifi_megastructures",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「工具插件与管线效率」做法：Mocap > Blender > UE5 workflow has worked out, at least for now. I still need to finish the character UV unwrapping and texturing, as well as the draft motion creation and camera…",
+            "keywords": [
+              "workflow",
+              "ue5",
+              "blender",
+              "unreal"
+            ],
+            "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+            "author": "Flat (@Flat00829978)"
+          },
+          "rationale": "来自 Flat (@Flat00829978) 的 工作流分享，可复用到 blender 管线",
+          "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+          "author": "Flat (@Flat00829978)",
+          "entry_id": "KB-DACEF00A"
+        }
+      ],
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "engines": [
+        "unreal",
+        "blender"
+      ],
+      "x_status_id": "2131404576209371537",
+      "content_fingerprint": "201a52411edb222afa35a393",
+      "image_fingerprint": null,
+      "published_raw": "December 11, 2026",
+      "external_links": [
+        "https://t.co/4di2Fw8PZ8"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_225037"
+    },
+    {
+      "entry_id": "KB-A7DAC7B6",
+      "source_url": "https://x.com/UnrealEngine/status/2131404121995727111",
+      "author": "Unreal Engine (@UnrealEngine)",
+      "fetched_at": "2026-12-15T23:01:07+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「材质与着色表现、体量关系与模块化构图」做法：Golden Hour Market is a piece by 3D Environment Artist @CutroneJulian , based on a concept by Zhipei Fu. The fantasy market town was built in Unreal Engine 5 using modular kits, s…",
+      "keywords": [
+        "environment art",
+        "3d environment",
+        "modular",
+        "material",
+        "unreal"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-A7DAC7B6",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-A7DAC7B6",
+            "track": "universal_monumental_craft",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「材质与着色表现、体量关系与模块化构图」做法：Golden Hour Market is a piece by 3D Environment Artist @CutroneJulian , based on a concept by Zhipei Fu. The fantasy market town was built in Unreal Engine 5 using modular kits, s…",
+            "keywords": [
+              "environment art",
+              "3d environment",
+              "modular",
+              "material",
+              "unreal"
+            ],
+            "source_url": "https://x.com/UnrealEngine/status/2131404121995727111",
+            "author": "Unreal Engine (@UnrealEngine)"
+          },
+          "rationale": "来自 Unreal Engine (@UnrealEngine) 的 工作流分享，可复用到 unreal 管线",
+          "source_url": "https://x.com/UnrealEngine/status/2131404121995727111",
+          "author": "Unreal Engine (@UnrealEngine)",
+          "entry_id": "KB-A7DAC7B6"
+        },
+        {
+          "section": "candidate_parameters",
+          "subsection": null,
+          "key": "structure_universal_monumental_craft",
+          "op": "set_key",
+          "value": "优先白模体块与人类尺度参照物定纵深，复用模块化套件与 Trim Sheet 降绘制开销",
+          "rationale": "提取其「材质与着色表现、体量关系与模块化构图」做法：Golden Hour Market is a piece by 3D Environment Artist @CutroneJulian , based on a concept by Zhipei Fu. The fantasy market town was built in Unreal Engine 5 using modular kits, s…",
+          "source_url": "https://x.com/UnrealEngine/status/2131404121995727111",
+          "author": "Unreal Engine (@UnrealEngine)",
+          "entry_id": "KB-A7DAC7B6"
+        }
+      ],
+      "track_id": "universal_monumental_craft",
+      "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": "2131404121995727111",
+      "content_fingerprint": "0803b0c05189df0525cd9d08",
+      "image_fingerprint": null,
+      "published_raw": "December 11, 2026",
+      "external_links": [
+        "https://t.co/y0A4PmzSRL"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_230058"
+    },
+    {
+      "entry_id": "KB-BF6A8AD3",
+      "source_url": "https://x.com/zer0point_eth/status/2132430387276128536",
+      "author": "Zero (@zer0point_eth)",
+      "fetched_at": "2026-12-15T23:01:08+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「体量关系与模块化构图、工具插件与管线效率」做法：Mastering complex 3D environment workflows in Blender is getting wild with Fable 5.2 By combining advanced language model reasoning with native 3D plugins, massive environment des…",
+      "keywords": [
+        "3d environment",
+        "workflow",
+        "blender",
+        "scale",
+        "plugin"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "blender",
+          "key": "blender_KB-BF6A8AD3",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-BF6A8AD3",
+            "track": "universal_monumental_craft",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「体量关系与模块化构图、工具插件与管线效率」做法：Mastering complex 3D environment workflows in Blender is getting wild with Fable 5.2 By combining advanced language model reasoning with native 3D plugins, massive environment des…",
+            "keywords": [
+              "3d environment",
+              "workflow",
+              "blender",
+              "scale",
+              "plugin"
+            ],
+            "source_url": "https://x.com/zer0point_eth/status/2132430387276128536",
+            "author": "Zero (@zer0point_eth)"
+          },
+          "rationale": "来自 Zero (@zer0point_eth) 的 工具与插件线索，可复用到 blender 管线",
+          "source_url": "https://x.com/zer0point_eth/status/2132430387276128536",
+          "author": "Zero (@zer0point_eth)",
+          "entry_id": "KB-BF6A8AD3"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-BF6A8AD3",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-BF6A8AD3",
+            "engines": [
+              "blender"
+            ],
+            "summary": "提取其「体量关系与模块化构图、工具插件与管线效率」做法：Mastering complex 3D environment workflows in Blender is getting wild with Fable 5.2 By combining advanced language model reasoning with native 3D plugins, massive environment des…",
+            "source_url": "https://x.com/zer0point_eth/status/2132430387276128536",
+            "author": "Zero (@zer0point_eth)"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://x.com/zer0point_eth/status/2132430387276128536",
+          "author": "Zero (@zer0point_eth)",
+          "entry_id": "KB-BF6A8AD3"
+        }
+      ],
+      "track_id": "universal_monumental_craft",
+      "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "engines": [
+        "blender"
+      ],
+      "x_status_id": "2132430387276128536",
+      "content_fingerprint": "9650ed38e381d2fe1a81305e",
+      "image_fingerprint": null,
+      "published_raw": "December 14, 2026",
+      "external_links": [
+        "https://t.co/pqi5kPkPMe"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_230058"
+    },
+    {
+      "entry_id": "KB-858F308A",
+      "source_url": "https://x.com/WorkWithIndies/status/2126036775776727261",
+      "author": "Work With Indies ❤️💛💚 (@WorkWithIndies)",
+      "fetched_at": "2026-12-15T23:01:09+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「体量关系与模块化构图」做法：Seedbound is hiring a 3D Environment Modeler to help build stylized, modular biomes for their roguelike strategy game! 🛰️ Remote, Freelance 💵 $1,000–2,650 per biome 🎨 Blender 5.1…",
+      "keywords": [
+        "3d environment",
+        "modular",
+        "stylized",
+        "blender"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "blender",
+          "key": "blender_KB-858F308A",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-858F308A",
+            "track": "universal_monumental_craft",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「体量关系与模块化构图」做法：Seedbound is hiring a 3D Environment Modeler to help build stylized, modular biomes for their roguelike strategy game! 🛰️ Remote, Freelance 💵 $1,000–2,650 per biome 🎨 Blender 5.1…",
+            "keywords": [
+              "3d environment",
+              "modular",
+              "stylized",
+              "blender"
+            ],
+            "source_url": "https://x.com/WorkWithIndies/status/2126036775776727261",
+            "author": "Work With Indies ❤️💛💚 (@WorkWithIndies)"
+          },
+          "rationale": "来自 Work With Indies ❤️💛💚 (@WorkWithIndies) 的 工作流分享，可复用到 blender 管线",
+          "source_url": "https://x.com/WorkWithIndies/status/2126036775776727261",
+          "author": "Work With Indies ❤️💛💚 (@WorkWithIndies)",
+          "entry_id": "KB-858F308A"
+        },
+        {
+          "section": "candidate_parameters",
+          "subsection": null,
+          "key": "structure_universal_monumental_craft",
+          "op": "set_key",
+          "value": "优先白模体块与人类尺度参照物定纵深，复用模块化套件与 Trim Sheet 降绘制开销",
+          "rationale": "提取其「体量关系与模块化构图」做法：Seedbound is hiring a 3D Environment Modeler to help build stylized, modular biomes for their roguelike strategy game! 🛰️ Remote, Freelance 💵 $1,000–2,650 per biome 🎨 Blender 5.1…",
+          "source_url": "https://x.com/WorkWithIndies/status/2126036775776727261",
+          "author": "Work With Indies ❤️💛💚 (@WorkWithIndies)",
+          "entry_id": "KB-858F308A"
+        }
+      ],
+      "track_id": "universal_monumental_craft",
+      "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "engines": [
+        "blender"
+      ],
+      "x_status_id": "2126036775776727261",
+      "content_fingerprint": "5be97ee82af6911f33b4862c",
+      "image_fingerprint": null,
+      "published_raw": "November 26, 2026",
+      "external_links": [
+        "https://t.co/E6diZnyouJ"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_230058"
+    },
+    {
+      "entry_id": "KB-36BE5166",
+      "source_url": "https://gamesartist.co.uk/the-last-vow",
+      "author": "gamesartist.co.uk",
+      "fetched_at": "2026-12-15T23:04:23+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+      "keywords": [
+        "breakdown",
+        "lighting",
+        "material",
+        "stylized",
+        "unreal",
+        "unity",
+        "blockout",
+        "scale",
+        "article",
+        "bake"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-36BE5166",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-36BE5166",
+            "track": "ancient_ruins_temples",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+            "keywords": [
+              "breakdown",
+              "lighting",
+              "material",
+              "stylized",
+              "unreal",
+              "unity"
+            ],
+            "source_url": "https://gamesartist.co.uk/the-last-vow",
+            "author": "gamesartist.co.uk"
+          },
+          "rationale": "来自 gamesartist.co.uk 的 工具与插件线索，可复用到 unreal 管线",
+          "source_url": "https://gamesartist.co.uk/the-last-vow",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-36BE5166"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "unity",
+          "key": "unity_KB-36BE5166",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-36BE5166",
+            "track": "ancient_ruins_temples",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+            "keywords": [
+              "breakdown",
+              "lighting",
+              "material",
+              "stylized",
+              "unreal",
+              "unity"
+            ],
+            "source_url": "https://gamesartist.co.uk/the-last-vow",
+            "author": "gamesartist.co.uk"
+          },
+          "rationale": "来自 gamesartist.co.uk 的 工具与插件线索，可复用到 unity 管线",
+          "source_url": "https://gamesartist.co.uk/the-last-vow",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-36BE5166"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-36BE5166",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-36BE5166",
+            "engines": [
+              "unreal",
+              "unity"
+            ],
+            "summary": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+            "source_url": "https://gamesartist.co.uk/the-last-vow",
+            "author": "gamesartist.co.uk"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://gamesartist.co.uk/the-last-vow",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-36BE5166"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_ancient_ruins_temples",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+          "source_url": "https://gamesartist.co.uk/the-last-vow",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-36BE5166"
+        },
+        {
+          "section": "candidate_parameters",
+          "subsection": null,
+          "key": "structure_ancient_ruins_temples",
+          "op": "set_key",
+          "value": "优先白模体块与人类尺度参照物定纵深，复用模块化套件与 Trim Sheet 降绘制开销",
+          "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+          "source_url": "https://gamesartist.co.uk/the-last-vow",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-36BE5166"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "unreal",
+        "unity"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "1a7594b687949b41202c6315",
+      "image_fingerprint": "612c13fa66bfc1680be7403e",
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_230406"
+    },
+    {
+      "entry_id": "KB-8233BEA8",
+      "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+      "author": "80.lv",
+      "fetched_at": "2026-12-15T23:04:28+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「布光与大气纵深、体量关系与模块化构图」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+      "keywords": [
+        "environment art",
+        "game environment",
+        "3d environment",
+        "workflow",
+        "lighting",
+        "atmosphere",
+        "unreal",
+        "composition",
+        "process",
+        "course",
+        "article"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-8233BEA8",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-8233BEA8",
+            "track": "ancient_ruins_temples",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、体量关系与模块化构图」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+            "keywords": [
+              "environment art",
+              "game environment",
+              "3d environment",
+              "workflow",
+              "lighting",
+              "atmosphere"
+            ],
+            "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+            "author": "80.lv"
+          },
+          "rationale": "来自 80.lv 的 工具与插件线索，可复用到 unreal 管线",
+          "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+          "author": "80.lv",
+          "entry_id": "KB-8233BEA8"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-8233BEA8",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-8233BEA8",
+            "engines": [
+              "unreal"
+            ],
+            "summary": "提取其「布光与大气纵深、体量关系与模块化构图」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+            "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+            "author": "80.lv"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+          "author": "80.lv",
+          "entry_id": "KB-8233BEA8"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_ancient_ruins_temples",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深、体量关系与模块化构图」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+          "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+          "author": "80.lv",
+          "entry_id": "KB-8233BEA8"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "d9c5fc39584701a416bc22e9",
+      "image_fingerprint": "38235f078a247539fe809003",
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_230406"
+    },
+    {
+      "entry_id": "KB-1414575D",
+      "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+      "author": "James Tusha (@signalspikedev)",
+      "fetched_at": "2026-12-16T09:09:37+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+      "keywords": [
+        "volumetric",
+        "fog",
+        "modular",
+        "godot",
+        "unreal",
+        "unity"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-1414575D",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-1414575D",
+            "track": "fantasy_floating_landscapes",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+            "keywords": [
+              "volumetric",
+              "fog",
+              "modular",
+              "godot",
+              "unreal",
+              "unity"
+            ],
+            "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+            "author": "James Tusha (@signalspikedev)"
+          },
+          "rationale": "来自 James Tusha (@signalspikedev) 的 工具与插件线索，可复用到 unreal 管线",
+          "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+          "author": "James Tusha (@signalspikedev)",
+          "entry_id": "KB-1414575D"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "godot",
+          "key": "godot_KB-1414575D",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-1414575D",
+            "track": "fantasy_floating_landscapes",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+            "keywords": [
+              "volumetric",
+              "fog",
+              "modular",
+              "godot",
+              "unreal",
+              "unity"
+            ],
+            "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+            "author": "James Tusha (@signalspikedev)"
+          },
+          "rationale": "来自 James Tusha (@signalspikedev) 的 工具与插件线索，可复用到 godot 管线",
+          "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+          "author": "James Tusha (@signalspikedev)",
+          "entry_id": "KB-1414575D"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-1414575D",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-1414575D",
+            "engines": [
+              "unreal",
+              "godot",
+              "unity"
+            ],
+            "summary": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+            "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+            "author": "James Tusha (@signalspikedev)"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+          "author": "James Tusha (@signalspikedev)",
+          "entry_id": "KB-1414575D"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_fantasy_floating_landscapes",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+          "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+          "author": "James Tusha (@signalspikedev)",
+          "entry_id": "KB-1414575D"
+        },
+        {
+          "section": "candidate_parameters",
+          "subsection": null,
+          "key": "structure_fantasy_floating_landscapes",
+          "op": "set_key",
+          "value": "优先白模体块与人类尺度参照物定纵深，复用模块化套件与 Trim Sheet 降绘制开销",
+          "rationale": "提取其「布光与大气纵深、体量关系与模块化构图」做法：The Interactive and Dynamic Volumetric Fog Volume system I have been working on has been fully migrated into Unreal Engine! The goal is to release it with support for Unity, Unrea…",
+          "source_url": "https://x.com/signalspikedev/status/2125457256393413061",
+          "author": "James Tusha (@signalspikedev)",
+          "entry_id": "KB-1414575D"
+        }
+      ],
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "engines": [
+        "unreal",
+        "godot",
+        "unity"
+      ],
+      "x_status_id": "2125457256393413061",
+      "content_fingerprint": "2981cfdd2411448c0b7fc636",
+      "image_fingerprint": null,
+      "published_raw": "November 25, 2026",
+      "external_links": [
+        "https://t.co/dRNGQ24IDn"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_090928"
+    },
+    {
+      "entry_id": "KB-A21AC4A0",
+      "source_url": "https://x.com/jettelly/status/2125847020145406217",
+      "author": "Jettelly Inc. (@jettelly)",
+      "fetched_at": "2026-12-16T10:12:34+08:00",
+      "asset_type": "教程长帖",
+      "what_i_want": "提取其「材质与着色表现」做法：Why are the treetops turning purple? Our Godot shader uses camera distance to blend in a second color 🌲 We walk through how to use camera distance in The Godot Shaders Bible paper…",
+      "keywords": [
+        "shader",
+        "godot",
+        "unity"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "godot",
+          "key": "godot_KB-A21AC4A0",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-A21AC4A0",
+            "track": "stylized_indie_gems",
+            "asset_type": "教程长帖",
+            "takeaway": "提取其「材质与着色表现」做法：Why are the treetops turning purple? Our Godot shader uses camera distance to blend in a second color 🌲 We walk through how to use camera distance in The Godot Shaders Bible paper…",
+            "keywords": [
+              "shader",
+              "godot",
+              "unity"
+            ],
+            "source_url": "https://x.com/jettelly/status/2125847020145406217",
+            "author": "Jettelly Inc. (@jettelly)"
+          },
+          "rationale": "来自 Jettelly Inc. (@jettelly) 的 教程长帖，可复用到 godot 管线",
+          "source_url": "https://x.com/jettelly/status/2125847020145406217",
+          "author": "Jettelly Inc. (@jettelly)",
+          "entry_id": "KB-A21AC4A0"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "unity",
+          "key": "unity_KB-A21AC4A0",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-A21AC4A0",
+            "track": "stylized_indie_gems",
+            "asset_type": "教程长帖",
+            "takeaway": "提取其「材质与着色表现」做法：Why are the treetops turning purple? Our Godot shader uses camera distance to blend in a second color 🌲 We walk through how to use camera distance in The Godot Shaders Bible paper…",
+            "keywords": [
+              "shader",
+              "godot",
+              "unity"
+            ],
+            "source_url": "https://x.com/jettelly/status/2125847020145406217",
+            "author": "Jettelly Inc. (@jettelly)"
+          },
+          "rationale": "来自 Jettelly Inc. (@jettelly) 的 教程长帖，可复用到 unity 管线",
+          "source_url": "https://x.com/jettelly/status/2125847020145406217",
+          "author": "Jettelly Inc. (@jettelly)",
+          "entry_id": "KB-A21AC4A0"
+        }
+      ],
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "engines": [
+        "godot",
+        "unity"
+      ],
+      "x_status_id": "2125847020145406217",
+      "content_fingerprint": "051fc1fe838fc1aa3d51484a",
+      "image_fingerprint": null,
+      "published_raw": "November 26, 2026",
+      "external_links": [
+        "https://t.co/JkodR2xxXF",
+        "https://t.co/LjIVBeiGTW"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_101223"
+    },
+    {
+      "entry_id": "KB-B6C6D040",
+      "source_url": "https://x.com/jettelly/status/2128962256490975462",
+      "author": "Jettelly Inc. (@jettelly)",
+      "fetched_at": "2026-12-16T10:12:36+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「材质与着色表现」做法：Learning shaders in Unity or Godot? Here’s a peek inside both Shader Bibles. 📖 Which one would you open first? 👀 #unity3d #godot #shaders #gamedev pic.twitter.com/zst3sde2S1 — Jet…",
+      "keywords": [
+        "shader",
+        "godot",
+        "unity"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "godot",
+          "key": "godot_KB-B6C6D040",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-B6C6D040",
+            "track": "stylized_indie_gems",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「材质与着色表现」做法：Learning shaders in Unity or Godot? Here’s a peek inside both Shader Bibles. 📖 Which one would you open first? 👀 #unity3d #godot #shaders #gamedev pic.twitter.com/zst3sde2S1 — Jet…",
+            "keywords": [
+              "shader",
+              "godot",
+              "unity"
+            ],
+            "source_url": "https://x.com/jettelly/status/2128962256490975462",
+            "author": "Jettelly Inc. (@jettelly)"
+          },
+          "rationale": "来自 Jettelly Inc. (@jettelly) 的 工作流分享，可复用到 godot 管线",
+          "source_url": "https://x.com/jettelly/status/2128962256490975462",
+          "author": "Jettelly Inc. (@jettelly)",
+          "entry_id": "KB-B6C6D040"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "unity",
+          "key": "unity_KB-B6C6D040",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-B6C6D040",
+            "track": "stylized_indie_gems",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「材质与着色表现」做法：Learning shaders in Unity or Godot? Here’s a peek inside both Shader Bibles. 📖 Which one would you open first? 👀 #unity3d #godot #shaders #gamedev pic.twitter.com/zst3sde2S1 — Jet…",
+            "keywords": [
+              "shader",
+              "godot",
+              "unity"
+            ],
+            "source_url": "https://x.com/jettelly/status/2128962256490975462",
+            "author": "Jettelly Inc. (@jettelly)"
+          },
+          "rationale": "来自 Jettelly Inc. (@jettelly) 的 工作流分享，可复用到 unity 管线",
+          "source_url": "https://x.com/jettelly/status/2128962256490975462",
+          "author": "Jettelly Inc. (@jettelly)",
+          "entry_id": "KB-B6C6D040"
+        }
+      ],
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "engines": [
+        "godot",
+        "unity"
+      ],
+      "x_status_id": "2128962256490975462",
+      "content_fingerprint": "d6a405724826b2810aec4f6b",
+      "image_fingerprint": null,
+      "published_raw": "December 4, 2026",
+      "external_links": [
+        "https://t.co/zst3sde2S1"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_101223"
+    },
+    {
+      "entry_id": "KB-9C7D5BCA",
+      "source_url": "https://x.com/benhouston3d/status/2122411091439583724",
+      "author": "Ben Houston (@benhouston3d)",
+      "fetched_at": "2026-12-16T10:12:37+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「布光与大气纵深」做法：I am on a quest to improve #ThreeJS quality to that of recent AAA game engines. It isn't a simple thing. Here is an overview of what I am doing and why: — Ben Houston (@benhouston…",
+      "keywords": [
+        "lighting",
+        "threejs",
+        "godot",
+        "threejs_web"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "godot",
+          "key": "godot_KB-9C7D5BCA",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-9C7D5BCA",
+            "track": "stylized_indie_gems",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「布光与大气纵深」做法：I am on a quest to improve #ThreeJS quality to that of recent AAA game engines. It isn't a simple thing. Here is an overview of what I am doing and why: — Ben Houston (@benhouston…",
+            "keywords": [
+              "lighting",
+              "threejs",
+              "godot",
+              "threejs_web"
+            ],
+            "source_url": "https://x.com/benhouston3d/status/2122411091439583724",
+            "author": "Ben Houston (@benhouston3d)"
+          },
+          "rationale": "来自 Ben Houston (@benhouston3d) 的 工作流分享，可复用到 godot 管线",
+          "source_url": "https://x.com/benhouston3d/status/2122411091439583724",
+          "author": "Ben Houston (@benhouston3d)",
+          "entry_id": "KB-9C7D5BCA"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "threejs_web",
+          "key": "threejs_web_KB-9C7D5BCA",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-9C7D5BCA",
+            "track": "stylized_indie_gems",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「布光与大气纵深」做法：I am on a quest to improve #ThreeJS quality to that of recent AAA game engines. It isn't a simple thing. Here is an overview of what I am doing and why: — Ben Houston (@benhouston…",
+            "keywords": [
+              "lighting",
+              "threejs",
+              "godot",
+              "threejs_web"
+            ],
+            "source_url": "https://x.com/benhouston3d/status/2122411091439583724",
+            "author": "Ben Houston (@benhouston3d)"
+          },
+          "rationale": "来自 Ben Houston (@benhouston3d) 的 工作流分享，可复用到 threejs_web 管线",
+          "source_url": "https://x.com/benhouston3d/status/2122411091439583724",
+          "author": "Ben Houston (@benhouston3d)",
+          "entry_id": "KB-9C7D5BCA"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_stylized_indie_gems",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深」做法：I am on a quest to improve #ThreeJS quality to that of recent AAA game engines. It isn't a simple thing. Here is an overview of what I am doing and why: — Ben Houston (@benhouston…",
+          "source_url": "https://x.com/benhouston3d/status/2122411091439583724",
+          "author": "Ben Houston (@benhouston3d)",
+          "entry_id": "KB-9C7D5BCA"
+        }
+      ],
+      "track_id": "stylized_indie_gems",
+      "track_label": "精品独立小作与风格化场景（微缩/卡通/低模）",
+      "engines": [
+        "godot",
+        "threejs_web"
+      ],
+      "x_status_id": "2122411091439583724",
+      "content_fingerprint": "5edcbe62f73a1866719a9f87",
+      "image_fingerprint": null,
+      "published_raw": "November 16, 2026",
+      "external_links": [
+        "https://t.co/XWgsNuXbRe"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_101223"
+    },
+    {
+      "entry_id": "KB-EAF9787E",
+      "source_url": "https://x.com/janusch_patas/status/2124875806618869805/video/1",
+      "author": "@janusch_patas",
+      "fetched_at": "2026-12-16T11:09:51+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「材质与着色表现、体量关系与模块化构图」做法：# MrNeRF ## 1 - **id**: 2124875806618869805 - **username**: janusch_patas - **url**: - **text**: Release v0.5.4.3 and the official LichtFeld Blender plugin is here, which lets you…",
+      "keywords": [
+        "shader",
+        "blender",
+        "scale",
+        "tutorial",
+        "pipeline",
+        "guide",
+        "plugin"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "blender",
+          "key": "blender_KB-EAF9787E",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-EAF9787E",
+            "track": "universal_monumental_craft",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「材质与着色表现、体量关系与模块化构图」做法：# MrNeRF ## 1 - **id**: 2124875806618869805 - **username**: janusch_patas - **url**: - **text**: Release v0.5.4.3 and the official LichtFeld Blender plugin is here, which lets you…",
+            "keywords": [
+              "shader",
+              "blender",
+              "scale",
+              "tutorial",
+              "pipeline",
+              "guide"
+            ],
+            "source_url": "https://x.com/janusch_patas/status/2124875806618869805/video/1",
+            "author": "@janusch_patas"
+          },
+          "rationale": "来自 @janusch_patas 的 工具与插件线索，可复用到 blender 管线",
+          "source_url": "https://x.com/janusch_patas/status/2124875806618869805/video/1",
+          "author": "@janusch_patas",
+          "entry_id": "KB-EAF9787E"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-EAF9787E",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-EAF9787E",
+            "engines": [
+              "blender"
+            ],
+            "summary": "提取其「材质与着色表现、体量关系与模块化构图」做法：# MrNeRF ## 1 - **id**: 2124875806618869805 - **username**: janusch_patas - **url**: - **text**: Release v0.5.4.3 and the official LichtFeld Blender plugin is here, which lets you…",
+            "source_url": "https://x.com/janusch_patas/status/2124875806618869805/video/1",
+            "author": "@janusch_patas"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://x.com/janusch_patas/status/2124875806618869805/video/1",
+          "author": "@janusch_patas",
+          "entry_id": "KB-EAF9787E"
+        }
+      ],
+      "track_id": "universal_monumental_craft",
+      "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "engines": [
+        "blender"
+      ],
+      "x_status_id": "2124875806618869805",
+      "content_fingerprint": "e5335581f3bffc59e66fc900",
+      "image_fingerprint": null,
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_110927"
+    },
+    {
+      "entry_id": "KB-0858EF91",
+      "source_url": "https://x.com/kiruwaaaaaa/status/2129886984134922534",
+      "author": "kiruwaaaa (@kiruwaaaaaa)",
+      "fetched_at": "2026-12-16T11:09:53+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「材质与着色表现、工具插件与管线效率」做法：HOLY SH*T... Someone open-sourced 28 Blender skills for AI coding agents Your agent gets the whole 3D pipeline: 📂 /blender-agent-skills ┣ 📂 Hard-Surface Modeling ┣ 📂 Sculpting ┣ 📂…",
+      "keywords": [
+        "pbr",
+        "material",
+        "blender",
+        "pipeline"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "blender",
+          "key": "blender_KB-0858EF91",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-0858EF91",
+            "track": "universal_monumental_craft",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「材质与着色表现、工具插件与管线效率」做法：HOLY SH*T... Someone open-sourced 28 Blender skills for AI coding agents Your agent gets the whole 3D pipeline: 📂 /blender-agent-skills ┣ 📂 Hard-Surface Modeling ┣ 📂 Sculpting ┣ 📂…",
+            "keywords": [
+              "pbr",
+              "material",
+              "blender",
+              "pipeline"
+            ],
+            "source_url": "https://x.com/kiruwaaaaaa/status/2129886984134922534",
+            "author": "kiruwaaaa (@kiruwaaaaaa)"
+          },
+          "rationale": "来自 kiruwaaaa (@kiruwaaaaaa) 的 工作流分享，可复用到 blender 管线",
+          "source_url": "https://x.com/kiruwaaaaaa/status/2129886984134922534",
+          "author": "kiruwaaaa (@kiruwaaaaaa)",
+          "entry_id": "KB-0858EF91"
+        }
+      ],
+      "track_id": "universal_monumental_craft",
+      "track_label": "跨题材宏伟感底层技法（尺度/纵深/插件工具）",
+      "engines": [
+        "blender"
+      ],
+      "x_status_id": "2129886984134922534",
+      "content_fingerprint": "cab83118cff3f59a2e30bcbc",
+      "image_fingerprint": null,
+      "published_raw": "December 7, 2026",
+      "external_links": [
+        "https://t.co/AVztYtbCLo",
+        "https://t.co/S6YviXJBrZ",
+        "https://t.co/aiNFIvYETZ"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_110927"
+    },
+    {
+      "entry_id": "KB-D4B6DB1B",
+      "source_url": "https://x.com/TraffAlex/status/2132103336702677230",
+      "author": "AlexAImaginator (@TraffAlex)",
+      "fetched_at": "2026-12-16T12:09:37+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「工具插件与管线效率」做法：🎨 AI ART & VISUALS ROUNDUP — December 13, 2026 1️⃣ GPT-6.3 ASTRA WRITES A UNITY PLUGIN THAT TURNS ONE PHOTO INTO GAME FOLIAGE A 3D artist handed GPT-6.3 Astra a task straight out…",
+      "keywords": [
+        "environment art",
+        "unity",
+        "pipeline",
+        "plugin"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unity",
+          "key": "unity_KB-D4B6DB1B",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-D4B6DB1B",
+            "track": "ancient_ruins_temples",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「工具插件与管线效率」做法：🎨 AI ART & VISUALS ROUNDUP — December 13, 2026 1️⃣ GPT-6.3 ASTRA WRITES A UNITY PLUGIN THAT TURNS ONE PHOTO INTO GAME FOLIAGE A 3D artist handed GPT-6.3 Astra a task straight out…",
+            "keywords": [
+              "environment art",
+              "unity",
+              "pipeline",
+              "plugin"
+            ],
+            "source_url": "https://x.com/TraffAlex/status/2132103336702677230",
+            "author": "AlexAImaginator (@TraffAlex)"
+          },
+          "rationale": "来自 AlexAImaginator (@TraffAlex) 的 工具与插件线索，可复用到 unity 管线",
+          "source_url": "https://x.com/TraffAlex/status/2132103336702677230",
+          "author": "AlexAImaginator (@TraffAlex)",
+          "entry_id": "KB-D4B6DB1B"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-D4B6DB1B",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-D4B6DB1B",
+            "engines": [
+              "unity"
+            ],
+            "summary": "提取其「工具插件与管线效率」做法：🎨 AI ART & VISUALS ROUNDUP — December 13, 2026 1️⃣ GPT-6.3 ASTRA WRITES A UNITY PLUGIN THAT TURNS ONE PHOTO INTO GAME FOLIAGE A 3D artist handed GPT-6.3 Astra a task straight out…",
+            "source_url": "https://x.com/TraffAlex/status/2132103336702677230",
+            "author": "AlexAImaginator (@TraffAlex)"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://x.com/TraffAlex/status/2132103336702677230",
+          "author": "AlexAImaginator (@TraffAlex)",
+          "entry_id": "KB-D4B6DB1B"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "unity"
+      ],
+      "x_status_id": "2132103336702677230",
+      "content_fingerprint": "1056bc0e8869ae67bfc63878",
+      "image_fingerprint": null,
+      "published_raw": "December 13, 2026",
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_120927"
+    },
+    {
+      "entry_id": "KB-527F1A78",
+      "source_url": "https://gamesartist.co.uk/cliffside-beach",
+      "author": "gamesartist.co.uk",
+      "fetched_at": "2026-12-16T14:13:39+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+      "keywords": [
+        "environment art",
+        "3d environment",
+        "breakdown",
+        "lighting",
+        "fog",
+        "shader",
+        "material",
+        "stylized",
+        "unity",
+        "blockout",
+        "composition",
+        "course"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unity",
+          "key": "unity_KB-527F1A78",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-527F1A78",
+            "track": "fantasy_floating_landscapes",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+            "keywords": [
+              "environment art",
+              "3d environment",
+              "breakdown",
+              "lighting",
+              "fog",
+              "shader"
+            ],
+            "source_url": "https://gamesartist.co.uk/cliffside-beach",
+            "author": "gamesartist.co.uk"
+          },
+          "rationale": "来自 gamesartist.co.uk 的 工具与插件线索，可复用到 unity 管线",
+          "source_url": "https://gamesartist.co.uk/cliffside-beach",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-527F1A78"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-527F1A78",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-527F1A78",
+            "engines": [
+              "unity"
+            ],
+            "summary": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+            "source_url": "https://gamesartist.co.uk/cliffside-beach",
+            "author": "gamesartist.co.uk"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://gamesartist.co.uk/cliffside-beach",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-527F1A78"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_fantasy_floating_landscapes",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+          "source_url": "https://gamesartist.co.uk/cliffside-beach",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-527F1A78"
+        },
+        {
+          "section": "candidate_parameters",
+          "subsection": null,
+          "key": "structure_fantasy_floating_landscapes",
+          "op": "set_key",
+          "value": "优先白模体块与人类尺度参照物定纵深，复用模块化套件与 Trim Sheet 降绘制开销",
+          "rationale": "提取其「布光与大气纵深、材质与着色表现」做法：[![]( - [Articles]( - [Environment]( - [Props]( - [Hard-Surface]( - [Character]( - [Material]( - [Stylized]( - [Donate]( - [Community]( - [Partners]( - [Team]( [![]( - [Articles](…",
+          "source_url": "https://gamesartist.co.uk/cliffside-beach",
+          "author": "gamesartist.co.uk",
+          "entry_id": "KB-527F1A78"
+        }
+      ],
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "engines": [
+        "unity"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "6c0850fbbbda50ebfa726c0b",
+      "image_fingerprint": "6ca80481f7c17f5f6ee5af62",
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_141320"
+    },
+    {
+      "entry_id": "KB-FCCAF8BD",
+      "source_url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+      "author": "80.lv",
+      "fetched_at": "2026-12-16T19:36:18+08:00",
+      "asset_type": "教程长帖",
+      "what_i_want": "提取其「材质与着色表现」做法：How to Create a Mystical Mushroom Tree in Unreal Engine 5 0 Save Copy Link Share 3D Environment Artist Interviewed by [Gloria Levine]( 01 December 2026 # Creating a Mystical Mushr…",
+      "keywords": [
+        "environment art",
+        "3d environment",
+        "breakdown",
+        "unreal"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-FCCAF8BD",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-FCCAF8BD",
+            "track": "ancient_ruins_temples",
+            "asset_type": "教程长帖",
+            "takeaway": "提取其「材质与着色表现」做法：How to Create a Mystical Mushroom Tree in Unreal Engine 5 0 Save Copy Link Share 3D Environment Artist Interviewed by [Gloria Levine]( 01 December 2026 # Creating a Mystical Mushr…",
+            "keywords": [
+              "environment art",
+              "3d environment",
+              "breakdown",
+              "unreal"
+            ],
+            "source_url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+            "author": "80.lv"
+          },
+          "rationale": "来自 80.lv 的 教程长帖，可复用到 unreal 管线",
+          "source_url": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5",
+          "author": "80.lv",
+          "entry_id": "KB-FCCAF8BD"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "2a1217b8c0dfbd909b67d3cb",
+      "image_fingerprint": null,
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_193602"
+    },
+    {
+      "entry_id": "KB-2DF0750B",
+      "source_url": "https://80.lv/articles/creating-realistic-dismemberment-gore-effects-in-unity",
+      "author": "80.lv",
+      "fetched_at": "2026-12-16T20:09:49+08:00",
+      "asset_type": "工具与插件线索",
+      "what_i_want": "提取其「工具插件与管线效率」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+      "keywords": [
+        "3d environment",
+        "blender",
+        "unity",
+        "tool",
+        "article"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "blender",
+          "key": "blender_KB-2DF0750B",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-2DF0750B",
+            "track": "scifi_megastructures",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「工具插件与管线效率」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+            "keywords": [
+              "3d environment",
+              "blender",
+              "unity",
+              "tool",
+              "article"
+            ],
+            "source_url": "https://80.lv/articles/creating-realistic-dismemberment-gore-effects-in-unity",
+            "author": "80.lv"
+          },
+          "rationale": "来自 80.lv 的 工具与插件线索，可复用到 blender 管线",
+          "source_url": "https://80.lv/articles/creating-realistic-dismemberment-gore-effects-in-unity",
+          "author": "80.lv",
+          "entry_id": "KB-2DF0750B"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "unity",
+          "key": "unity_KB-2DF0750B",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-2DF0750B",
+            "track": "scifi_megastructures",
+            "asset_type": "工具与插件线索",
+            "takeaway": "提取其「工具插件与管线效率」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+            "keywords": [
+              "3d environment",
+              "blender",
+              "unity",
+              "tool",
+              "article"
+            ],
+            "source_url": "https://80.lv/articles/creating-realistic-dismemberment-gore-effects-in-unity",
+            "author": "80.lv"
+          },
+          "rationale": "来自 80.lv 的 工具与插件线索，可复用到 unity 管线",
+          "source_url": "https://80.lv/articles/creating-realistic-dismemberment-gore-effects-in-unity",
+          "author": "80.lv",
+          "entry_id": "KB-2DF0750B"
+        },
+        {
+          "section": "tools_and_plugins",
+          "subsection": null,
+          "key": "tool_KB-2DF0750B",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-2DF0750B",
+            "engines": [
+              "blender",
+              "unity"
+            ],
+            "summary": "提取其「工具插件与管线效率」做法：![logo80lv]( Articles![click_arrow]( Talents![click_arrow]( Events Workshops About![click_arrow]( [Promote your game]( Advertise![player]( ![search]( ![profile_login]( Log in [![]…",
+            "source_url": "https://80.lv/articles/creating-realistic-dismemberment-gore-effects-in-unity",
+            "author": "80.lv"
+          },
+          "rationale": "新发现的工具/插件/引擎特性线索",
+          "source_url": "https://80.lv/articles/creating-realistic-dismemberment-gore-effects-in-unity",
+          "author": "80.lv",
+          "entry_id": "KB-2DF0750B"
+        }
+      ],
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "engines": [
+        "blender",
+        "unity"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "75993fc2183125edebf4827e",
+      "image_fingerprint": "94e763f4ac2d8ec2087689a6",
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_200929"
+    },
+    {
+      "entry_id": "KB-F4504D03",
+      "source_url": "https://www.artstation.com/marketplace/p/Dpl1k/ancient-temple-gold-pavement-4k-seamless-pbr-texture-smart-material",
+      "author": "www.artstation.com",
+      "fetched_at": "2026-12-16T20:09:52+08:00",
+      "asset_type": "教程长帖",
+      "what_i_want": "提取其「材质与着色表现、体量关系与模块化构图」做法：Ancient Temple Gold Pavement - 4K Seamless PBR ... CATEGORIES. Game Assets3D Game AssetsMaterialsLiquidManmadeRockSpecial EffectsTerrainEnvironmentArchitectureExteriorNatureRockOt…",
+      "keywords": [
+        "pbr",
+        "material",
+        "temple"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "general_craft",
+          "key": "general_craft_KB-F4504D03",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-F4504D03",
+            "track": "scifi_megastructures",
+            "asset_type": "教程长帖",
+            "takeaway": "提取其「材质与着色表现、体量关系与模块化构图」做法：Ancient Temple Gold Pavement - 4K Seamless PBR ... CATEGORIES. Game Assets3D Game AssetsMaterialsLiquidManmadeRockSpecial EffectsTerrainEnvironmentArchitectureExteriorNatureRockOt…",
+            "keywords": [
+              "pbr",
+              "material",
+              "temple"
+            ],
+            "source_url": "https://www.artstation.com/marketplace/p/Dpl1k/ancient-temple-gold-pavement-4k-seamless-pbr-texture-smart-material",
+            "author": "www.artstation.com"
+          },
+          "rationale": "来自 www.artstation.com 的 教程长帖，可复用到 general_craft 管线",
+          "source_url": "https://www.artstation.com/marketplace/p/Dpl1k/ancient-temple-gold-pavement-4k-seamless-pbr-texture-smart-material",
+          "author": "www.artstation.com",
+          "entry_id": "KB-F4504D03"
+        }
+      ],
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "engines": [
+        "general_craft"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "5af1754dc232b2b0c95a943d",
+      "image_fingerprint": null,
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_200929"
+    },
+    {
+      "entry_id": "KB-DB0DFC46",
+      "source_url": "https://x.com/gladimdim/status/2132024466511216922",
+      "author": "Dmytro Gladkyi 🔳 (@gladimdim)",
+      "fetched_at": "2026-12-16T21:09:42+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「布光与大气纵深」做法：does anyone speak differently to their agents? Haha. I asked exactly like that to cook RTX/Frame Gen for my game. \"Astra, do RTX shit, like frame generation, ray tracing and other…",
+      "keywords": [
+        "volumetric",
+        "fog",
+        "godot"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "godot",
+          "key": "godot_KB-DB0DFC46",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-DB0DFC46",
+            "track": "fantasy_floating_landscapes",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「布光与大气纵深」做法：does anyone speak differently to their agents? Haha. I asked exactly like that to cook RTX/Frame Gen for my game. \"Astra, do RTX shit, like frame generation, ray tracing and other…",
+            "keywords": [
+              "volumetric",
+              "fog",
+              "godot"
+            ],
+            "source_url": "https://x.com/gladimdim/status/2132024466511216922",
+            "author": "Dmytro Gladkyi 🔳 (@gladimdim)"
+          },
+          "rationale": "来自 Dmytro Gladkyi 🔳 (@gladimdim) 的 工作流分享，可复用到 godot 管线",
+          "source_url": "https://x.com/gladimdim/status/2132024466511216922",
+          "author": "Dmytro Gladkyi 🔳 (@gladimdim)",
+          "entry_id": "KB-DB0DFC46"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_fantasy_floating_landscapes",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深」做法：does anyone speak differently to their agents? Haha. I asked exactly like that to cook RTX/Frame Gen for my game. \"Astra, do RTX shit, like frame generation, ray tracing and other…",
+          "source_url": "https://x.com/gladimdim/status/2132024466511216922",
+          "author": "Dmytro Gladkyi 🔳 (@gladimdim)",
+          "entry_id": "KB-DB0DFC46"
+        }
+      ],
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "engines": [
+        "godot"
+      ],
+      "x_status_id": "2132024466511216922",
+      "content_fingerprint": "d889358edc707af50705bb0a",
+      "image_fingerprint": null,
+      "published_raw": "December 13, 2026",
+      "external_links": [
+        "https://t.co/mME3CtadwW",
+        "https://t.co/bY7wQW7D6m"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_210929"
+    },
+    {
+      "entry_id": "KB-43486340",
+      "source_url": "https://x.com/bilawalsidhu/status/2128962576596013397",
+      "author": "Bilawal Sidhu (@bilawalsidhu)",
+      "fetched_at": "2026-12-17T09:26:27+08:00",
+      "asset_type": "参考图",
+      "what_i_want": "提取其「体量关系与模块化构图」做法：Used an agent swarm to rebuild the Golden Temple as a living 3D digital twin, all from public YouTube videos. Just a few years ago, reconstructing a real world landmark from rando…",
+      "keywords": [
+        "3d environment",
+        "temple"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "general_craft",
+          "key": "general_craft_KB-43486340",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-43486340",
+            "track": "ancient_ruins_temples",
+            "asset_type": "参考图",
+            "takeaway": "提取其「体量关系与模块化构图」做法：Used an agent swarm to rebuild the Golden Temple as a living 3D digital twin, all from public YouTube videos. Just a few years ago, reconstructing a real world landmark from rando…",
+            "keywords": [
+              "3d environment",
+              "temple"
+            ],
+            "source_url": "https://x.com/bilawalsidhu/status/2128962576596013397",
+            "author": "Bilawal Sidhu (@bilawalsidhu)"
+          },
+          "rationale": "来自 Bilawal Sidhu (@bilawalsidhu) 的 参考图，可复用到 general_craft 管线",
+          "source_url": "https://x.com/bilawalsidhu/status/2128962576596013397",
+          "author": "Bilawal Sidhu (@bilawalsidhu)",
+          "entry_id": "KB-43486340"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "general_craft"
+      ],
+      "x_status_id": "2128962576596013397",
+      "content_fingerprint": "06a13b05c9a15dd600df97eb",
+      "image_fingerprint": null,
+      "published_raw": "December 4, 2026",
+      "external_links": [
+        "https://t.co/utllCRbMrR"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261217_092612"
+    },
+    {
+      "entry_id": "KB-0F4BA52F",
+      "source_url": "https://x.com/Goura_vk/status/2132697817844216284",
+      "author": "Gourav (@Goura_vk)",
+      "fetched_at": "2026-12-17T09:26:33+08:00",
+      "asset_type": "参考图",
+      "what_i_want": "提取其「场景制作步骤与视觉构图拆解」做法：@xikhar Built a cinematic 3D environment using Unreal Engine, fal and Blender. A 12-hour project that looks like a professionally produced film. pic.twitter.com/wITjnDIP5R — Goura…",
+      "keywords": [
+        "3d environment",
+        "unreal",
+        "blender"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-0F4BA52F",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-0F4BA52F",
+            "track": "ancient_ruins_temples",
+            "asset_type": "参考图",
+            "takeaway": "提取其「场景制作步骤与视觉构图拆解」做法：@xikhar Built a cinematic 3D environment using Unreal Engine, fal and Blender. A 12-hour project that looks like a professionally produced film. pic.twitter.com/wITjnDIP5R — Goura…",
+            "keywords": [
+              "3d environment",
+              "unreal",
+              "blender"
+            ],
+            "source_url": "https://x.com/Goura_vk/status/2132697817844216284",
+            "author": "Gourav (@Goura_vk)"
+          },
+          "rationale": "来自 Gourav (@Goura_vk) 的 参考图，可复用到 unreal 管线",
+          "source_url": "https://x.com/Goura_vk/status/2132697817844216284",
+          "author": "Gourav (@Goura_vk)",
+          "entry_id": "KB-0F4BA52F"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "blender",
+          "key": "blender_KB-0F4BA52F",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-0F4BA52F",
+            "track": "ancient_ruins_temples",
+            "asset_type": "参考图",
+            "takeaway": "提取其「场景制作步骤与视觉构图拆解」做法：@xikhar Built a cinematic 3D environment using Unreal Engine, fal and Blender. A 12-hour project that looks like a professionally produced film. pic.twitter.com/wITjnDIP5R — Goura…",
+            "keywords": [
+              "3d environment",
+              "unreal",
+              "blender"
+            ],
+            "source_url": "https://x.com/Goura_vk/status/2132697817844216284",
+            "author": "Gourav (@Goura_vk)"
+          },
+          "rationale": "来自 Gourav (@Goura_vk) 的 参考图，可复用到 blender 管线",
+          "source_url": "https://x.com/Goura_vk/status/2132697817844216284",
+          "author": "Gourav (@Goura_vk)",
+          "entry_id": "KB-0F4BA52F"
+        }
+      ],
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "engines": [
+        "unreal",
+        "blender"
+      ],
+      "x_status_id": "2132697817844216284",
+      "content_fingerprint": "901da1efa1ec66e26b307163",
+      "image_fingerprint": null,
+      "published_raw": "December 15, 2026",
+      "external_links": [
+        "https://t.co/wITjnDIP5R"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261217_092612"
+    },
+    {
+      "entry_id": "KB-77CA9BC8",
+      "source_url": "https://www.artstation.com/artwork/AokZv5",
+      "author": "www.artstation.com",
+      "fetched_at": "2026-12-17T16:10:16+08:00",
+      "asset_type": "教程长帖",
+      "what_i_want": "提取其「体量关系与模块化构图」做法：Marketplace Spring Fling SaleShop Now - [ArtStation Logo]( - [ArtStation Logo]( - Explore - [Gallery]( - [Blogs]( - [Magazine]( - Learn - [Learning]( - [Challenges]( - [Schools an…",
+      "keywords": [
+        "ruins",
+        "unreal"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-77CA9BC8",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-77CA9BC8",
+            "track": "scifi_megastructures",
+            "asset_type": "教程长帖",
+            "takeaway": "提取其「体量关系与模块化构图」做法：Marketplace Spring Fling SaleShop Now - [ArtStation Logo]( - [ArtStation Logo]( - Explore - [Gallery]( - [Blogs]( - [Magazine]( - Learn - [Learning]( - [Challenges]( - [Schools an…",
+            "keywords": [
+              "ruins",
+              "unreal"
+            ],
+            "source_url": "https://www.artstation.com/artwork/AokZv5",
+            "author": "www.artstation.com"
+          },
+          "rationale": "来自 www.artstation.com 的 教程长帖，可复用到 unreal 管线",
+          "source_url": "https://www.artstation.com/artwork/AokZv5",
+          "author": "www.artstation.com",
+          "entry_id": "KB-77CA9BC8"
+        }
+      ],
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "e8d41aeec3d08990d6172caa",
+      "image_fingerprint": "1b6c6bea5ca6760cac340d35",
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261217_160953"
+    }
+  ]
+}

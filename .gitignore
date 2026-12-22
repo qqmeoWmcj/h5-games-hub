@@ -1,8 +1,16 @@
+# 依赖与构建产物
 node_modules/
 dist/
-.DS_Store
 .vite/
+.DS_Store
+
+# 敏感凭证（严禁上传）
 cookies.json
-art-previews/
-h5-cyber-runner/
+
+# 本地工具缓存
 .agents/
+
+# 按要求保留在本地、不上传到 GitHub 的目录
+盒子姬/
+盒子姬 /
+godot-tidebell-demo/

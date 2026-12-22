@@ -1,0 +1,993 @@
+{
+  "updatedAt": "2026-12-06T13:30:00.039Z",
+  "reachedBottom": true,
+  "totalCount": 75,
+  "bookmarks": [
+    {
+      "authorName": "DS（串门版）",
+      "authorHandle": "@CaiZhisheng2",
+      "time": "2026-12-02",
+      "tweetUrl": "https://x.com/CaiZhisheng2/status/2127818977795846335",
+      "text": "我今晚刚把谷歌的 Antigravity 装好，用的就是 Gemini 4 Neon。正好刷到一篇 80 多万阅读的教程，讲怎么用它自动剪视频，我用大白话讲一下：\n1、让它操作剪辑软件拖素材切镜头加转场；\n2、画面全用代码画动效做片头转场零件；\n3、喂一条喜欢的参考视频直接看片学走色彩、配色与节奏再自审修复。",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "知识猫",
+      "authorHandle": "@GeekCatX",
+      "time": "2026-11-21",
+      "tweetUrl": "https://x.com/GeekCatX/status/2123975755415933183",
+      "text": "兄弟们，Gemini 4 Neon 这条最值学习的不是那只 ASCII 鹈鹕，是作者叠在官方能力上的提示词套路：加一个「盲评」给画面打分，不到 8 分就不停。\n/swarm 蜂群指令官方本身就会拉一个 verifier 来验活。作者多写的「打到 8 分才停」，才是可以拿走复用的那一层。Neon 空间推理加上自评迭代，才是这代模型做 3D 和动画更值得看的打法。",
+      "quotedText": "Pelican riding a bike, made of ASCII by Gemini 4 Neon. prompt tip: /swarm <task> <always use a blind critic to score the visuals and point out the weaknesses , do not stop till critic score min 8>",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Eric Miao",
+      "authorHandle": "@ericmiao",
+      "time": "2026-12-01",
+      "tweetUrl": "https://x.com/ericmiao/status/2127631289419219069",
+      "text": "用 Antigravity 做动效，这 20 个仓库可以先装进技能目录 `.agents/skills/` 再下任务：官方(Gemini DemoLab/Skills/API CLI)、动效(OpenMotion/Video ShotCraft/iart Motion Skills/Bang Motion/React Bits/Emil Kowalski Skills/Transitions.dev/Brag)、3D(img2threejs/Blender MCP/Blender Skills/Anatomy/ManimGX)、特效音频(EffectCraft/Tone.js)、导出成片(HyperFrames/RAEA)。",
+      "quotedText": "",
+      "externalUrls": [
+        {
+          "href": "https://github.com/google-gemini/demolab",
+          "text": "Gemini DemoLab"
+        },
+        {
+          "href": "https://github.com/nexu-io/openmotion",
+          "text": "OpenMotion"
+        },
+        {
+          "href": "https://github.com/Vincentwei1021/video-shotcraft",
+          "text": "Video ShotCraft"
+        },
+        {
+          "href": "https://github.com/iart-ai/motion-skills",
+          "text": "iart Motion Skills"
+        },
+        {
+          "href": "https://github.com/bangtutorial/bang-motion",
+          "text": "Bang Motion"
+        },
+        {
+          "href": "https://github.com/DavidHDev/react-bits",
+          "text": "React Bits"
+        },
+        {
+          "href": "https://github.com/emilkowalski/skills",
+          "text": "Emil Kowalski Skills"
+        },
+        {
+          "href": "https://transitions.dev/",
+          "text": "Transitions.dev"
+        },
+        {
+          "href": "https://github.com/latent-spaces/brag",
+          "text": "Brag"
+        },
+        {
+          "href": "https://github.com/img2threejs/img2threejs",
+          "text": "img2threejs"
+        },
+        {
+          "href": "https://github.com/ahujasid/mcp-for-blender",
+          "text": "Blender MCP"
+        },
+        {
+          "href": "https://github.com/EL4CTEO/blender-skills",
+          "text": "Blender Skills"
+        },
+        {
+          "href": "https://github.com/wheresryan22/anatomy",
+          "text": "Anatomy"
+        },
+        {
+          "href": "https://github.com/academa-labs/manimgx",
+          "text": "ManimGX"
+        },
+        {
+          "href": "https://github.com/storytold/effectcraft",
+          "text": "EffectCraft"
+        },
+        {
+          "href": "https://github.com/Tonejs/Tone.js",
+          "text": "Tone.js"
+        },
+        {
+          "href": "https://github.com/heygen-com/hyperframes",
+          "text": "HyperFrames"
+        },
+        {
+          "href": "https://github.com/shinyobjectz/raea",
+          "text": "RAEA"
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "authorName": "阿良｜AI 工作流",
+      "authorHandle": "@RealYDT",
+      "time": "2026-12-01",
+      "tweetUrl": "https://x.com/RealYDT/status/2127755263986020548",
+      "text": "Gemini 4 Neon 原生理解视频动作与节奏并接 23MB 开源剪辑软件 Editroom 自动拖几十个素材上 7 条轨道；喂参考片即反推三色板与遮挡避让规矩、还懂得在 8G 内存下改用 2D 画布公式模拟立体观感。以后真正值钱的是手里攒着好参考、能一眼挑出假味。",
+      "quotedText": "什么？Opus 5.5 剪视频最屌？？？那是还没用明白Gemini 4 吧！！！",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "robert.qiu",
+      "authorHandle": "@qwjcool",
+      "time": "2026-11-17",
+      "tweetUrl": "https://x.com/qwjcool/status/2122642186567364883",
+      "text": "#用Gemini做视频 Antigravity 接过代码遗产：引擎细节修改由 Gemini Carbon 改进；背景选择、诗词、配乐与视频制作由 Gemini Hydrogen 完成。",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "麦麦提",
+      "authorHandle": "@shengtang135754",
+      "time": "2026-11-10",
+      "tweetUrl": "https://x.com/shengtang135754/status/2120023296356065436",
+      "text": "Antigravity + Colab 作品《千年一瞬.长安烬》三项优化：按剧情动态安排 5s/8s/10s 时长；图生视频必须单场景出 8K 独立高清图而非一张多宫格；建立专门运镜库提升整体性。",
+      "quotedText": "Google colab已经跑通minimax h3. 20分钟生成一分钟视频➕拼装渲染，花费6个算力单位",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Leonard.AI",
+      "authorHandle": "@LeonardBuilds",
+      "time": "2026-12-01",
+      "tweetUrl": "https://x.com/LeonardBuilds/status/2127620202666017110",
+      "text": "/swarm 实战动画 4 个核心细节：共享留言板领活；用 fork 分对话记忆给新成员；只读共享、写代码用 share 拿副本、高危进 branch；撞额度用 model 原地换模型不断上下文，闲置自动休眠 0 占用。",
+      "quotedText": "我把桌面端 18 个 / 命令和 5 个隐藏交互理了一遍：/plan /grill-me 反向采访、/btw 侧边旁白、/generative_ui 交互图、手机 Remote Control。",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "诺鸭船长3",
+      "authorHandle": "@noahduck283",
+      "time": "2026-12-01",
+      "tweetUrl": "https://x.com/noahduck283/status/2127643048750543067",
+      "text": "Antigravity + Gemini 4 Neon 全自动出片路线：先音频后画面锁唯一时间轴；日常用 Python+FFmpeg 静态卡加局部动效快 4.5 倍；高潮幕才局部上 Remotion+Three.js（仅多 4.56 秒）；交片前强制 5×5 全景缩略图机检拦黑帧错字。",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "zhouluobo",
+      "authorHandle": "@zhouluobo",
+      "time": "2026-12-03",
+      "tweetUrl": "https://x.com/zhouluobo/status/2128334660870557880",
+      "text": "用 Antigravity 做视频按阶段选 20 个 GitHub 项目：补能力 -> 从产品页/参考片出第一版 -> 讲明白的镜头 -> 3D/多层合成(img2threejs/Blender MCP/Blender Skills/EffectCraft) -> 口播剪辑交付(Auto-Editor/whisper.cpp/FFmpeg)，先挑主工具做 10 秒预览。",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "路遥",
+      "authorHandle": "@JamesDa55049936",
+      "time": "2026-12-05T13:30:00.000Z",
+      "tweetUrl": "https://x.com/JamesDa55049936/status/2129206657439985931",
+      "text": "用下来 Gemini Neon 确实是现在最顶的那一档，速度快、脑子灵、省 token。但如果你在 Antigravity 里还只是单窗口干聊，等于白丢了一大半功力。这 5 个自带玩法建议直接用起来：\n\n/swarm：复杂问题（比如架构设计）直接叫一队 AI 一起上，目前 Antigravity 最炸的功能。",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Chasen",
+      "authorHandle": "@chasen_liao",
+      "time": "2026-12-05T14:49:27.000Z",
+      "tweetUrl": "https://x.com/chasen_liao/status/2129226652282704112",
+      "text": "谷谷歌歌这波把 DESIGN.md 和一套设计 skills 全公开了，配合 Gemini 4 Neon 前端设计无敌了！\n\n我给大家整理了一波\n\n1. gemini-frontend-design\n官方前端设计技能，专门压 AI 网页那套塑料味。他们自己的评测写，对上常见第三方设计技能时，有 75% 的情况更受欢迎\ngithub.com/google-gemini/\n\n2.",
+      "quotedText": "",
+      "externalUrls": [
+        {
+          "href": "https://t.co/95zcPSplZ2",
+          "text": "github.com/google-gemini/"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "阿零",
+      "authorHandle": "@awe0_io",
+      "time": "2026-12-05T06:35:49.000Z",
+      "tweetUrl": "https://x.com/awe0_io/status/2129102426515116086",
+      "text": "🎬 最近看到一个很棒的 AI 导演 Skill。\n\n最吸引我的，不是它会写 Prompt，\n而是它开始尝试把“导演的决策过程”做成可复用的 Skill。\n\n它不是直接生成视频，而是先处理：\n\n🎥 导演风格\n📷 摄影机、焦段、运镜\n💡 布光与色彩\n🎭 表演与情绪\n🧭 场面调度\n🎞️ 分镜与首帧\n⚙️ 生成与剪辑",
+      "quotedText": "GitHub - tomatoparkdao/omniailab-ai-director: OmniAiLab AI Director｜影视级全流程 AI 导演 Skill，也是会引导你做判断的...",
+      "externalUrls": [
+        {
+          "href": "https://t.co/82tN9lUY4r",
+          "text": "GitHub - tomatoparkdao/omniailab-ai-director: OmniAiLab AI Director｜影视级全流程 AI 导演 Skill，也是会引导你做判断的..."
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "阿阳",
+      "authorHandle": "@2363yzzy",
+      "time": "2026-12-04T23:23:00.000Z",
+      "tweetUrl": "https://x.com/2363yzzy/status/2128993502004703563",
+      "text": "😮准备用Antigravity搞视频的兄弟，把这条直接丢给Gemini 4用就行！！！\n\n让Neon/Carbon从零散动效一路干到一条龙出成片的开源工具汇总来了！！！\n\n把剪辑自动化、口播管线、视频引擎和免费算力全补齐，用起来直接起飞！\n\n【剪辑自动化和口播实战】\n\n1",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Nathan",
+      "authorHandle": "@67bruh67",
+      "time": "2026-12-04T09:55:00.000Z",
+      "tweetUrl": "https://x.com/67bruh67/status/2128790162385895889",
+      "text": "用AI设计的你先停停，来试试谷歌官方最新释出的Agent技能：\n\n刚发完Muse的技能，现在谷歌把 DESIGN.md 和一套设计技能都公开了。配合 Gemini 4 Neon，做界面、动效、图和视频都能用上。下面预览视频也是这样做出来的。",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "无能的艾薇娜",
+      "authorHandle": "@klarkxy",
+      "time": "2026-12-04T14:02:40.000Z",
+      "tweetUrl": "https://x.com/klarkxy/status/2128852489101627623",
+      "text": "以防大家不知道，Gemini APP的Task模式开放了云电脑了。\n我的是蹭的ultra 20x家庭组，配置的电脑是2 vCPU / 8GB RAM / 18.8GB 磁盘（Debian 12 + Linux 6.12）。\n这个电脑看起来是跟账号走的，硬盘里的东西跨会话仍然存在。\n我已经成功在电脑里把DSH跑起来来了！\n\n这意味着什么？\n想想Gemini",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "劳伦斯",
+      "authorHandle": "@LawrenceW_Zen",
+      "time": "2026-12-04T04:01:00.000Z",
+      "tweetUrl": "https://x.com/LawrenceW_Zen/status/2128701075196916040",
+      "text": "Gemini Neon 的性能优化真的吊炸天。\n\n我用了土豆姐的妄想式提示词，Neon 还真的给我带来了100倍的提升，提示词：\n\n• make this 100x faster\n• delete half the codebase without breaking anything\n• turn every bug we've ever fixed into a property test\n• find all implicit invariants,",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Kaiju",
+      "authorHandle": "@kaijucode",
+      "time": "2026-12-03T16:39:27.000Z",
+      "tweetUrl": "https://x.com/kaijucode/status/2128529556478771672",
+      "text": "Gemini 4 Neon is 15 days old.\n\nGive it these 15 open-source UI repos and it ships components this smooth:\n\n1. github.com/google-gemini/\n2. github.com/google-gemini/\n3. github.com/motiondivision\n4. github.com/magicuidesign/\n5. github.com/ibelick/motion\n6. github.com/DavidHDev/reac\n7.",
+      "quotedText": "Kaiju @kaijucode Nov 30 · Top 15 Gemini 4 Neon Animation Tricks: Self-Reviewing Renders and Frame-Perfect Timing · Gemini 4 Neon turned a peacock clip into an animated SVG that loops for almost a minute. Most people prompt it once and post whatever comes out. Inside: 15 tricks, a director that writes the keyframes...",
+      "externalUrls": [
+        {
+          "href": "https://t.co/5LXrwM4nSe",
+          "text": "github.com/google-gemini/"
+        },
+        {
+          "href": "https://t.co/0YBpp1BFEy",
+          "text": "github.com/google-gemini/"
+        },
+        {
+          "href": "https://t.co/OCJ05RmYZM",
+          "text": "github.com/motiondivision"
+        },
+        {
+          "href": "https://t.co/M5G4HshaO6",
+          "text": "github.com/magicuidesign/"
+        },
+        {
+          "href": "https://t.co/tOQfap4IbD",
+          "text": "github.com/ibelick/motion"
+        },
+        {
+          "href": "https://t.co/uDUftIqio1",
+          "text": "github.com/DavidHDev/reac"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "Leo",
+      "authorHandle": "@double_burger_2",
+      "time": "2026-12-04T08:06:22.000Z",
+      "tweetUrl": "https://x.com/double_burger_2/status/2128762823241277481",
+      "text": "正在用 Claude Code、Codex 或 Antigravity 做游戏的朋友，可以把这 20 个免费开源仓库直接丢给你的 Agent。\n\n现在的模型搓个能跑的 Demo 已经够快了，但成品的质量和专业游戏工作室的水平还是有差距，差距其实主要在开发流程、引擎操控、美术配乐和自动试玩\n\n下面这 20",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Jonny（X最真诚的人）",
+      "authorHandle": "@Jonnyhlkw",
+      "time": "2026-12-03T11:10:02.000Z",
+      "tweetUrl": "https://x.com/Jonnyhlkw/status/2128446658942013759",
+      "text": "卧槽！一个人开游戏工作室的时代到了🤯\n\nOhMyGame，4,947 星\n一句话说个想法\n一整个游戏给你做出来\n\n1️⃣ 全流程自动化\n描述想法，AI 自动搞定策划、素材、代码，写完还自己试玩、自己修 Bug\n\n2️⃣ 全模态资产\n图片、3D 模型、动画、配音、音效一站式生成\n\n3️⃣ 发布和生态",
+      "quotedText": "GitHub - WhiteTowerAI/ohmygame: The open-source studio for making games with AI. Your own one-per...",
+      "externalUrls": [
+        {
+          "href": "https://t.co/rNvZIBTpzm",
+          "text": "GitHub - WhiteTowerAI/ohmygame: The open-source studio for making games with AI. Your own one-per..."
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "Ian (伊恩)",
+      "authorHandle": "@ianneo_ai",
+      "time": "2026-12-03T09:15:40.000Z",
+      "tweetUrl": "https://x.com/ianneo_ai/status/2128417875304268276",
+      "text": "Gemini 这版直出真的有点让我流口水\n\n就图里这两行大白话，11 分钟，第一版出了这套无人机飞控的三屏界面。虽然还有不少细节和内容上的问题，但第一眼确实不错\n\n全靠它沿用了昨天飞机稿的那套设计风格\n\n现在模型强到这个份上，手里只要有质量过关的风格参考，换个新场景真就是几句大白话的事了吗 🤔",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Özgür Atilla",
+      "authorHandle": "@theozguratillay",
+      "time": "2026-12-03T08:00:01.000Z",
+      "tweetUrl": "https://x.com/theozguratillay/status/2128398839203639784",
+      "text": "Over a million game assets are waiting for you online, folks, completely free. :D\n3D models, characters, animations, textures, sound effects, UI packs...\nI use them in my projects from time to time, depending on what I need.\n\nI've put the 24 most useful resources into a single",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "高山仰止（AI 版）",
+      "authorHandle": "@GaoShanZkk",
+      "time": "2026-12-02T08:17:32.000Z",
+      "tweetUrl": "https://x.com/GaoShanZkk/status/2128040860269076676",
+      "text": "你用 AI 做的网页总是很丑？\n\n下面这 10 个设计 Skills，在 Github 上累计收获超 64 万星标！\n\n从视觉审美，网页排版到交互动效，直接丢给你的 AI 提升审美⬇️：\n\n1、Hallmark（64.6K Star🌟）\n\n专治 AI 味十足的网页，摆脱千篇一律的布局和视觉风格。\n\ngithub.com/Nutlope/hallma\n\n2、UI/UX Pro",
+      "quotedText": "",
+      "externalUrls": [
+        {
+          "href": "https://t.co/OgVmdw9thm",
+          "text": "github.com/Nutlope/hallma"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "JJBond",
+      "authorHandle": "@JJBondBuilds",
+      "time": "2026-12-03T09:10:00.000Z",
+      "tweetUrl": "https://x.com/JJBondBuilds/status/2128416450410856639",
+      "text": "Gemini 4 的 10 种 agent 设计模式，从单 agent 到蜂群，每张图都带能直接抄的 prompt\n\n不想看？整组图丢给你的 agent，让它自己学\n\n根据 Google Cloud 文档整理",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Yarry",
+      "authorHandle": "@aiiii498",
+      "time": "2026-12-03T02:53:44.000Z",
+      "tweetUrl": "https://x.com/aiiii498/status/2128321758390612121",
+      "text": "不贴一张外部图片，光靠不到 20KB 的原生 JS 代码能画出多细腻的像素微缩景观？GitHub 上这个开源的 Pixel Plays，直接用纯代码手搓了 5 座会动的像素微缩沙盘！\n\n包含古石桥跳水溅起水花、雷暴大雨前天台抢收吹飞的床单、红土网球抢七、棕榈树滑板冲坡和草地滚球，风吹树叶与闪电阴影全实时渲染。",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "AI Days",
+      "authorHandle": "@s21walker",
+      "time": "2026-12-02T22:11:19.000Z",
+      "tweetUrl": "https://x.com/s21walker/status/2128250689319244235",
+      "text": "If you’ve ever wondered why asking an AI to build a 3D model in Blender always feels so heavy and error-prone, this tool is the answer\n\nTraditional Blender (`bpy`) relies on manually specifying vertex numbers, so AI-generated code breaks easily and has to load 953MB every time it",
+      "quotedText": "Blink and your model is already done 💥\nI rewrote Blender to 1.1mb in Rust (800x smaller)\n77x faster, 100x lighter (ram), saves up to 15.5x tokens\n\nMade by agents, for agents\nOpen source, skill.md included!\n\ngithub.com/wrong-nebula/f",
+      "externalUrls": [
+        {
+          "href": "https://t.co/0EFBiJA2XD",
+          "text": "github.com/wrong-nebula/f…"
+        },
+        {
+          "href": "https://t.co/ecDUqPUuie",
+          "text": "blender.org"
+        },
+        {
+          "href": "https://t.co/xA6EZdkTc4",
+          "text": "x.com/WrongNebula/st…"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "Chris",
+      "authorHandle": "@everestchris6",
+      "time": "2026-12-02T14:23:24.000Z",
+      "tweetUrl": "https://x.com/everestchris6/status/2128132931738886162",
+      "text": "how to stop your agent from designing slop ui:",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Eian",
+      "authorHandle": "@EianLu",
+      "time": "2026-12-02T03:30:01.000Z",
+      "tweetUrl": "https://x.com/EianLu/status/2127968502409752814",
+      "text": "这TM才是Gemini的正确打开方式啊！Gemini新模型做视频牛逼，但是拆视频更牛逼，而且底层逻辑和Claude/Codex的原理完全不一样。\n\nClaude/Codex 看视频，靠的是ffmpeg 抽帧 + Whisper 转字幕，把一条视频拆成图片+纯文字再分析，所以它看不了语气、听不了声音、只能靠频0谱分析。\n\n但是Gemini",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "宋宋",
+      "authorHandle": "@songsong",
+      "time": "2026-10-31T04:17:57.000Z",
+      "tweetUrl": "https://x.com/songsong/status/2116384153432474030",
+      "text": "找到一个游戏素材的网站\n\nCC0 全免费可商用，数万素材，2D/3D/UI/音频一站配齐，免登录下载、风格统一\n\n可以直接拿来用，而且免费\n不用再一个一个生成了\n\n省去了大量的时间\n先把原型做出来\n可以把全部精力放在核心玩法上了\nkenney.nl/assets",
+      "quotedText": "这个网站可以帮你实现游戏场景自由\noyasumi-gamedev.com/tools/\n它根据 真实地图与高程数据搭建 3D 街区\n可以快速搭场景、试镜头、做背景，减少从零画透视和建模的时间\n\n还可以搭城市探索、侦探游戏的街区草稿\n调整镜头，输出漫画背景\n\n生成教室、洋馆、地牢等房间，用作剧情、解谜场景的构图基础",
+      "externalUrls": [
+        {
+          "href": "https://t.co/UIOEVhmEW8",
+          "text": "kenney.nl/assets"
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "authorName": "不叫韦恩",
+      "authorHandle": "@VaneAILab",
+      "time": "2026-12-03T04:57:40.000Z",
+      "tweetUrl": "https://x.com/VaneAILab/status/2128352946853429381",
+      "text": "液态玻璃的小交互，看着就很高级\n真的非常之舒服\n这次比上组还顺一点\n丢给你的 Gemini Neon 复刻学习！\n\n提示词放评论区，拿去玩👇",
+      "quotedText": "这几个小交互我真的很喜欢！！！\n看着就很解压\n玻璃那种透感真的绝\n越看越上头\n丢给你的 Gemini Neon 逐帧学习\n\n提示词和复刻方法👇  x.com/VaneAILab/stat…",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "LerSent",
+      "authorHandle": "@LerSentAI",
+      "time": "2026-10-20T07:16:45.000Z",
+      "tweetUrl": "https://x.com/LerSentAI/status/2112442886042349895",
+      "text": "对Codex或者Claude做出来的游戏UI不满意？找不到合适的参考？\n我分享一个自己日常在使用的游戏UI参考网站，上面有超多的日式手游UI，而且游戏内的截图非常全，你可以通过上线年月份/风格/类型等关键词去找到对应的参考",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Sonic的奇思妙想",
+      "authorHandle": "@sonic0828",
+      "time": "2026-12-01T15:23:22.000Z",
+      "tweetUrl": "https://x.com/sonic0828/status/2127785637260705892",
+      "text": "AI 做游戏的美术环节，也开始被 Agent 接管了！\n\n作者用 Claude + Godot + SpriteCook + ElevenLabs，仅花 6 小时，就做出这个精致的 2D 游戏小镇！\n\n其中最值得关注的是 SpriteCook🔥\n\n它通过 MCP 直接接入 Claude Code，让 AI 在开发游戏的同时，自主生成美术素材：\n\n· 角色、道具、场景、UI 等 2D",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "不叫韦恩",
+      "authorHandle": "@VaneAILab",
+      "time": "2026-12-02T05:03:55.000Z",
+      "tweetUrl": "https://x.com/VaneAILab/status/2127992134880141770",
+      "text": "我天，这动画也太顺了吧！！！\n每个转场都在点上\n一点都不花哨，就是舒服\n丢给 Gemini Neon 逐帧学习\n\n复刻方法👇",
+      "quotedText": "看到喜欢的动画不会做？？？\n直接丢给 Gemini Neon，一帧一帧拆完再给你原样做一遍！！！\n我已经跑通了，效果在下面👇",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Suu",
+      "authorHandle": "@Suu766",
+      "time": "2026-10-22T04:58:38.000Z",
+      "tweetUrl": "https://x.com/Suu766/status/2113132900099215420",
+      "text": "发现很多大学生都已经学会翻墙了，找工作还只会刷国内招聘软件？？？\n\n别人已经在看海外远程岗位、接全球客户的单子了，你还不知道去哪里找机会？？？\n\n我整理了几个海外远程工作网站，找工作、接海外单、兼职，建议收藏👇",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "恭喜发财",
+      "authorHandle": "@huzaofeng",
+      "time": "2026-12-02T06:31:20.000Z",
+      "tweetUrl": "https://x.com/huzaofeng/status/2128014134012977220",
+      "text": "AI做UI设计一直是一大痛点\n\n让AI把网页做的高级一点，他怎么又给你弄了大片字，加了个渐变😂\n\n特别是GPT的UI设计毫无美感可言\n\n安装各种skill也没什么卵用\n\n只有挨个调教他给他喂漂亮的设计，让他一比一照着做，就基本没什么问题\n\n那么问题来了在哪里去找这些好看的UI设计呢",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Likka",
+      "authorHandle": "@likka_ailive",
+      "time": "2026-12-02T06:40:36.000Z",
+      "tweetUrl": "https://x.com/likka_ailive/status/2128016465521680804",
+      "text": "想做3D的朋友一定要把下面这个列表发给自己的agent!\n\n最近用 agy（Antigravity）和 Claude Code 写 3D 网页、折腾 Blender 的人越来越多，但很多人一上来还在裸写提示词抽卡，写出来的模型不是穿模就是像十年前的页游。\n\n其实不用自己从零手搓。我把近期 GitHub 上最新、实测能直接喂给 Agent 用的 7",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Futureppo",
+      "authorHandle": "@Futureppo_",
+      "time": "2026-12-02T00:12:26.000Z",
+      "tweetUrl": "https://x.com/Futureppo_/status/2127918778084475210",
+      "text": "百度网盘下载太慢，忍不了了。\n\n我写了个客户端提速工具，名字就叫 fuck_baidunetdisk。\n\nWindows 已实机测试，源码公开，采用非商业许可。\n\n项目和使用说明：",
+      "quotedText": "GitHub - Futureppo/fuck_baidunetdisk: 去你妈的限速，百度网盘不限速下载！",
+      "externalUrls": [
+        {
+          "href": "https://t.co/rYf0slgDb8",
+          "text": "GitHub - Futureppo/fuck_baidunetdisk: 去你妈的限速，百度网盘不限速下载！"
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "authorName": "诺鸭船长3",
+      "authorHandle": "@noahduck283",
+      "time": "2026-12-02T02:09:54.000Z",
+      "tweetUrl": "https://x.com/noahduck283/status/2127948342420492335",
+      "text": "❌别再对 AI 说把游戏打击感做爽一点、手感丝滑一点、更好玩一点，AI 根本听不懂\n\n直接把热门大作里的成熟术语丢给它！\n\n不管做动作、肉鸽、平台跳跃还是休闲小游戏，我把真正能让 AI 立刻听懂、把网页塑料味拉成大作手感的 6 块实战术语和大作思路全汇总在这，一条收藏直接点菜👇\n\n1",
+      "quotedText": "兄弟们！！我真做出来了！！\n真三国无双是我整个童年，没想到没敲一行代码，我做出了自己的水墨风无双游戏！！从无名小卒一路升级打到吕布！！\n\n游戏叫墨染无双，小卒战吕布，成品离谱到我自己都玩上头了：\n\n1.",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Leaf Yeah!",
+      "authorHandle": "@leaf_sanren",
+      "time": "2026-12-01T04:09:12.000Z",
+      "tweetUrl": "https://x.com/leaf_sanren/status/2127615974233035117",
+      "text": "😮打算用 Antigravity 做视频的朋友，把这条直接复制给Gemini 4！！！  🎉🎉\n\n让Neon/Carbon从动效走到「一条龙出成片」的开源汇总！！！！！\n补齐剪辑自动化、口播管线、视频引擎和免费算力，爽到飞！！！！！！\n\n【动效 Skill 与编程视频引擎】\n1. Vibe Motion Skills（2.1k⭐）：聚光灯、K 线、3D",
+      "quotedText": "Leaf Yeah! @leaf_sanren Nov 30 · 超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1 · 同样是用 Gemini 4 做视频，为什么有人做出来像动画电影，有人做出来却像 PPT？ 这两周，我用 Gemini 4 Neon 剪了几十条片子。下面这条，从生成视频到剪辑、打码、配乐、录屏，全是 Antigravity...",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "向阳乔木",
+      "authorHandle": "@vista8",
+      "time": "2026-12-02T06:52:57.000Z",
+      "tweetUrl": "https://x.com/vista8/status/2128019574188896613",
+      "text": "最近开发 Mac 和 iOS App 常用提示词 AI 总结。\n\n用昨晚开发的文字转图工具合成几张图片，转需。\n\n发现 AI 对话多了以后，人均 PUA 大师...",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "雷电芽衣",
+      "authorHandle": "@ZacharyZhang",
+      "time": "2026-12-02T01:58:02.000Z",
+      "tweetUrl": "https://x.com/ZacharyZhang/status/2127945353873768523",
+      "text": "",
+      "quotedText": "桌面端、网页与 iOS 应用动画优化教程 · 首先，该教程基于 @Kubai087 的这篇帖子：用好连续性，让你的产品更丝滑——《999 个小技巧，让你 Vibe 的产品更有质感》015 ，并且我自己实测下来非常好用，已经基于这个基础应用到了我的全自动化工作流中。...",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "YNN",
+      "authorHandle": "@yiyirats",
+      "time": "2026-11-27T14:45:00.000Z",
+      "tweetUrl": "https://x.com/yiyirats/status/2126326428882829463",
+      "text": "又摸到一个冲着游戏开发去的开源项目\n\n这仓库收着 74 个做游戏的 Skill，角色怎么走、关卡怎么搭、存档怎么存、打击感怎么拿捏，这几路都占着\n\nGodot、Unity、Unreal、Phaser、PixiJS、three.js、Bevy、pygame、LÖVE、Roblox 这些平台，它也都对得上",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Dionis",
+      "authorHandle": "@Dionisselamii",
+      "time": "2026-11-27T09:56:24.000Z",
+      "tweetUrl": "https://x.com/Dionisselamii/status/2126253798230224990",
+      "text": "5 skills that force AI to design like a human:\n\n1. Anti UI Slop\nuizze.com\n\n2. ThinkUI\nthinkui.xyz\n\n3. Taste Skill\ngithub.com/Leonxlnx/taste\n\n…\n\n4. Emil Design Engineering\ngithub.com/emilkowalski/s\n\n…\n\n5. Vercel Web Design Guidelines\ngithub.com/vercel-labs/ag",
+      "quotedText": "",
+      "externalUrls": [
+        {
+          "href": "https://t.co/DsoyRd1iJU",
+          "text": "uizze.com"
+        },
+        {
+          "href": "https://t.co/qHzFOuktnB",
+          "text": "thinkui.xyz"
+        },
+        {
+          "href": "https://t.co/h1cpHddo0n",
+          "text": "github.com/Leonxlnx/taste"
+        },
+        {
+          "href": "https://t.co/aCSjLVZeBx",
+          "text": "github.com/emilkowalski/s"
+        },
+        {
+          "href": "https://t.co/suTIuruakx",
+          "text": "github.com/vercel-labs/ag"
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "authorName": "不叫韦恩",
+      "authorHandle": "@VaneAILab",
+      "time": "2026-11-27T02:46:26.000Z",
+      "tweetUrl": "https://x.com/VaneAILab/status/2126145596306452562",
+      "text": "看到喜欢的动画不会做？？？\n直接丢给 Gemini Neon，一帧一帧拆完再给你原样做一遍！！！\n我已经跑通了，效果在下面👇",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Lonely",
+      "authorHandle": "@Lonely__MH",
+      "time": "2026-10-08T23:35:00.000Z",
+      "tweetUrl": "https://x.com/Lonely__MH/status/2108340413602140448",
+      "text": "🎉全体起立！Muse - Token永动机诞生！你这辈子估计都用不完\n\n🔥步骤极简（实在不会，这篇帖子发给muse）\n\n1. 打开muse , 发送 👉🏻 \"帮我安装这个 github.com/limin112/min-s  同时我的key是OPENROUTER_API_KEY= 你的Openrouter Key  \"\n\n2. 继续发送：安装 pi agent\n\n3. 让 muse 配置 pi agent",
+      "quotedText": "🔥 Muse 白嫖 OpenRouter 的最高境界：动态白嫖！\n\n如何让 Muse 的性能和额度无限续杯？\n\n思路很简单：把静态配置变成动态接入\n\nOpenRouter 上的大厂旗舰免费模型（如 Ling-3.1-Flash）极其强大，但随时会过期。\n\n🔥解决方案只需三步：\n\n- 捕获：每日自动/手动筛选 OpenRouter 最新免费模型\n\n- x.com/MinLiBuilds/st…",
+      "externalUrls": [
+        {
+          "href": "https://t.co/bJ9zn3sgFf",
+          "text": "github.com/limin112/min-s"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "Mashiro",
+      "authorHandle": "@Mashiro_0619",
+      "time": "2026-11-30T10:03:11.000Z",
+      "tweetUrl": "https://x.com/Mashiro_0619/status/2127342669240438933",
+      "text": "我掐指一算，Antigravity 马上就会重置了\n\n最近出了这么多事:\n\n1.大规模乱封 Google 账号\n2.Antigravity 自定义子代理四倍消耗\n3.模型降智；Ultra/Pro模型不一样\n\n风评急转直下，讨论Gemini的也少了很多🤫\n\n也该重置了吧，我猜一手就是明天",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Miles Ma",
+      "authorHandle": "@miles_mazy",
+      "time": "2026-11-29T05:56:00.000Z",
+      "tweetUrl": "https://x.com/miles_mazy/status/2126918076578885771",
+      "text": "结合这18个github项目，你可以复刻任何动画！！！\n\n给 Fable 5.2 用，简直是宝藏！！！\n\n拆解、风格、绘话、动效、卡点、字幕、发布全部搞定：\n\nreanimate → 看到任何动画，都能逐帧还原\ngithub.com/NiazMorshed200\n\nmotion-design-skill → 节奏和动效，像专业动画师一样\ngithub.com/LottieFiles/mo",
+      "quotedText": "Florence @flxrnc Nov 11 · The Fable 5.2 Motion Playbook: One Prompt, One Film · I'll teach you how to make masterpieces with Fable 5.2. Read on. Fable 5.2 can make films. Most people will use it to make forgettable ones. Here's how not to: 9 lessons from launch week, plus the...",
+      "externalUrls": [
+        {
+          "href": "https://t.co/9XxV4nGZXA",
+          "text": "github.com/NiazMorshed200"
+        },
+        {
+          "href": "https://t.co/xmXA0zYyhj",
+          "text": "github.com/LottieFiles/mo"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "高山仰止（AI 版）",
+      "authorHandle": "@GaoShanZkk",
+      "time": "2026-11-29T06:11:57.000Z",
+      "tweetUrl": "https://x.com/GaoShanZkk/status/2126922092130267264",
+      "text": "卧槽！这 15 个 GitHub 仓库，简直就是 AI 动画创作者的外挂！！😱\n\n累计超过 90 万 Star，尤其是喜欢用 Claude 制作动画的兄弟，这份清单绝对值得收藏。\n\n手绘、循环动画、立体纸艺、动态设计、超分修复、3D 建模，全给你安排上了。⬇️\n\n1、papercraft（1.4K Star🌟）\n\n专门制作立体纸艺风格的",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Leo",
+      "authorHandle": "@double_burger_2",
+      "time": "2026-11-30T03:12:53.000Z",
+      "tweetUrl": "https://x.com/double_burger_2/status/2127239413810000052",
+      "text": "正在用 Antigravity 做视频、做动效的朋友，把这条直接丢给你的 Agent\n\nGemini 4 Neon 写代码做动效已经够用了，补齐这些工具就能让动效锦上添花\n\n【官方工具】\n1. Gemini DemoLab（2.8k⭐）：复现 Gemini 官方演示用的 Skill、提示词和脚本\ngithub.com/google-gemini/\n2. Gemini",
+      "quotedText": "",
+      "externalUrls": [
+        {
+          "href": "https://t.co/Zd5MZdx41E",
+          "text": "github.com/google-gemini/"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "feishu",
+      "authorHandle": "@feishutoday",
+      "time": "2026-11-28T23:50:34.000Z",
+      "tweetUrl": "https://x.com/feishutoday/status/2126826114639348120",
+      "text": "谷歌又干了件逆天大事，用反重力的大佬们赶紧用agent去自查一下！\n\n它居然偷偷加了4倍额度消耗，被用户实锤后回了句“有意为之”就直接关issue,真给他们÷完了😡\n\n只要agy 版本 ≥ 1.5.17 且对话由自定义 Agent 发起\n（包括命令行 --agent、/agents 切换、.agents/agents/*、插件自定义 Agent",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Mobo",
+      "authorHandle": "@Pei33f",
+      "time": "2026-11-28T03:52:52.000Z",
+      "tweetUrl": "https://x.com/Pei33f/status/2126524701841244386",
+      "text": "我用 Antigravity + Google 视频模型，把「1张人物定妆图 + 1段28.6秒中文原声」做成了全程五官妆造100%一致的电影感MV。\n\n不用复杂工作流，两条路径任选其一，直接把下面这段提示词连同参考图和音频扔给 Antigravity 就能跑通👇\n\n两条实测跑通的接入方式\n\n1. API 直连（gemini-omni-1.2-flash）",
+      "quotedText": "Google Flow - AI Creative Studio for Video, Images & Custom Tools",
+      "externalUrls": [
+        {
+          "href": "https://t.co/hManjCHzNN",
+          "text": "Google Flow - AI Creative Studio for Video, Images & Custom Tools"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "Rehan Sheikh",
+      "authorHandle": "@rehan_shei",
+      "time": "2026-11-27T00:31:13.000Z",
+      "tweetUrl": "https://x.com/rehan_shei/status/2126111565321756993",
+      "text": "How to make games with AI",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Majid Manzarpour",
+      "authorHandle": "@majidmanzarpour",
+      "time": "2026-11-27T02:44:58.000Z",
+      "tweetUrl": "https://x.com/majidmanzarpour/status/2126145225965863286",
+      "text": "can Gemini 4 Neon cook game VFX in\n@threejs\n?\n\nlet's try 20 spells in pure code.. 🪄\n\nmodels\n@customuse\n\n@tripoai\n sound\n@ElevenLabs",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "黑箱之外",
+      "authorHandle": "@BeyondTheBoxCN",
+      "time": "2026-11-26T11:00:04.000Z",
+      "tweetUrl": "https://x.com/BeyondTheBoxCN/status/2125907432581026278",
+      "text": "我发现很多人用 AI 开发游戏，可能忽略了一个特别实用的技巧：先让 AI 给自己做个游戏内的开发者控制台。\n\n开发者\n@kurorosage\n 在制作《Sumi Washi》时，就搞了这么一套调试面板。\n\n想测试战斗？直接生成敌人，打完一键清场。",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Florence",
+      "authorHandle": "@flxrnc",
+      "time": "2026-11-25T20:00:38.000Z",
+      "tweetUrl": "https://x.com/flxrnc/status/2125681086722097551",
+      "text": "I animate anything I imagine now, these 15 GitHub repos are my secret\n\nthis is real f*cking gold for Fable 5.2 and Opus 5.5 users\n\nInk. Smoke. Edits. 3D. Upscale. Taste.\n\nline-art-animation → hand-drawn ink characters that walk, ride and react\ngithub.com/JDhruv14/line-\n\nSakuga VFX",
+      "quotedText": "Florence @flxrnc Nov 11 · The Fable 5.2 Motion Playbook: One Prompt, One Film · I'll teach you how to make masterpieces with Fable 5.2. Read on. Fable 5.2 can make films. Most people will use it to make forgettable ones. Here's how not to: 9 lessons from launch week, plus the...",
+      "externalUrls": [
+        {
+          "href": "https://t.co/xpMSA0ZE2d",
+          "text": "github.com/JDhruv14/line-"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "Mimo🍀",
+      "authorHandle": "@aura_uniiiii",
+      "time": "2026-11-27T00:14:31.000Z",
+      "tweetUrl": "https://x.com/aura_uniiiii/status/2126107363191234774",
+      "text": "同样是用 Claude 做视频，为什么有人做出来像动画电影，有人做出来却像 PPT？🥹\n\n下面用同一个场景展示四种常见的制作方案，从左到右，效果差异一目了然👻\n\n1. Python：风格自由，可实现手绘质感，适合艺术动画、数学演示和数据可视化\n\n2. Motion",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "codila",
+      "authorHandle": "@0xCodila",
+      "time": "2026-10-24T15:20:17.000Z",
+      "tweetUrl": "https://x.com/0xCodila/status/2114014120064217157",
+      "text": "Google just released free 2-hour course on full Harness engineering from 0% to 100%:\n\n0% → 0:29 - Harness engineering from scratch\n15% → 11:08 - build your first agent right way\n30% → 28:08 - Eval engineering: build Chief of Staff agent\n65% → 1:00:13 - Loop engineering\n100%",
+      "quotedText": "codila @0xCodila Jul 22 · Graph Engineering: build 1000+ agent loops in one window, from one prompt (full 5-step course) · THE Loop Engineering's successor and the workflow that runs your agents 10x wider... Most people who build a multi-step agent end up with a straight line step one, step two, step three. Each one...",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "阿零",
+      "authorHandle": "@awe0_io",
+      "time": "2026-11-22T04:02:38.000Z",
+      "tweetUrl": "https://x.com/awe0_io/status/2124352834263195791",
+      "text": "终于有人给 Claude Code 立了一条规矩：别什么组件都自己写。\n\n这个开源 Skill 叫 use-ui-libraries。\n\n当 Claude Code 开发前端页面时，它会优先检查已有组件库，再去找 shadcn/ui、Magic UI、Aceternity UI、21st.dev 等资源。\n\n做 AI 聊天界面，还会优先参考 AI SDK Elements 和",
+      "quotedText": "React Components, Templates & Themes — 12,000+ Crafted UI | 21st",
+      "externalUrls": [
+        {
+          "href": "https://t.co/10mPXzh5ZM",
+          "text": "21st.dev"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "Fini.Yang",
+      "authorHandle": "@FiniYang",
+      "time": "2026-11-20T10:31:32.000Z",
+      "tweetUrl": "https://x.com/FiniYang/status/2123725927414972793",
+      "text": "AI变现焚诀之——微信小游戏篇\n\n从一句话做 3D 游戏、内置微信预审体检、自动压包直传，到 11 张真机过审截图范本和接流量主变现，全拆成了 4 步可照抄施工单\n\n想自己拿 AI 上架一款微信小游戏，这篇先收藏 ⬇️",
+      "quotedText": "不用等版号！一个人靠 AI 搓出 3D 小游戏直接过审上线，从建游到接广告赚钱的全套开源工具全公开 · 这篇把「一句话建 3D 游戏 → 治好真机黑屏与胶囊遮挡 → 一把通过审核接流量主」的全流程拆透，附上免费开源插件、4 大 Agent 一键安装命令、提示词与 11 张真机过审范本，没写过代码也能跟着做出正式成品 很多用...",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Movez",
+      "authorHandle": "@0xMovez",
+      "time": "2026-11-21T14:46:30.000Z",
+      "tweetUrl": "https://x.com/0xMovez/status/2124152478849491114",
+      "text": "A senior Google engineer just dropped a 19-page PDF on building agentic Loops & Graphs with Gemini Neon 4\n\nthis is f*king goldmine:\n\nthis is a 10-step blueprint to build your first Gemini 4 Neon agent, from install to production:\n\n/ step 1 → install the stack:\n\npip install",
+      "quotedText": "Codez @0xCodez Jul 20 · Graph Engineering with Claude: 14-Step roadmap from 0 to graph architect (Full Course) · Most people who try to build a multi-step agent end up with a straight line. Step one, step two, step three - each waiting politely for the last to finish before it starts. 9/10 notice that half those...",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Florence",
+      "authorHandle": "@flxrnc",
+      "time": "2026-11-21T20:00:33.000Z",
+      "tweetUrl": "https://x.com/flxrnc/status/2124231511499026436",
+      "text": "I make a new animation every day now, these 18 GitHub repos are my secret\n\nthis is f*cking gold for Fable 5.2 and Opus 5.5 users\n\nLaunches. Explainers. Demos. Motion. VFX. Taste.\n\nhuashu-motion → launch films that write their own music\ngithub.com/alchaincyf/hua\n\nanything2explainer",
+      "quotedText": "Florence @flxrnc Nov 11 · The Fable 5.2 Motion Playbook: One Prompt, One Film · I'll teach you how to make masterpieces with Fable 5.2. Read on. Fable 5.2 can make films. Most people will use it to make forgettable ones. Here's how not to: 9 lessons from launch week, plus the...",
+      "externalUrls": [
+        {
+          "href": "https://t.co/yHMtZdWRav",
+          "text": "github.com/alchaincyf/hua"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "rvaniaaa",
+      "authorHandle": "@rvaniaaaa",
+      "time": "2026-11-21T12:38:52.000Z",
+      "tweetUrl": "https://x.com/rvaniaaaa/status/2124120357556600946",
+      "text": "This is f*cking gold, the CEO of Obsidian showed his second brain setup on GitHub for free, and people still don't use it\n\n7 free repos from the Obsidian team and its CEO:\n\n-> kepano obsidian (by kepano) github.com/kepano/kepano-\nthe exact vault setup of the Obsidian CEO himself,",
+      "quotedText": "",
+      "externalUrls": [
+        {
+          "href": "https://t.co/vad5JNIbsk",
+          "text": "github.com/kepano/kepano-"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "开源小新",
+      "authorHandle": "@DDdxx666",
+      "time": "2026-11-20T20:40:54.000Z",
+      "tweetUrl": "https://x.com/DDdxx666/status/2123879280174313887",
+      "text": "妈的 gemini4 审美简直太好了呀！！！草",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "梭哈.AI",
+      "authorHandle": "@SUOHA_AI",
+      "time": "2026-11-21T16:02:31.000Z",
+      "tweetUrl": "https://x.com/SUOHA_AI/status/2124171608109564290",
+      "text": "Antigravity的体验真差啊....竟然偷偷跑完了我的流量\n\n我的情况更严重：7 天之内直接跑完了 400G 流量，一开始我还以为是什么bug呢，原来是谷歌Antigravity的问题\n\n原因是：Antigravity 的 language_server 进程在后台持续往 Google 日志接口 play.googleapis.com/log",
+      "quotedText": "Antigravity真是太恶心了卧槽！！！\n\n我看到网上说Antigravity会偷传巨量的数据到服务器，所以要关闭遥测功能。我从第一天起就把 Antigravity 的 Enable Telemetry 关了，结果抓包一看，5 天照样在后台偷跑了 9G 上行流量，比我正常写代码调模型的 5.3G 流量还多。\n\n最傻逼的地方在于两点：",
+      "externalUrls": [
+        {
+          "href": "https://t.co/WYl0Iamomi",
+          "text": "play.googleapis.com/log"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "govin.eth | G哥",
+      "authorHandle": "@goan999999",
+      "time": "2026-11-21T08:08:36.000Z",
+      "tweetUrl": "https://x.com/goan999999/status/2124052344103207162",
+      "text": "卧槽！如果你想用 AI 做小游戏，却不知道这个 Skill，那真的有点白瞎了！\n\nGitHub 上发现一个快 1 万 Star 的游戏开发技能库，直接给 Codex、Claude Code 等 AI 编程工具装上 79 个专业游戏开发 Skills！\n\n最离谱的是，它支持 12 种游戏引擎！\n\nGodot、Unity、Unreal、Roblox、Three.js、Phaser",
+      "quotedText": "卧槽！！AI 时代真的有太多以前想都不敢想的赚钱赛道了！！\n\n最近几天研究一个非常冷门的方向：可试玩游戏广告（Playable Ads）\n\n说实话，之前我根本没想过，游戏广告本身竟然也能成为一门生意\n\n以前想做游戏，得懂开发、会画画、做动画、配音效，普通人连入场的机会都不多\n\n但现在有了",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "そう@『n8nの教科書』マイナビ出版 10/22発売",
+      "authorHandle": "@so_ainsight",
+      "time": "2026-11-21T03:10:03.000Z",
+      "tweetUrl": "https://x.com/so_ainsight/status/2123977211099435427",
+      "text": "10 AI repositories trending on GitHub this week:\n\n1. modern-web-guidance-src\nA guide for keeping AI coding agents aligned with the latest web development practices. You can adopt new guidelines without falling behind.\ngithub.com/GoogleChrome/m\n\n2. univer\nAn office platform you can",
+      "quotedText": "",
+      "externalUrls": [
+        {
+          "href": "https://t.co/urDvrPLRiD",
+          "text": "github.com/GoogleChrome/m"
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "铁锤人",
+      "authorHandle": "@lxfater",
+      "time": "2026-11-21T13:30:07.000Z",
+      "tweetUrl": "https://x.com/lxfater/status/2124133258027728994",
+      "text": "用 AI 写网页，最烦的是不是界面丑得没法看？\n\n谷歌实验室开源了一套设计技能包，叫 stitch-skills\nGitHub 已经 1.1 万星，连续 4 天挂在热榜上\n\nStitch 是谷歌自家的 AI 画界面工具\n写几句大白话或者丢张参考图，就能出网页和 App 界面\n\n但以前画完原型还得自己对着敲代码",
+      "quotedText": "GitHub - google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch...",
+      "externalUrls": [
+        {
+          "href": "https://t.co/rh4D7Uk9E9",
+          "text": "GitHub - google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch..."
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "星川 ✨ StarFlow",
+      "authorHandle": "@star_flow_ai",
+      "time": "2026-11-21T08:37:49.000Z",
+      "tweetUrl": "https://x.com/star_flow_ai/status/2124059694977458489",
+      "text": "🚨 Antigravity用户注意啦，新版本（2.34.0）依然在偷传巨量的数据到服务器，即使关闭遥测也照样偷！！！\n\n上个版本到现在都 4 天了发布了新版本，还等官方把问题修好，结果一看，居然还在疯狂上传！\n\n难怪大黄哥说：别信这个 AGY 作者鬼话，鸡贼得很。\n\n我又让 AI Agent 把本机彻底排查了一遍：",
+      "quotedText": "Antigravity真是太恶心了卧槽！！！\n\n我看到网上说Antigravity会偷传巨量的数据到服务器，所以要关闭遥测功能。我从第一天起就把 Antigravity 的 Enable Telemetry 关了，结果抓包一看，5 天照样在后台偷跑了 9G 上行流量，比我正常写代码调模型的 5.3G 流量还多。\n\n最傻逼的地方在于两点：",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Geek",
+      "authorHandle": "@geekbb",
+      "time": "2026-11-21T14:32:52.000Z",
+      "tweetUrl": "https://x.com/geekbb/status/2124149049360265275",
+      "text": "X 是懂我的，只要是好项目，总能推给我。\n\n有了这个小插件，Antigravity 中文界面汉化、Codex 昼夜主题、实时会话状态与用量统计、一些实用修复都实现了，对 Antigravity 好感度+1。\n\ngithub.com/nkjDSLcvanv/an",
+      "quotedText": "这两天看大家都在吐槽 Antigravity 缓存命中，刚跑完一轮 Gemini 4 Neon (XHigh) 直接给我看舒服了：\n·上下文 244k / 512k（48%）\n·单轮连跑 11 步，累计输入 2.61M，读缓存 2.58M\n·缓存命中率 98.8%，新增输入才 30k\n·流式输出 204 tok/s\n这套大上下文 + 高缓存命中 + 200 tok/s",
+      "externalUrls": [
+        {
+          "href": "https://t.co/qAN2xs0aIO",
+          "text": "github.com/nkjDSLcvanv/an"
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "authorName": "龙海",
+      "authorHandle": "@longhaiqwe123",
+      "time": "2026-11-20T14:23:37.000Z",
+      "tweetUrl": "https://x.com/longhaiqwe123/status/2123784333018456547",
+      "text": "德鲁克说，知识工作者本质是在「管事」。查理芒格说，我们行事应该遵守「普世智慧」。时下，Agent 俨然也成了知识工作者。\n\n我精选了适合 Agent 执行的 12 条普世智慧，一一拆解，并改写成 7 条常驻规则和开源技能 uw-mode，附 12 张图解。\n\n不可错过，请收藏并严肃阅读 ⬇️",
+      "quotedText": "写给你和 Agent 的普世智慧：12 条知识工作者的底层常识与执行规则（附开源 Skill uw-mode） · 说明：本文原始内容来自 Flomo 联合创始人 Light 在小报童上开设的付费专栏：《知识工作者的普世智慧》，感兴趣的可以订阅。 零 ｜ 缘起：当 Agent 也成为知识管理者...",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "Isoquant (YC F26)",
+      "authorHandle": "@isoquant_labs",
+      "time": "2026-11-05T01:50:20.000Z",
+      "tweetUrl": "https://x.com/isoquant_labs/status/2118158942744526872",
+      "text": "DeepSeek V4.1 Flash 1017 runs at 600+ tok/s on Isoquant\n\nShips Tetris in 10 seconds, 8.7x faster than Claude Opus 5.5.\n\nThis is our AI optimizing AI, and we are passing performance wins and cost savings on to our customers:\n→ 0.24s P50 / 1.16s P95 time to first token\n→ $0.035",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "leon7hao",
+      "authorHandle": "@leon7hao",
+      "time": "2026-05-26T08:34:30.000Z",
+      "tweetUrl": "https://x.com/leon7hao/status/2059191435753410630",
+      "text": "",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    },
+    {
+      "authorName": "Tintycke",
+      "authorHandle": "@Tynric_carter",
+      "time": "2026-11-17T04:25:54.000Z",
+      "tweetUrl": "https://x.com/Tynric_carter/status/2122546747457335787",
+      "text": "同一个做 PPT 的需求，GitHub 上躺着两百多个 skill。我把能找的 39 个按 PPT、Word、Excel、PDF、会议、邮件分开排了，从夯爆了到拉完了。排错了评论区见。",
+      "quotedText": "办公室 Skill 从夯到拉(纯主观) · 办公室这摊活的 skill 已经卷出鄙视链了。同一个做PPT 的需求，GitHub 上躺着两百多个 skill，星数从 19 万到 0 都有。我把能找的都翻了一遍，39...",
+      "externalUrls": [],
+      "truncated": true
+    },
+    {
+      "authorName": "面",
+      "authorHandle": "@themianoo",
+      "time": "2026-11-16T11:41:34.000Z",
+      "tweetUrl": "https://x.com/themianoo/status/2122293999096779181",
+      "text": "本周GitHub神级项目🤯🤯👍\n\n第一名一个月涨了4w6\n\n光是治AI审美的就占了三个：\n\n1. 第一名VoiceStudio\n一个月涨了四万六，总量十一万\n本地AI配音工作室",
+      "quotedText": "GitHub - debpalash/VoiceStudio: VoiceStudio is the open-source, fully-local ElevenLabs alternative...",
+      "externalUrls": [
+        {
+          "href": "https://t.co/drfa8YQrFc",
+          "text": "GitHub - debpalash/VoiceStudio: VoiceStudio is the open-source, fully-local ElevenLabs alternative..."
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "Shlcy",
+      "authorHandle": "@CY160909",
+      "time": "2026-11-15T15:13:41.000Z",
+      "tweetUrl": "https://x.com/CY160909/status/2121984994235076645",
+      "text": "做APP设计，两套Skill全搞定\n\n别再让 AI 一套 UI 到处套。Apple Design Skill 和 Android Design Skill，分别帮 AI 按 iOS 和安卓的习惯设计界面。\n\n🍎 Apple Design Skill：会检查按钮好不好点、文字好不好读、页面操作合不合习惯。哪里不合适，还能引用 Apple 的设计指南告诉你怎么改。\n\n🤖 Android",
+      "quotedText": "GitHub - dickwu/apple-design-skill: Cross-platform UI/UX design reviewer based on Apple HIG. Works...",
+      "externalUrls": [
+        {
+          "href": "https://t.co/7TksRQ08Xg",
+          "text": "GitHub - dickwu/apple-design-skill: Cross-platform UI/UX design reviewer based on Apple HIG. Works..."
+        }
+      ],
+      "truncated": true
+    },
+    {
+      "authorName": "小薯条哭唧唧",
+      "authorHandle": "@Sweet_xst",
+      "time": "2026-01-07T13:21:44.000Z",
+      "tweetUrl": "https://x.com/Sweet_xst/status/2008891807191663086",
+      "text": "青年大学习第十四章-潮🌬️教程",
+      "quotedText": "",
+      "externalUrls": [],
+      "truncated": false
+    }
+  ]
+}

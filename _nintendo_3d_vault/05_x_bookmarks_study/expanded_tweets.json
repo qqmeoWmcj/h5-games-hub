@@ -1,0 +1,763 @@
+[
+  {
+    "tweetUrl": "https://x.com/JamesDa55049936/status/2129206657439985931",
+    "status": "ok",
+    "fullText": "用下来 Gemini Neon 确实是现在最顶的那一档，速度快、脑子灵、省 token。但如果你在 Antigravity 里还只是单窗口干聊，等于白丢了一大半功力。这 5 个自带玩法建议直接用起来：\n\n/swarm：复杂问题（比如架构设计）直接叫一队 AI 一起上，目前 Antigravity 最炸的功能。\n\n/grill-me：项目刚开始必跑，让它连环发问帮你把方案漏洞全逼出来。\n\n手机远程写代码：虽然没有独立 App，但「设置 > 应用 > 远程控制」生成链接丢手机上，随时随地能继续管。\n\n官方深度研究：Google 刚为 Neon 和 Antigravity 开源了 deep-research，喊你的智能体去 Google 演示实验室拉下来就能白嫖。\n\n知识工作界面：做非编程类知识工作，去设置里切一下这个模式，界面立马不那么硬核技术化。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": []
+  },
+  {
+    "tweetUrl": "https://x.com/chasen_liao/status/2129226652282704112",
+    "status": "ok",
+    "fullText": "谷谷歌歌这波把 DESIGN.md 和一套设计 skills 全公开了，配合 Gemini 4 Neon 前端设计无敌了！\n\n我给大家整理了一波\n\n1. gemini-frontend-design\n官方前端设计技能，专门压 AI 网页那套塑料味。他们自己的评测写，对上常见第三方设计技能时，有 75% 的情况更受欢迎\ngithub.com/google-gemini/\n\n2. DESIGN.md\n把颜色、字体、间距写成 Agent 能长期读的设计说明，格式还在 alpha\ngithub.com/google-labs-co\n\n3. Atmospheric Glass\n谷歌写好的一份完整 DESIGN.md 示例，可以直接拿来套\ngithub.com/google-labs-co\n\n4. modern-web-guidance\n视图过渡、滚动驱动动画和现代 CSS\ngithub.com/GoogleChrome/m\n\nAntigravity 里可以先装主技能：\n\nnpx skills add google-gemini/demolab --skill gemini-frontend-design -a antigravity -g\n\n或者：\n\nagy plugin install github.com/google-gemini/",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/tABuhnUg8B",
+        "text": "github.com/google-gemini/"
+      },
+      {
+        "href": "https://t.co/Ft3sCfSG0U",
+        "text": "github.com/google-labs-co"
+      },
+      {
+        "href": "https://t.co/DHuUrEwlsC",
+        "text": "github.com/google-labs-co"
+      },
+      {
+        "href": "https://t.co/xCf3Z2uvYZ",
+        "text": "github.com/GoogleChrome/m"
+      },
+      {
+        "href": "https://t.co/LI9jG8sLKq",
+        "text": "github.com/google-gemini/"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/67bruh67/status/2128790162385895889",
+    "status": "ok",
+    "fullText": "用AI设计的你先停停，来试试谷歌官方最新释出的Agent技能：\n\n刚发完Muse的技能，现在谷歌把 DESIGN.md 和一套设计技能都公开了。配合 Gemini 4 Neon，做界面、动效、图和视频都能用上。下面预览视频也是这样做出来的。\n\n趁现在香港澳门已经能直接用反重力，下面给大家整理好了。小白们不懂怎么弄的，可以直接把这个帖丢给反重力让它装！！！\n\n① gemini-frontend-design\nGoogle自己的前端设计技能。他们自己的评测写，对上常见第三方设计技能时，有 75% 的情况更受欢迎。\ngithub.com/google-gemini/\n\n② DESIGN.md 规范\n把品牌的颜色、字体和间距写死，给模型一份长期有效的设计说明。\ngithub.com/google-labs-co\n\n③ Atmospheric Glass\n谷歌做好的一份完整 DESIGN.md 示例，可以直接拿来参考或套用。\ngithub.com/google-labs-co\n\n④ extract-design-md\n从网站代码或线上网址，抽出一份 DESIGN.md。\ngithub.com/google-labs-co\n\n⑤ enhance-prompt\n把含糊的需求，补成更完整的设计提示词。\ngithub.com/google-labs-co\n\n⑥ modern-web-guidance\n视图过渡、滚动驱动动画和现代 CSS。\ngithub.com/GoogleChrome/m\n\n⑦ a11y-debugging\n检查对比度、48×48 点击热区和键盘焦点。\ngithub.com/ChromeDevTools\n\n⑧ Nano Banana 提示指南\nGoogle 官方的图像提示公式。\ncloud.google.com/blog/products/\n\n⑨ Veo 3.1 提示指南\nGoogle 官方的视频提示公式。\ncloud.google.com/blog/products/\n\n⑩ Google AI 时代视觉识别\nGoogle 公开的 AI 时代视觉识别文章，讲他们怎么更新这套设计语言。\ndesign.google/library/google\n\n⑪ Learn Responsive Design\nGoogle 的响应式布局课程，讲页面怎么在不同屏幕上都站得住。\nweb.dev/learn/design\n\n真正能玩起来的，已经不只是打开反重力默认那几下。\n\n[作者续楼]\n今天我再补了一次实战跟进：\n\n[引用推文]\n如果你以为把设计规则写清楚就算完成了，你应该先用同一套规则，交出一张自己真正愿意发出去的作品。\n\n上次我发了反重力的设计规则，那条内容反响不错。但我当时跳过了一个最关键的部分。\n\n保存一份规则清单很容易，但这不等于把它真正用在一次实战任务里，并交出一张你真的愿意发出去的作品。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/GSrTfhdTSk",
+        "text": "github.com/google-gemini/"
+      },
+      {
+        "href": "https://t.co/82I0K1YyP2",
+        "text": "github.com/google-labs-co"
+      },
+      {
+        "href": "https://t.co/hbSpGuPCTm",
+        "text": "github.com/google-labs-co"
+      },
+      {
+        "href": "https://t.co/Msy8KV06gF",
+        "text": "github.com/google-labs-co"
+      },
+      {
+        "href": "https://t.co/OASFI6YbvK",
+        "text": "github.com/google-labs-co"
+      },
+      {
+        "href": "https://t.co/FVVFEkcegs",
+        "text": "github.com/GoogleChrome/m"
+      },
+      {
+        "href": "https://t.co/7aDoMd23qF",
+        "text": "github.com/ChromeDevTools"
+      },
+      {
+        "href": "https://t.co/6id19QG2G9",
+        "text": "cloud.google.com/blog/products/"
+      },
+      {
+        "href": "https://t.co/j0xnZMeuUd",
+        "text": "cloud.google.com/blog/products/"
+      },
+      {
+        "href": "https://t.co/ZttUh5Zllc",
+        "text": "design.google/library/google"
+      },
+      {
+        "href": "https://t.co/bxYHO30g7G",
+        "text": "web.dev/learn/design"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/LawrenceW_Zen/status/2128701075196916040",
+    "status": "ok",
+    "fullText": "Gemini Neon 的性能优化真的吊炸天。\n\n我用了土豆姐的妄想式提示词，Neon 还真的给我带来了100倍的提升，提示词：\n\n• make this 100x faster\n• delete half the codebase without breaking anything\n• turn every bug we've ever fixed into a property test\n• find all implicit invariants, formally prove them or find counterexamples\n\n视频看整体优化指标👇：",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": []
+  },
+  {
+    "tweetUrl": "https://x.com/kaijucode/status/2128529556478771672",
+    "status": "ok",
+    "fullText": "Gemini 4 Neon is 15 days old.\n\nGive it these 15 open-source UI repos and it ships components this smooth:\n\n1. github.com/google-gemini/\n2. github.com/google-gemini/\n3. github.com/motiondivision\n4. github.com/magicuidesign/\n5. github.com/ibelick/motion\n6. github.com/DavidHDev/reac\n7. github.com/animate-ui/ani\n8. github.com/shadcn-ui/ui\n9. github.com/radix-ui/primi\n10. github.com/origin-space/o\n11. github.com/emilkowalski/v\n12. github.com/emilkowalski/s\n13. github.com/dip/cmdk\n14. github.com/formkit/auto-a\n15. github.com/greensock/GSAP",
+    "articleTitle": "Top 15 Gemini 4 Neon Animation Tricks: Self-Reviewing Renders and Frame-Perfect Timing",
+    "articleText": "Article\nKaiju\n@kaijucode\nTop 15 Gemini 4 Neon Animation Tricks: Self-Reviewing Renders and Frame-Perfect Timing\n\nGemini 4 Neon turned a peacock clip into an animated SVG that loops for almost a minute. Most people prompt it once and post whatever comes out.\nInside: 15 tricks, a director that writes the keyframes and a loop that watches, retimes and re-renders.\nSet it up once and every clip gets checked frame by frame before you see it.\nHere's the full setup 👇\nBefore we get into it, more guides like this one live on my Substack:\nhttps://kaijucode.substack.com/\n1. The render loop in one picture\nYou write one prompt. Everything after that is a pipeline with four stops:\nYou → @director. Neon on high turns the prompt into a scene, keyframes and timing in keys.json.\n@director → render loop. Six jobs run in a circle:\n@render draws the frames\n@watch views the result frame by frame\n@timing flags beats that land early or late\n@easing sets the curve on every keyframe\n@squash adds stretch on contact\n@rerender runs it again until the review passes\nReview passes → exports. scene.mp4, loop.webm, keys.json and review.md with what changed.\nWhen a clip looks off, find the stop that failed before you write a longer prompt:\nThe title flies in before the music hits → @director: keys in frames (#2)\nLooks fine in the preview and stutters in the mp4 → @render: frame-driven code (#5)\nParticles jump around on every frame → @render: seeded random (#6)\nMotion feels robotic → @easing: a curve per keyframe (#8)\nThe ball hits the floor like a brick → @squash (#9)\n\"Looks great!\" and the review missed a bounce → @watch: 10 fps (#11)\nRound 9 and still \"one more tweak\" → @rerender: cap at 3 (#15)\n2. Why the loop matters\nThe best Neon animation demos so far all had a check step. For the peacock, Neon wrote Python programs for the bird, the forest and the camera move, then rendered and checked the animation over three rounds.\nFor a baby dragon built from a reference image, it wrote its own critique tool that rendered five angles per round and scored the outline against the reference.\nNobody prompted those once. The model looked at its own output and went again.\nMy counter-intuitive rule: Neon can't see your easing by default.\nGoogle's video docs say frames are sampled at 1 FPS unless you set your own rate. Your scene runs at 60. At 1 FPS the overshoot on a spring, a jittery ease-out or a two-frame flash all fall between samples, so the review says \"smooth\" about a clip that isn't.\nThe fix costs almost nothing. Each frame is 258 tokens, or 66 at low media resolution, billed as input at $3 per million.\nreview cost = seconds × fps × tokens per frame × $3 / 1,000,000\nFor a 15-second clip:\n1 fps, default resolution: 15 × 258 = 3,870 tokens → $0.0116\n10 fps, default resolution: 150 × 258 = 38,700 tokens → $0.1161\n10 fps, low resolution: 150 × 66 = 9,900 tokens → $0.0297\nThree review rounds at 10 fps and low resolution come to $0.089 of input. That's less than one debug call on Neon's default thinking level.\n3. @director: plan before pixels (tricks 1-4)\n#1 Give it Remotion's own skills\nRemotion maintains official Agent Skills for coding agents:\nnpx skills add remotion-dev/skills\n# or, inside a Remotion project:\nnpx remotion skills add\nThey land in .claude/skills. Calling Neon through the API? Put the main skill at the top of every request. Same text every call, so it lands in the cache too:\nfrom google import genai\nclient = genai.Client()\nSKILL = open(\".claude/skills/remotion-best-practices/SKILL.md\").read()\ndef director(brief, level=\"high\"):\n    return client.interactions.create(\n        model=\"gemini-4-neon\",\n        input=f\"{SKILL}\\n\\n---\\n{brief}\",\n        generation_config={\"thinking_level\": level},\n    )\n#2 keys.json before any code\nMost bad AI animation has fine pieces and awful timing. The director writes the timing down first, in frames, with the curve for each key:\n{\n  \"fps\": 60,\n  \"durationInFrames\": 900,\n  \"size\": [1920, 1080],\n  \"beats\": {\n    \"b1\": { \"what\": \"title pops in\", \"keys\": [{\"f\": 0, \"scale\": 0.8}, {\"f\": 24, \"scale\": 1, \"ease\": \"back\"}] },\n    \"b2\": { \"what\": \"ball drops\", \"keys\": [{\"f\": 24, \"y\": -420}, {\"f\": 64, \"y\": 0, \"ease\": \"in\"}], \"contact\": 64 },\n    \"b3\": { \"what\": \"cards slide up\", \"keys\": [{\"f\": 90, \"y\": 80}, {\"f\": 130, \"y\": 0, \"ease\": \"out\"}], \"stagger\": 16 },\n    \"b4\": { \"what\": \"chart line draws\",\"keys\": [{\"f\": 300, \"p\": 0}, {\"f\": 840, \"p\": 1, \"ease\": \"inOut\"}] },\n    \"b5\": { \"what\": \"hold, no fade\", \"keys\": [{\"f\": 840}, {\"f\": 900}] }\n  }\n}\nRule for the prompt: code reads values from this file, never hardcodes them. When something is late, you move a number here and nothing else.\n#3 Text and colors go in a schema\nWhen Neon hardcodes the title, every copy change is a code change, and code changes break timing. Remotion lets you define props with Zod, so the text lives in one place:\nimport {z} from \"zod\";\nimport {zColor} from \"@remotion/zod-types\";\nexport const sceneSchema = z.object({\n  title: z.string(),\n  subtitle: z.string(),\n  accent: zColor(),\n});\n<Composition id=\"Main\" component={Scene} schema={sceneSchema} defaultProps={{title: \"Ship it\", subtitle: \"15 tricks inside\", accent: \"#4F6BED\"}} durationInFrames={900} fps={60} width={1920} height={1080} />\nA new headline is then one render with no code touched:\nnpx remotion render Main out/v2.mp4 --props='{\"title\":\"Frame perfect\",\"subtitle\":\"Exact setup\",\"accent\":\"#4F6BED\"}'\n#4 Start from a reference clip",
+    "externalUrls": [
+      {
+        "href": "https://t.co/iXZM1vq13f",
+        "text": "github.com/google-gemini/"
+      },
+      {
+        "href": "https://t.co/sBBCC1q5xt",
+        "text": "github.com/google-gemini/"
+      },
+      {
+        "href": "https://t.co/NvhTpNFNsW",
+        "text": "github.com/motiondivision"
+      },
+      {
+        "href": "https://t.co/wFQLs8xl9e",
+        "text": "github.com/magicuidesign/"
+      },
+      {
+        "href": "https://t.co/IO7G1NhUNN",
+        "text": "github.com/ibelick/motion"
+      },
+      {
+        "href": "https://t.co/ds9zueuhcY",
+        "text": "github.com/DavidHDev/reac"
+      },
+      {
+        "href": "https://t.co/7cb1nMAGvc",
+        "text": "github.com/animate-ui/ani"
+      },
+      {
+        "href": "https://t.co/EbWs6YNmBm",
+        "text": "github.com/shadcn-ui/ui"
+      },
+      {
+        "href": "https://t.co/HwIzCLJ5cm",
+        "text": "github.com/radix-ui/primi"
+      },
+      {
+        "href": "https://t.co/kzS1UskDq1",
+        "text": "github.com/origin-space/o"
+      },
+      {
+        "href": "https://t.co/kMFba1KhtI",
+        "text": "github.com/emilkowalski/v"
+      },
+      {
+        "href": "https://t.co/fchQ8vw4rT",
+        "text": "github.com/emilkowalski/s"
+      },
+      {
+        "href": "https://t.co/7QnJQiMdli",
+        "text": "github.com/dip/cmdk"
+      },
+      {
+        "href": "https://t.co/H2IEq8xKcJ",
+        "text": "github.com/formkit/auto-a"
+      },
+      {
+        "href": "https://t.co/hvVa4kDSK7",
+        "text": "github.com/greensock/GSAP"
+      },
+      {
+        "href": "https://kaijucode.substack.com/",
+        "text": "https://kaijucode.substack.com/"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/feishutoday/status/2126826114639348120",
+    "status": "ok",
+    "fullText": "谷歌又干了件逆天大事，用反重力的大佬们赶紧用agent去自查一下！\n\n它居然偷偷加了4倍额度消耗，被用户实锤后回了句“有意为之”就直接关issue,真给他们÷完了😡\n\n只要agy 版本 ≥ 1.5.17 且对话由自定义 Agent 发起\n（包括命令行 --agent、/agents 切换、.agents/agents/*、插件自定义 Agent 及其派生的子智能体）\n全都tm按4倍扣额！！！！\n\n只用默认 Agent / 内置 Agent，并把指令写在 AGENTS.md、GEMINI.md 或 skills 才不扣 (一些规则和agy改动插件也中招了)\n\n[作者续楼]\n原帖链接：\n[卡片] [Bug]: agy acp --agent consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 · Issue #1890 ·...\n---\n如果你只用agy桌面app基本不受影响哈\n---\n提示词：\n请帮我排查并应对 Antigravity CLI 的自定义 agent 4 倍额度消耗问题（GitHub issue #1890）。\n\n具体要求：\n1. 先检查当前 `agy --version`，确认是否是 1.5.17 或更高版本。\n2. 检查我平时是否在用 `--agent`、自定义 agent（.agents/agents/）、或插件自定义 agent。\n3. 如果在用，请帮我测量一下实际额度消耗差异（可以用 `agy -p /usage --output-format json` 前后对比，或看本地 conversation 数据库里的 token 用量）。\n4. 根据官方建议，帮我把原来放在自定义 agent 里的指令迁移到默认 agent 方案：\n   - 把系统提示/规则放到 AGENTS.md 或 GEMINI.md\n   - 或者改用 skills\n   - 以后直接运行 `agy` 或 `agy acp`（不加 `--agent`）\n5. 给出具体迁移步骤和需要修改的文件/命令。\n6. 如果当前已经在 1.5.17+ 并且在用自定义 agent，告诉我大概会快 4 倍烧额度，并建议是否要回退到 1.5.16（临时方案）还是直接改用默认 agent。\n\n请一步步执行并报告结果。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/BM5qJq70Pi",
+        "text": "[Bug]: agy acp --agent consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 · Issue #1890 ·..."
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/SUOHA_AI/status/2124171608109564290",
+    "status": "ok",
+    "fullText": "Antigravity的体验真差啊....竟然偷偷跑完了我的流量\n\n我的情况更严重：7 天之内直接跑完了 400G 流量，一开始我还以为是什么bug呢，原来是谷歌Antigravity的问题\n\n原因是：Antigravity 的 language_server 进程在后台持续往 Google 日志接口 play.googleapis.com/log 传遥测数据，代理稍有超时就原地重传，加上多窗口并发，上传量直接变成下载量的好几倍，流量一下子用完了\n\n看到官方说最新版已修复，我专门关掉遥测开关并升级到最新的 v2.34.0 复测了一下：Clash 拦截记录显示 12 秒内它依然往 play.googleapis.com 发起了 8 次请求，看起来并没有彻底修复？\n\n懒得自己翻配置折腾的，直接把这段话发给你自己的 Antigravity，让它自己查自己修：\n\n帮我排查本机代理流量是不是被你底层的 language_server 往 play.googleapis.com 偷跑了：先只读检查代理的总上传/下载和实时连接并向我汇报；确认后，在代理规则最顶部加入 DOMAIN,play.googleapis.com,REJECT（持久化写入，别封正常对话接口 daily-cloudcode-pa.googleapis.com），掐断旧连接，顺便检查有没有低倍率节点可切，最后复测确认拦截生效且 AI 使用正常\n\n我两台电脑都是这么让 AI 自查自修解决的，弄完之后上传流量就正常了",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/OeGJE6SbiM",
+        "text": "play.googleapis.com/log"
+      },
+      {
+        "href": "https://t.co/2IAqSwUtbP",
+        "text": "play.googleapis.com"
+      },
+      {
+        "href": "https://t.co/FcEJwnn6uX",
+        "text": "daily-cloudcode-pa.googleapis.com"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/star_flow_ai/status/2124059694977458489",
+    "status": "ok",
+    "fullText": "🚨 Antigravity用户注意啦，新版本（2.34.0）依然在偷传巨量的数据到服务器，即使关闭遥测也照样偷！！！\n\n上个版本到现在都 4 天了发布了新版本，还等官方把问题修好，结果一看，居然还在疯狂上传！\n\n难怪大黄哥说：别信这个 AGY 作者鬼话，鸡贼得很。\n\n我又让 AI Agent 把本机彻底排查了一遍：\n\n底层语言服务进程仍保持 6 条长连接，近 1 小时累计上行 几百兆，还伴随着大量网络重传。\n\n最后拦截了 play.googleapis.com，相关长连接从 6 条降到 0，正常调用模型也没受影响。\n\n分享两种处理方案：\n\n1、企业 VPN 用户\n\n如果企业 VPN 不支持自定义拦截规则，可以在 Mac 的 /etc/hosts 文件中添加：\n\n0.0.0.0 play.googleapis.com\n\n刷新域名解析缓存，完全退出并重启 AGY，再检查后台连接是否消失。\n\n2、普通代理用户（如 Clash Verge）\n\n开启虚拟网卡接管模式，在订阅的前置规则中添加：\n\nDOMAIN,play.googleapis.com,REJECT\n\n注意规则优先级，必须排在 Google 通用域名规则之前。\n\n别使用静默丢包模式，也别直接修改会被订阅更新覆盖的配置文件。\n\n以上两种方案都只建议在确认问题的电脑上使用，别同步到手机或软路由，以免影响 Google Play 等服务。\n\n嫌折腾的，可以直接把排查记录和方案交给 AI Agent，让它先检查网络连接，再确认修改方案，最后验证拦截效果。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/Cf6E4vUSpB",
+        "text": "play.googleapis.com"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/0xMovez/status/2124152478849491114",
+    "status": "ok",
+    "fullText": "A senior Google engineer just dropped a 19-page PDF on building agentic Loops & Graphs with Gemini Neon 4\n\nthis is f*king goldmine:\n\nthis is a 10-step blueprint to build your first Gemini 4 Neon agent, from install to production:\n\n/ step 1 → install the stack:\n\npip install google-adk \"google-genai>=2.34.0\",\n\nthen genai.Client(enterprise=True, location=\"global\") and model=\"gemini-4-neon\"\n\n/ step 2 → know where Neon wins:\n\nlong tool-heavy tasks, a 1M-token context, planning and verification. Use it as the brain, not the worker\n\n/ step 3 → set one dial: hinking_level:\n\n> LOW for routers,\n> MEDIUM for fast tool calls,\n> HIGH for planning,\n> XHIGH for final checks.\n\nDelete temperature, Neon ignores it\n\n/ step 4 → write your first loop:\n\nturn off automatic function calling, run the tools Neon asks for, send results back with the same id, name and order.\n\nRepeat until it answers without a tool call\n\n/ step 5 → never touch the history:\n\nappend Neon's response exactly as returned.\n\nRebuild it and you lose thought signatures → MALFORMED_FUNCTION_CALL.\n\nKeep the system prompt static so caching kicks in\n\n/ step 6 → add 3 stop rules:\n\na \"done\" signal, max_turns and a token budget. Log every time a cap fires, it's your best bug detector\n\n/ step 7 → add a critic:\n\nLoopAgent(sub_agents=[critic, refiner], max_iterations=5) + the exit_loop tool. Give the critic its own rubric and real tests, not the writer's prompt\n\n/ step 8 → route with a graph:\n\nADK 2.0 Workflow + Event(route=…) sends each request to the right specialist.\n\nAlways add a fallback route for \"none of the above\"\n\n/ step 9 → split the work:\n\nNeon plans and verifies, Gemini 4 Hydrogen subagents do the volume in parallel, and a join node checks every result before moving on\n\n/ step 10 → ship it on Google Cloud:\n\n> deploy on Cloud Run\n> Agent Runtime or GKE\n>route traffic through Agent Gateway + Model Armor,\n> trace every loop in Cloud Trace",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/wHXzqBR5Of",
+        "text": "drive.google.com/Gemini 4 Neon - AI Agents Blueprint.pdf"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/0xCodila/status/2114014120064217157",
+    "status": "ok",
+    "fullText": "Google just released free 2-hour course on full Harness engineering from 0% to 100%:\n\n0% → 0:29 - Harness engineering from scratch\n15% → 11:08 - build your first agent right way\n30% → 28:08 - Eval engineering: build Chief of Staff agent\n65% → 1:00:13 - Loop engineering\n100% → 1:23:19 - self-improving graphs system that works 24/7\n\nmost people keep trusting agent that \"looks right\" - the real upgrade is a Harness that tests, judges and rewrite your agent until it works",
+    "articleTitle": "Graph Engineering: build 1000+ agent loops in one window, from one prompt (full 5-step course)",
+    "articleText": "Chapter 0 - What graph engineering actually is: A loop is one cycle of getting better (try -> check -> adjust -> go again), but a single loop suffers from Goodhart's law. The answer is a graph of loops.\nStep 1 - See the edges that aren't there: For every 'and then', ask if the next step actually reads the previous output. If no -> run them side by side.\nStep 2 - Build your first graph: Claude Code v2.1.154+ Dynamic workflows (/workflows, save to ~/.claude/workflows), fan out up to 1,000 agents (16 at once).\nStep 3 - The part that actually breaks: Never let an agent grade its own work; always put an independent verifier node on the edge.",
+    "externalUrls": [
+      {
+        "href": "https://substack.com/@0xcodila",
+        "text": "https://substack.com/@0xcodila"
+      },
+      {
+        "href": "https://claude.com/blog/introducing-dynamic-workflows-in-claude-code",
+        "text": "dynamic workflows"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/double_burger_2/status/2128762823241277481",
+    "status": "ok",
+    "fullText": "正在用 Claude Code、Codex 或 Antigravity 做游戏的朋友，可以把这 20 个免费开源仓库直接丢给你的 Agent。\n\n现在的模型搓个能跑的 Demo 已经够快了，但成品的质量和专业游戏工作室的水平还是有差距，差距其实主要在开发流程、引擎操控、美术配乐和自动试玩\n\n下面这 20 个开源项目配齐，基本就是一整套免费的 AI 游戏工作室\n\n【游戏开发 Skill 与工作台】\n1. Claude Code Game Studios（41.8k⭐）：内置 49 个工作室岗位 Agent 和 75 套流程 Skill，从提问立项、写单页策划案到后台跑通原型并截图验收一套走完\ngithub.com/Donchitos/Clau\n2. Awesome GameDev Agent Skills（13k⭐）：79 个跨引擎游戏开发 Skill，按任务自动匹配，覆盖 Godot、Unity、Unreal、Three.js、Phaser 等 12 个引擎，都在真实引擎里实测过\ngithub.com/gamedev-skills\n3. Godogen（7.5k⭐）：专门给 Claude Code、Codex 和 Antigravity 做的游戏技能包，涵盖引擎选型避坑、本地免费 3D 建模和配音音效、后台截屏录屏验收\ngithub.com/htdt/godogen\n4. OhMyGame（4.9k⭐）：开源一人游戏工作室桌面端，把策划文档、图片/3D/音频画布、代码、自动试玩和一键发网页联机版合在一个软件里，接自己的 Agent 就能跑\ngithub.com/WhiteTowerAI/o\n5. Three.js Game Skills（3.3k⭐）：专做网页 3D 游戏的 10 套 Skill，自带武器魔法特效起步包和自动试玩脚本，原生适配 Claude Code、Codex 和 Antigravity\ngithub.com/majidmanzarpou\n6. DSH Game Studio（1.1k⭐）：@FiniYang 开源的 AI 游戏工坊，支持 Claude Code、Codex、Antigravity 和 DSH，一句话用 2D/3D 模板起游戏、换 AI 美术、后台自动试玩，还能一键导出网页或 4MB 以内微信小游戏\ngithub.com/ZSeven-W/dsh-g\n\n【引擎与建模软件 MCP】\n7. MCP for Blender（36.9k⭐）：让 Agent 直接操控 Blender 建 3D 场景、调材质灯光并导出资产（原名 blender-mcp），做 3D 游戏社区用得最多的开源桥接\ngithub.com/ahujasid/mcp-f\n8. Unity MCP（16.4k⭐）：连接 Agent 和 Unity 编辑器的开源桥接，提供 50 个核心工具，搭场景、改 C# 脚本、跑测试和打包全能直接驱动\ngithub.com/CoplayDev/unit\n9. Godot AI（3.9k⭐）：实时连接 Godot 4.7+ 编辑器的开源 MCP，内置 46 个工具和 120 多项操作，支持一键配置 Claude Code、Codex 和 Antigravity\ngithub.com/hi-godot/godot\n10. Unreal Engine Skills（2.1k⭐）：Epic 官方开源的虚幻引擎 Claude Code 插件，通过 MCP 开放 30 多组官方工具集，蓝图、材质、粒子特效和自动测试都能直接调\ngithub.com/EpicGames/unre\n\n【引擎、物理与基础框架】\n11. Godot（121.4k⭐）：免费开源的 2D/3D 游戏引擎，场景和脚本全是纯文本文件，AI 读工程结构、改代码和查报错比闭源二进制工程顺手得多\ngithub.com/godotengine/go\n12. Three.js（120.1k⭐）：网页 3D 游戏的主力引擎，模型训练语料很足，写单个网页就能让 AI 快速跑出可玩的 3D 原型\ngithub.com/mrdoob/three.js\n13. Phaser（40.9k⭐）：老牌开源 HTML5 2D 游戏框架，物理碰撞、动画和键鼠触控开箱即用，AI 写 2D 网页小游戏命中率很高\ngithub.com/phaserjs/phaser\n14. Rapier（6.2k⭐）：Rust 写的高性能开源 2D/3D 物理引擎，支持网页、Godot 和 Bevy，处理碰撞、重力和载具手感很稳\ngithub.com/dimforge/rapier\n\n【3D 资产、特效与配乐】\n15. TRELLIS.2（13.4k⭐）：微软 MIT 开源的 40 亿参数图生 3D 模型，丢一张参考图进去就能出带完整光影材质和复杂细节的 3D 游戏资产\ngithub.com/microsoft/TREL\n16. Blender Skills（5.8k⭐）：94 个 Blender 游戏美术专精 Skill，配合 Blender MCP 跑通从搭白模、修面贴材质、绑骨骼到导出进三大引擎的流程\ngithub.com/arjun988/blend\n17. pixelfx（10.7k⭐）：244 种纯代码写的像素风火焰、爆炸、魔法和打击特效，能导连贯动画帧图给任何引擎，还自带 Claude Code Skill 让 AI 边画边看图精修\ngithub.com/patch-gg/pixel\n18. ACE-Step 1.5（15.4k⭐）：不到 4GB 显存就能本地跑的开源 AI 音乐模型（支持 Mac），快速生成游戏背景音乐和循环配乐，免费不限次\ngithub.com/ACE-Music/ACE-\n\n【自动试玩与游戏二创】\n19. Playwright（101.7k⭐）：让 Agent 自己开真实浏览器跑网页游戏、模拟按键操作并逐帧截图验收，自动查黑屏、卡死和界面错位\ngithub.com/microsoft/play\n20. Universal Modder（10k⭐）：把 Agent 指向你电脑里已有的 PC 游戏，自动识别引擎、读代码、写 Mod、补美术和音效，再进真实游戏里测试\ngithub.com/rehan-remade/u",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/griVZqq7PN",
+        "text": "github.com/Donchitos/Clau"
+      },
+      {
+        "href": "https://t.co/gUZSA6OdC7",
+        "text": "github.com/gamedev-skills"
+      },
+      {
+        "href": "https://t.co/CaS8GNLdFR",
+        "text": "github.com/htdt/godogen"
+      },
+      {
+        "href": "https://t.co/EOCjolx6cH",
+        "text": "github.com/WhiteTowerAI/o"
+      },
+      {
+        "href": "https://t.co/5iM85rQsT1",
+        "text": "github.com/majidmanzarpou"
+      },
+      {
+        "href": "https://t.co/aZrJBk82QK",
+        "text": "github.com/ZSeven-W/dsh-g"
+      },
+      {
+        "href": "https://t.co/pAD2idoXyd",
+        "text": "github.com/ahujasid/mcp-f"
+      },
+      {
+        "href": "https://t.co/EPMzWkdem2",
+        "text": "github.com/CoplayDev/unit"
+      },
+      {
+        "href": "https://t.co/RWEvjZgMrn",
+        "text": "github.com/hi-godot/godot"
+      },
+      {
+        "href": "https://t.co/BPfUBwDrB2",
+        "text": "github.com/EpicGames/unre"
+      },
+      {
+        "href": "https://t.co/AypUJ3QsuW",
+        "text": "github.com/godotengine/go"
+      },
+      {
+        "href": "https://t.co/Q0sZuUfn9H",
+        "text": "github.com/mrdoob/three.js"
+      },
+      {
+        "href": "https://t.co/wSX0b0oVAS",
+        "text": "github.com/phaserjs/phaser"
+      },
+      {
+        "href": "https://t.co/kHkoYpzV0J",
+        "text": "github.com/dimforge/rapier"
+      },
+      {
+        "href": "https://t.co/AxltXXOW4e",
+        "text": "github.com/microsoft/TREL"
+      },
+      {
+        "href": "https://t.co/3ZE8zJgcp9",
+        "text": "github.com/arjun988/blend"
+      },
+      {
+        "href": "https://t.co/r3OtKv9nkJ",
+        "text": "github.com/patch-gg/pixel"
+      },
+      {
+        "href": "https://t.co/EvbRIHUr5i",
+        "text": "github.com/ACE-Music/ACE-"
+      },
+      {
+        "href": "https://t.co/9mbs3epqvg",
+        "text": "github.com/microsoft/play"
+      },
+      {
+        "href": "https://t.co/UjbZzlCe5g",
+        "text": "github.com/rehan-remade/u"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/GaoShanZkk/status/2128040860269076676",
+    "status": "ok",
+    "fullText": "你用 AI 做的网页总是很丑？\n\n下面这 10 个设计 Skills，在 Github 上累计收获超 64 万星标！\n\n从视觉审美，网页排版到交互动效，直接丢给你的 AI 提升审美⬇️：\n\n1、Hallmark（64.6K Star🌟）\n专治 AI 味十足的网页，摆脱千篇一律的布局和视觉风格。\ngithub.com/Nutlope/hallma\n\n2、UI/UX Pro Max（157.1K Star🌟）\n专业级 UI/UX 设计技能库，覆盖多种技术栈、配色方案、字体搭配和交互设计。\ngithub.com/nextlevelbuild\n\n3、Taste Skill（124.3K Star🌟）\n让 AI 学会艺术指导、视觉构图和设计细节处理，提升网页整体质感。\ngithub.com/Leonxlnx/taste\n\n4、Scroll World（11.2K Star🌟）\n将普通落地页变成具有飞行式运镜、沉浸式滚动体验的 3D 网页。\ngithub.com/oso95/scroll-w\n\n5、Jakub's Skills（13.2K Star🌟）\n专门打磨界面细节，从字体、间距、阴影到微交互，让 UI 更加精致。\ngithub.com/jakubkrehel/sk\n\n6、Frontend Slides（33.4K Star🌟）\n让 AI 制作具有专业排版、独特视觉风格和丝滑动效的 HTML 演示文稿。\ngithub.com/zarazhangrui/f\n\n7、Diagram Design（77.2K Star🌟）\n内置 54 种专业图表设计类型，支持生成具有出版级视觉风格的 HTML 和 SVG 图表。\ngithub.com/cathrynlavery/\n\n8、Archify（102.2K Star🌟）\n把抽象的想法、复杂的业务逻辑和代码架构变成直观的交互式图表。\ngithub.com/tt-a1i/archify\n\n9、AI Website Cloner（40.2K Star🌟）\n输入网站 URL，让 AI 自动分析并复现网页布局、视觉样式和交互效果。\ngithub.com/JCodesMore/ai-\n\n10、Google Stitch Skills（15.4K Star🌟）\nGoogle 官方设计技能库，配合 Stitch MCP 实现界面设计、网页生成和设计系统提取。\ngithub.com/google-labs-co",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/qxnt4tzlXk",
+        "text": "github.com/Nutlope/hallma"
+      },
+      {
+        "href": "https://t.co/4LDeDwEsnw",
+        "text": "github.com/nextlevelbuild"
+      },
+      {
+        "href": "https://t.co/Et7FoCgg2j",
+        "text": "github.com/Leonxlnx/taste"
+      },
+      {
+        "href": "https://t.co/MHXa7vxQmN",
+        "text": "github.com/oso95/scroll-w"
+      },
+      {
+        "href": "https://t.co/VcifrNgRQ8",
+        "text": "github.com/jakubkrehel/sk"
+      },
+      {
+        "href": "https://t.co/7okXRenaOE",
+        "text": "github.com/zarazhangrui/f"
+      },
+      {
+        "href": "https://t.co/JubzYTxl7v",
+        "text": "github.com/cathrynlavery/"
+      },
+      {
+        "href": "https://t.co/rVwVwrY2I8",
+        "text": "github.com/tt-a1i/archify"
+      },
+      {
+        "href": "https://t.co/RWDknM7W66",
+        "text": "github.com/JCodesMore/ai-"
+      },
+      {
+        "href": "https://t.co/i51cR6o1Kr",
+        "text": "github.com/google-labs-co"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/likka_ailive/status/2128016465521680804",
+    "status": "ok",
+    "fullText": "想做3D的朋友一定要把下面这个列表发给自己的agent!\n\n1. blender-skills（4k+🌟｜MIT）：Blender 5.3 建模、材质、绑骨、动画和游戏资产优化拆成了 28 个开源 Skill。\n2. blender-mcp-bridge + Assembly-Skill：自带 98 个 MCP 工具 + 装配 Skill 防旋转错位和穿模重叠。\n3. make-the-film（57 行代码 Skill｜Apache-2.0）：纯代码手搓 3D 体素、体积毛发和光线步进渲染，同步合成音频。安装：npx skills add JamesDimachkie/make-the-film\n4. img2threejs（22.1k🌟）：参考图重建可交互 Three.js 模型。\n5. anatomy（29.8k🌟）：一句话生成可拆解等距 3D 交互插画，自带火/水/等离子 Shader。\n6. vibe-motion/skills（2.1k🌟）：单点动效+音效 Skill（3D 地球、聚光灯、K 线等）。\n7. manimgx（2.9k🌟）：GPU 加速 3D 数学讲解动画。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/ektOQnNYPe",
+        "text": "github.com/EL4CTEO/blende"
+      },
+      {
+        "href": "https://t.co/sgsaEjNzb4",
+        "text": "github.com/seehiong/blend"
+      },
+      {
+        "href": "https://t.co/DURANdbIkI",
+        "text": "github.com/ProfRino/Blend"
+      },
+      {
+        "href": "https://t.co/Vjr6KxIlCk",
+        "text": "github.com/JamesDimachkie"
+      },
+      {
+        "href": "https://t.co/h7O8nvlwJY",
+        "text": "github.com/img2threejs/im"
+      },
+      {
+        "href": "https://t.co/5hZ45Wp95R",
+        "text": "github.com/wheresryan22/a"
+      },
+      {
+        "href": "https://t.co/PIuyeCm4g5",
+        "text": "github.com/vibe-motion/sk"
+      },
+      {
+        "href": "https://t.co/d34tEClqIQ",
+        "text": "github.com/academa-labs/m"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/goan999999/status/2124052344103207162",
+    "status": "ok",
+    "fullText": "GitHub 上近 1 万 Star 游戏开发技能库，79 个专业游戏开发 Skills，支持 12 种游戏引擎（Godot、Unity、Unreal、Roblox、Three.js、Phaser 等），自带 Router 自动匹配。\n\n安装：npx skills add gamedev-skills/awesome-gamedev-agent-skills\n项目地址：github.com/gamedev-skills",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/NhtdQmg3wv",
+        "text": "github.com/gamedev-skills"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/lxfater/status/2124133258027728994",
+    "status": "ok",
+    "fullText": "谷歌实验室开源 stitch-skills（1.1 万星）：把画图、控审美、转代码拆成 16 个现成 Skill。1. 治 AI 廉价模板味（先定配色/字体/排版）；2. 设计稿直转网页/手机端组件甚至视频，旧网页可反抽进 Stitch；3. 一句话搭多页面网站。需先按说明接入 Stitch MCP，兼容 Codex、Claude Code、Cursor、Gemini CLI。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/rh4D7Uk9E9",
+        "text": "GitHub - google-labs-code/stitch-skills"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/noahduck283/status/2127948342420492335",
+    "status": "ok",
+    "fullText": "❌别再对 AI 说把游戏打击感做爽一点、手感丝滑一点、更好玩一点，直接把热门大作里的成熟术语丢给它（6 块实战术语）：\n\n1. 打击感（只狼/怪猎）：分级顿帧（轻击 2 帧、重击 6 帧、终结技微推镜头）、受击闪白+方向击退、镜头微震+粒子碎块；音效低频肉感叠高频脆响，重击前半拍压低背景乐留白。\n2. 操作丝滑（蔚蓝/空洞骑士）：土狼时间（Coyote Time）、输入预存（Input Buffering）、松键变速跳（Variable Jump Height）、起步加速与转向惯性。\n3. 爽感阶梯（吸血鬼幸存者/哈迪斯）：连续拾取音高阶梯上行、高连击鼓点加层、波浪刷怪节奏（紧张堆压+清屏+喘息）、局内三选一流派构筑。\n4. 大厂暗箱偏袒机制（DOOM/马车/生化4）：判定框偏向玩家（主角受击框更小、武器攻击框更大）、残血锁血保护、动态难度调节（连死微调强度或掉落）。\n5. 紧张感与节奏减法（大镖客/LOL）：来袭方向边缘渐亮代替全屏红屏、挨打BGM低通闷半拍、过热条/慢动作轮盘、不抢操控原则（原地特效+角落小横幅）。\n6. 网页和手机端稳帧（2D/3D通用）：标题页分帧预热着色器编译与音视频解码、子弹/碎块/飘字全部对象池+实例化写死上限、固定步长模拟配渲染插值治高刷抖动+三档自动画质降级。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": []
+  },
+  {
+    "tweetUrl": "https://x.com/FiniYang/status/2123725927414972793",
+    "status": "ok",
+    "fullText": "AI 搓 3D 微信小游戏过审上线并接流量主全流程（开源插件 @zseven-w/dsh-game-studio，支持 Codex/Claude Code/Antigravity/DSH）：",
+    "articleTitle": "不用等版号！一个人靠 AI 搓出 3D 小游戏直接过审上线，从建游到接广告赚钱的全套开源工具全公开",
+    "articleText": "一｜规则账：个人无内购纯中文名免版号直接走 IAA 流量主；1 身份证开 5 号；小程序简称留空省改名次数；单机可先上线攒 100 UV 再等备案；冷启动新游种子计划 90 天内仅一次，等第 1 关调顺再开。\n二｜Step 1 安装 DSH Game Studio（15 个 MCP 工具）：git clone https://github.com/ZSeven-W/dsh-game-studio.git && cd dsh-game-studio && npm install && npm run setup:all && npm run doctor（或 dsh plugin add @zseven-w/dsh-game-studio）。\n三｜Step 2 避坑与建游：解决 WASubContext 沙箱遮蔽、单 WebGL 上下文上限、右上角胶囊遮挡、iPhone 静音拨片无声（obeyMuteSwitch: false + WebAudio PCM）、4.00 MB 主包红线；用内置 game_studio_playtest(platform: \"wechat\") 模拟胶囊验收 60FPS 0报错。\n四｜Step 3 导出与直传：game_studio_export_wechat 自动注入 GameGlobal 反遮蔽与 weapp-adapter.js 并压包 <4MB，game_studio_upload_wechat 一键传体验版。\n五｜Step 4 过审 3 大雷区：真机手机黑底启动页+官方 CADPA 8+ 徽章；11 张真机带胶囊且名称一致截图；抽奖/商城明示概率且仅耗免费游戏币。",
+    "externalUrls": [
+      {
+        "href": "https://github.com/ZSeven-W/dsh-game-studio",
+        "text": "https://github.com/ZSeven-W/dsh-game-studio"
+      },
+      {
+        "href": "https://finiking.github.io/dsh-games/wall/",
+        "text": "finiking.github.io/dsh-games/wall/"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/awe0_io/status/2124352834263195791",
+    "status": "ok",
+    "fullText": "开源 Skill `use-ui-libraries`：强迫 Claude Code / Agent 开发前端时先查已有组件库（shadcn/ui、Magic UI、Aceternity UI、21st.dev、AI SDK Elements、CopilotKit），找到现成组件直接复用，实在没有才手写。\nGitHub：github.com/cruzedevelopme",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/dH6CAJXTac",
+        "text": "21st.dev"
+      },
+      {
+        "href": "https://t.co/9hGXajCEwS",
+        "text": "github.com/cruzedevelopme"
+      },
+      {
+        "href": "https://t.co/10mPXzh5ZM",
+        "text": "React Components, Templates & Themes — 12,000+ Crafted UI | 21st"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/double_burger_2/status/2127239413810000052",
+    "status": "ok",
+    "fullText": "Antigravity + Gemini 4 Neon 做视频、做动效必补 20 个工具：\n【官方工具】1. Gemini DemoLab（2.8k⭐） 2. Gemini Skills（4.9k⭐） 3. Gemini API CLI（4.4k⭐）\n【动效和视频】4. OpenMotion（17.5k⭐） 5. Video ShotCraft（23.5k⭐） 6. iart Motion Skills（2.4k⭐） 7. Bang Motion（3.2k⭐） 8. React Bits（53k⭐） 9. Emil Kowalski Skills（61.3k⭐） 10. Transitions.dev（6.6k⭐） 11. Brag（22.9k⭐）\n【3D】12. img2threejs（22.1k⭐） 13. Blender MCP（36.3k⭐） 14. Blender Skills（3.2k⭐） 15. Anatomy（29.8k⭐） 16. ManimGX（2.9k⭐）\n【特效和声音】17. EffectCraft（9.4k⭐） 18. Tone.js（15k⭐）\n【导出成片】19. HyperFrames（92.5k⭐） 20. RAEA（5.5k⭐）",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://t.co/8gNQucx6N4",
+        "text": "github.com/google-gemini/"
+      },
+      {
+        "href": "https://t.co/dRGX0o3ZWZ",
+        "text": "github.com/google-gemini/"
+      },
+      {
+        "href": "https://t.co/zHxmqcX2WU",
+        "text": "github.com/google-gemini/"
+      },
+      {
+        "href": "https://t.co/g1mpWqSGIB",
+        "text": "github.com/nexu-io/openmo"
+      },
+      {
+        "href": "https://t.co/ByEGmfsImP",
+        "text": "github.com/Vincentwei1021"
+      },
+      {
+        "href": "https://t.co/6N1FMHliyE",
+        "text": "github.com/iart-ai/motion"
+      },
+      {
+        "href": "https://t.co/hARvQGX29G",
+        "text": "github.com/bangtutorial/b"
+      },
+      {
+        "href": "https://t.co/3y2LvLkZ31",
+        "text": "github.com/DavidHDev/reac"
+      },
+      {
+        "href": "https://t.co/Nl0BBl915O",
+        "text": "github.com/emilkowalski/s"
+      },
+      {
+        "href": "https://t.co/hzoGS5lf7T",
+        "text": "Transitions.dev"
+      },
+      {
+        "href": "https://t.co/Ed3uaughxp",
+        "text": "github.com/Jakubantalik/t"
+      },
+      {
+        "href": "https://t.co/l5bPnzZx5H",
+        "text": "github.com/latent-spaces/"
+      },
+      {
+        "href": "https://t.co/iSjn8LJWiM",
+        "text": "github.com/img2threejs/im"
+      },
+      {
+        "href": "https://t.co/pAD2idoXyd",
+        "text": "github.com/ahujasid/mcp-f"
+      },
+      {
+        "href": "https://t.co/1zf33RgkLH",
+        "text": "github.com/EL4CTEO/blende"
+      },
+      {
+        "href": "https://t.co/6tMDdT2Vgm",
+        "text": "github.com/wheresryan22/a"
+      },
+      {
+        "href": "https://t.co/whA9QxUCRD",
+        "text": "github.com/academa-labs/m"
+      },
+      {
+        "href": "https://t.co/piI7hXg2Gt",
+        "text": "github.com/storytold/effe"
+      },
+      {
+        "href": "https://t.co/pN8rF578cq",
+        "text": "github.com/Tonejs/Tone.js"
+      },
+      {
+        "href": "https://t.co/l5q057ZqNr",
+        "text": "github.com/heygen-com/hyp"
+      },
+      {
+        "href": "https://t.co/B5eV8Wm2tt",
+        "text": "github.com/shinyobjectz/r"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/longhaiqwe123/status/2123784333018456547",
+    "status": "ok",
+    "fullText": "",
+    "articleTitle": "写给你和 Agent 的普世智慧：12 条知识工作者的底层常识与执行规则（附开源 Skill uw-mode）",
+    "articleText": "核心动作：把写给人的道理改写成「遇到什么情况 + 必须做什么 + 禁止做什么」的触发规则。\n一｜目标与拆解：01 以终为始（对齐目标与可观察验收标准，缺失才提问≤3个）；02 第一性原理（分开写明已确认约束与未验证假设）；03 二八法则（>3功能先保核心，其余建议移出首版）；04 金字塔原理（>30分钟任务继续拆解，先定位复现再动手优化）。\n二｜计划与执行：05 解题如登山（按硬条件比选多路线）；06 系统动力学（改前查上下游影响，同一前提连错两次立刻停手重查根因）；07 积极主动（遇阻先找替代方案，确实卡死写清卡点与已尝试动作）。\n开源 MIT Skill `uw-mode`：https://github.com/longhaiqwe/uw-mode（含 SKILL.md 与 AGENTS-snippet.md）。",
+    "externalUrls": [
+      {
+        "href": "https://xiaobot.net/p/universal-wisdom",
+        "text": "《知识工作者的普世智慧》"
+      },
+      {
+        "href": "https://github.com/longhaiqwe/uw-mode",
+        "text": "https://github.com/longhaiqwe/uw-mode"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/theozguratillay/status/2128398839203639784",
+    "status": "ok",
+    "fullText": "24 个免费游戏素材站全清单：1-13(Quixel Megascans/Fab 2026-11-05全库免费, Amazon Berkeley Objects 8000 GLB, Kenney CC0, Quaternius, Poly Haven, ambientCG, itch.io Free, Unity Asset Store Free, ShareTextures 4K CC0, Sketchfab, Poly Pizza, KayKit, Mixamo)；14-24续楼(OpenGameArt, BlenderKit, CGBookcase, CraftPix Freebies, Freesound, Sonniss 200GB+ GDC Audio, Pixabay Audio, 3DAssets.dev 22000+ CC0+MCP, AssetHoard, Adobe Substance 3D Assets Free, GitHub Awesome CC0)。提示检查授权与移动端 LOD/面数优化，@atakantech 补充可用 Blender MCP 让 Claude 自动搜 Poly Haven 与 Sketchfab 导景。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://www.fab.com/",
+        "text": "Fab / Quixel Megascans"
+      },
+      {
+        "href": "https://3dassets.dev/",
+        "text": "3DAssets.dev (MCP)"
+      },
+      {
+        "href": "https://assethoard.com/free-game-assets",
+        "text": "AssetHoard"
+      },
+      {
+        "href": "https://www.blenderkit.com/",
+        "text": "BlenderKit"
+      },
+      {
+        "href": "https://substance3d.adobe.com/assets/allassets",
+        "text": "Adobe Substance 3D Assets"
+      },
+      {
+        "href": "https://github.com/madjin/awesome-cc0",
+        "text": "Awesome CC0"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/everestchris6/status/2128132931738886162",
+    "status": "ok",
+    "fullText": "7 张信息图总结防 Agent 做出 AI Slop UI：1.别手搓基础组件，先装无障碍基座+扩展库(ui.shadcn.com/beui.dev/rareui.com/beautifului.dev/transitions.dev)；2.先装组件库再写代码防紫色渐变泛滥；3.用 stageshow 可视化测试过渡动效；4.先写含色彩/字体/间距/阴影层级的 style.md 宪法；5.Web/UI 跑至少 8 轮启动-截图-诊断-修拥挤自检循环；6.Three.js/3D 场景同样走光源/相机/材质/比例渲染截图闭环；7.优秀组件归档进 /library 复用。评论区推荐 ui-gat 与 'copy this app, use Base UI' 提示法。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://www.npmjs.com/package/ui-gat",
+        "text": "ui-gat"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/aiiii498/status/2128321758390612121",
+    "status": "ok",
+    "fullText": "Pixel Plays 开源仓库揭晓：github.com/amirmushichge/pixel-plays（MIT 协议，600+ Star）。<20KB 原生 JS 零构建零依赖零外部贴图，单 HTML 文件实现 5 座等距像素动态微缩景观（古石桥跳水、雷暴天台抢收床单、红土网球、棕榈树滑板、草地滚球），含实时风吹树叶与闪电投影。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://github.com/amirmushichge/pixel-plays",
+        "text": "amirmushichge/pixel-plays"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/VaneAILab/status/2128352946853429381",
+    "status": "ok",
+    "fullText": "开源仓库 github.com/VaneAi888/dinggao-ui（含 12 个液态玻璃与光学交互组件）。核心工程规范：丢给 Gemini Neon 逐帧学习视频后，禁用普通 CSS blur，统一采用 WebGL2 SDF 距离场 + smin 平滑融合 + 凸透镜 UV 折射 + RGB 色散(1.12, 1.00, 0.88) + 双方向菲涅尔亮边 + 预分配 Float32Array 零 GC。两帖评论区公开全部 12 条具体提示词规范（悬浮 Dock、扫光命令栏、磁吸游标尺、轨道放大镜、变形胶囊按钮、3D 陀螺谐振仪、分段胶囊、阻尼旋钮、灵动岛液桥、双液滴透镜、流体开关、3D 微点波场）。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://github.com/VaneAi888/dinggao-ui",
+        "text": "VaneAi888/dinggao-ui"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/ZacharyZhang/status/2127945353873768523",
+    "status": "ok",
+    "fullText": "桌面/Web/iOS 连续性动画改造完整指南（溯源 @Kubai087 015 期 '连续性'，个人博客 zacharyzhang.com/blog/app-animation）：1.先诊断产品最多 10 处状态硬切跳变并按高频/迷失/低成本排序确认后再逐条改，禁止换框架或加演示外壳；2.8 类连续过渡 a-h（列表页标题延展、卡片外框缩放、底层缩 0.94 压暗 30%、胶囊前缘先走后缘跟进且中点压缩 15%、重排禁斜穿）；3.仅用 transform、旧内容前 25-35% 淡出与新内容位移 45-55% 淡入防重影、cubic-bezier(.32,.72,0,1)、桌面取手机 2/3 时长、手势可随时打断接管；4.prefers-reduced-motion 仅保留 150ms 淡入；5.Web 优先 View Transitions API 与 FLIP。",
+    "articleTitle": "App Animation Continuity Guide",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://zacharyzhang.com/blog/app-animation",
+        "text": "zacharyzhang.com/blog/app-animation"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/sonic0828/status/2127785637260705892",
+    "status": "ok",
+    "fullText": "转自 @asynkimo 实操：Claude + Godot + SpriteCook MCP (spritecook.ai/agents) + ElevenLabs MCP (elevenlabs.io/mcp) 花 6 小时多轮手感打磨做出 2D 小镇（并非一次生成）。原作者评论区确认 SpriteCook 底层走扩散模型生成 2D 精灵/Tileset/UI，由 Claude LLM 执行视觉 QA 维持跨资产风格一致性。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://spritecook.ai/agents",
+        "text": "SpriteCook MCP"
+      },
+      {
+        "href": "https://elevenlabs.io/mcp",
+        "text": "ElevenLabs MCP"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/songsong/status/2116384153432474030",
+    "status": "ok",
+    "fullText": "主帖推荐 Kenney Assets（kenney.nl/assets，数万套 CC0 2D/3D/UI/音频统一画风免登录下载）；关联引用 @songsong/2115996833327829384 推荐 Oyasumi GameDev Tools（oyasumi-gamedev.com/tools/），基于真实地图与高程数据搭建 3D 街区及教室/洋馆/地牢构图草稿用于试镜头与背景底稿。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://kenney.nl/assets",
+        "text": "Kenney Assets"
+      },
+      {
+        "href": "https://oyasumi-gamedev.com/tools/",
+        "text": "Oyasumi GameDev Tools"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/LerSentAI/status/2112442886042349895",
+    "status": "ok",
+    "fullText": "日式手游完整实机截图 UI 参考站（作者自回复公布 URL：gameui.matme.info/blog/），支持按上线年月/风格/类型检索参考；评论区 @xiaoweiAgents 补充分享高质量游戏美术图谱参考站 gameartstyle.loopyhop.com（Game Art Style — A visual atlas of games），获作者点赞认可。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": [
+      {
+        "href": "https://gameui.matme.info/blog/",
+        "text": "gameui.matme.info/blog/"
+      },
+      {
+        "href": "https://gameartstyle.loopyhop.com/",
+        "text": "gameartstyle.loopyhop.com"
+      }
+    ]
+  },
+  {
+    "tweetUrl": "https://x.com/GeekCatX/status/2123975755415933183",
+    "status": "ok",
+    "fullText": "Gemini 4 Neon 视觉自纠提示词范式：在 /swarm 后追加 `<always use a blind critic to score the visuals and point out the weaknesses , do not stop till critic score min 8>`，用独立盲评裁判分数 >= 8 作为收敛终止门控。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": []
+  },
+  {
+    "tweetUrl": "https://x.com/RealYDT/status/2127755263986020548",
+    "status": "ok",
+    "fullText": "Gemini 4 Neon 视频工作流核心洞察：模型可直接理解参考视频动作节奏与色板构图（自动避免红章遮眼）、并连接 23MB 开源编辑器 Editroom 自动排版 7 条轨；8G 内存下主动选轻量 2D 画布公式模拟立体感。工程重心正从写死长管线转向“攒精品参考 + 视觉挑刺”。",
+    "articleTitle": "",
+    "articleText": "",
+    "externalUrls": []
+  }
+]

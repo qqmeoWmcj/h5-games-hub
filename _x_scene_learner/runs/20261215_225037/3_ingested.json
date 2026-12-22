@@ -1,0 +1,216 @@
+{
+  "stage": "3_ingest",
+  "run_id": "20261215_225037",
+  "ingested_at": "2026-12-15T22:50:48+08:00",
+  "new_knowledge_count": 3,
+  "new_visual_count": 0,
+  "duplicate_blocked_at_ingest": 0,
+  "total_knowledge_entries": 4,
+  "total_visual_items": 0,
+  "new_entries": [
+    {
+      "entry_id": "KB-9417D718",
+      "source_url": "https://x.com/UnrealEngine/status/2126330724978741432",
+      "author": "Unreal Engine (@UnrealEngine)",
+      "fetched_at": "2026-12-15T22:50:46+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「工具插件与管线效率」做法：Nocturne is a macabre personal 3D Environment project in UE5 from 3D Environment Artist Quim Vila. The piece was used as a means with which the artist could improve their stylized…",
+      "keywords": [
+        "environment art",
+        "3d environment",
+        "workflow",
+        "stylized",
+        "unreal",
+        "ue5"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-9417D718",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-9417D718",
+            "track": "scifi_megastructures",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「工具插件与管线效率」做法：Nocturne is a macabre personal 3D Environment project in UE5 from 3D Environment Artist Quim Vila. The piece was used as a means with which the artist could improve their stylized…",
+            "keywords": [
+              "environment art",
+              "3d environment",
+              "workflow",
+              "stylized",
+              "unreal",
+              "ue5"
+            ],
+            "source_url": "https://x.com/UnrealEngine/status/2126330724978741432",
+            "author": "Unreal Engine (@UnrealEngine)"
+          },
+          "rationale": "来自 Unreal Engine (@UnrealEngine) 的 工作流分享，可复用到 unreal 管线",
+          "source_url": "https://x.com/UnrealEngine/status/2126330724978741432",
+          "author": "Unreal Engine (@UnrealEngine)",
+          "entry_id": "KB-9417D718"
+        }
+      ],
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": "2126330724978741432",
+      "content_fingerprint": "330ce4c720963ac25a4ea9d7",
+      "image_fingerprint": null,
+      "published_raw": "November 27, 2026",
+      "external_links": [
+        "https://t.co/W630DJDOrW"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_225037"
+    },
+    {
+      "entry_id": "KB-4DC50588",
+      "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+      "author": "Kirk Borne (@KirkDBorne)",
+      "fetched_at": "2026-12-15T22:50:47+08:00",
+      "asset_type": "教程长帖",
+      "what_i_want": "提取其「布光与大气纵深」做法：Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: from @PacktPublishing pic.twitter.com/qMgQcCanul — K…",
+      "keywords": [
+        "lighting",
+        "unreal",
+        "ue5",
+        "guide"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-4DC50588",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-4DC50588",
+            "track": "scifi_megastructures",
+            "asset_type": "教程长帖",
+            "takeaway": "提取其「布光与大气纵深」做法：Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: from @PacktPublishing pic.twitter.com/qMgQcCanul — K…",
+            "keywords": [
+              "lighting",
+              "unreal",
+              "ue5",
+              "guide"
+            ],
+            "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+            "author": "Kirk Borne (@KirkDBorne)"
+          },
+          "rationale": "来自 Kirk Borne (@KirkDBorne) 的 教程长帖，可复用到 unreal 管线",
+          "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+          "author": "Kirk Borne (@KirkDBorne)",
+          "entry_id": "KB-4DC50588"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_scifi_megastructures",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深」做法：Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: from @PacktPublishing pic.twitter.com/qMgQcCanul — K…",
+          "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+          "author": "Kirk Borne (@KirkDBorne)",
+          "entry_id": "KB-4DC50588"
+        }
+      ],
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": "2127258815716614408",
+      "content_fingerprint": "fb9d1c6d9184b940b757cf29",
+      "image_fingerprint": null,
+      "published_raw": "November 30, 2026",
+      "external_links": [
+        "https://t.co/CmrHQlxl8e",
+        "https://t.co/qMgQcCanul"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_225037"
+    },
+    {
+      "entry_id": "KB-DACEF00A",
+      "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+      "author": "Flat (@Flat00829978)",
+      "fetched_at": "2026-12-15T22:50:48+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「工具插件与管线效率」做法：Mocap > Blender > UE5 workflow has worked out, at least for now. I still need to finish the character UV unwrapping and texturing, as well as the draft motion creation and camera…",
+      "keywords": [
+        "workflow",
+        "ue5",
+        "blender",
+        "unreal"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-DACEF00A",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-DACEF00A",
+            "track": "scifi_megastructures",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「工具插件与管线效率」做法：Mocap > Blender > UE5 workflow has worked out, at least for now. I still need to finish the character UV unwrapping and texturing, as well as the draft motion creation and camera…",
+            "keywords": [
+              "workflow",
+              "ue5",
+              "blender",
+              "unreal"
+            ],
+            "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+            "author": "Flat (@Flat00829978)"
+          },
+          "rationale": "来自 Flat (@Flat00829978) 的 工作流分享，可复用到 unreal 管线",
+          "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+          "author": "Flat (@Flat00829978)",
+          "entry_id": "KB-DACEF00A"
+        },
+        {
+          "section": "engine_workflows",
+          "subsection": "blender",
+          "key": "blender_KB-DACEF00A",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-DACEF00A",
+            "track": "scifi_megastructures",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「工具插件与管线效率」做法：Mocap > Blender > UE5 workflow has worked out, at least for now. I still need to finish the character UV unwrapping and texturing, as well as the draft motion creation and camera…",
+            "keywords": [
+              "workflow",
+              "ue5",
+              "blender",
+              "unreal"
+            ],
+            "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+            "author": "Flat (@Flat00829978)"
+          },
+          "rationale": "来自 Flat (@Flat00829978) 的 工作流分享，可复用到 blender 管线",
+          "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+          "author": "Flat (@Flat00829978)",
+          "entry_id": "KB-DACEF00A"
+        }
+      ],
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "engines": [
+        "unreal",
+        "blender"
+      ],
+      "x_status_id": "2131404576209371537",
+      "content_fingerprint": "201a52411edb222afa35a393",
+      "image_fingerprint": null,
+      "published_raw": "December 11, 2026",
+      "external_links": [
+        "https://t.co/4di2Fw8PZ8"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261215_225037"
+    }
+  ],
+  "new_visuals": []
+}

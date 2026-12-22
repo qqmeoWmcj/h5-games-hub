@@ -1,0 +1,61 @@
+{
+  "stage": "3_ingest",
+  "run_id": "20261217_160953",
+  "ingested_at": "2026-12-17T16:10:22+08:00",
+  "new_knowledge_count": 1,
+  "new_visual_count": 0,
+  "duplicate_blocked_at_ingest": 0,
+  "total_knowledge_entries": 24,
+  "total_visual_items": 0,
+  "new_entries": [
+    {
+      "entry_id": "KB-77CA9BC8",
+      "source_url": "https://www.artstation.com/artwork/AokZv5",
+      "author": "www.artstation.com",
+      "fetched_at": "2026-12-17T16:10:16+08:00",
+      "asset_type": "教程长帖",
+      "what_i_want": "提取其「体量关系与模块化构图」做法：Marketplace Spring Fling SaleShop Now - [ArtStation Logo]( - [ArtStation Logo]( - Explore - [Gallery]( - [Blogs]( - [Magazine]( - Learn - [Learning]( - [Challenges]( - [Schools an…",
+      "keywords": [
+        "ruins",
+        "unreal"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "unreal",
+          "key": "unreal_KB-77CA9BC8",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-77CA9BC8",
+            "track": "scifi_megastructures",
+            "asset_type": "教程长帖",
+            "takeaway": "提取其「体量关系与模块化构图」做法：Marketplace Spring Fling SaleShop Now - [ArtStation Logo]( - [ArtStation Logo]( - Explore - [Gallery]( - [Blogs]( - [Magazine]( - Learn - [Learning]( - [Challenges]( - [Schools an…",
+            "keywords": [
+              "ruins",
+              "unreal"
+            ],
+            "source_url": "https://www.artstation.com/artwork/AokZv5",
+            "author": "www.artstation.com"
+          },
+          "rationale": "来自 www.artstation.com 的 教程长帖，可复用到 unreal 管线",
+          "source_url": "https://www.artstation.com/artwork/AokZv5",
+          "author": "www.artstation.com",
+          "entry_id": "KB-77CA9BC8"
+        }
+      ],
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "engines": [
+        "unreal"
+      ],
+      "x_status_id": null,
+      "content_fingerprint": "e8d41aeec3d08990d6172caa",
+      "image_fingerprint": "1b6c6bea5ca6760cac340d35",
+      "published_raw": null,
+      "external_links": [],
+      "ai_slop_warnings": [],
+      "run_id": "20261217_160953"
+    }
+  ],
+  "new_visuals": []
+}

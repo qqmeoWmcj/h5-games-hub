@@ -1,0 +1,79 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261215_230406",
+  "started_at": "2026-12-15T23:04:06+08:00",
+  "finished_at": "2026-12-15T23:04:28+08:00",
+  "since_timestamp": "2026-12-15T23:01:09+08:00",
+  "track_id": "ancient_ruins_temples",
+  "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:80.lv OR site:gamesartist.co.uk (ruins OR temple OR monumental) environment breakdown"
+  ],
+  "credits_estimated": 3,
+  "firecrawl_remaining_credits": 978,
+  "items": [
+    {
+      "source_url": "https://gamesartist.co.uk/the-last-vow",
+      "domain": "gamesartist.co.uk",
+      "is_x": false,
+      "x_status_id": null,
+      "author": "gamesartist.co.uk",
+      "author_url": "",
+      "title": "The Last Vow",
+      "snippet": "# The Last Vow\n### Alireza Fadaei\n#### Introduction\n![Character_Mid](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_Mid.jpg)\n\n![alireza-fadaei-07](https://gamesartist.co.uk/wp-content/uploads/2026/12/alireza-fadaei-07.jpg)\n\n![alireza-fadaei-05](https://gamesartist.co.uk/wp-content/uploads/2026/12/alireza-fadaei-05.jpg)\n\n![alireza-fadaei-10](https://gamesartist.co.uk/wp-content/uploads/2026/12/alireza-fadaei-10.jpg)\n\n![alireza-fadaei-11](https://gamesartist.co.uk/wp-content/uploads/2026/12/alireza-fadaei-11.jpg)\n\n![alireza-fadaei-20](https://gamesartist.co.uk/wp-content/uploads/2026/12/alireza-fadaei-20.jpg)\n\n![alireza-fadaei-12](https://gamesartist.co.uk/wp-content/uploads/2026/12/alireza-fadaei-12.jpg)\n\n![Concept](https://gamesartist.co.uk/wp-content/uploads/2026/12/Concept.jpg)\n\n![Character_Full](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_Full.jpg)\n\n![Reference](https://gamesartist.co.uk/wp-content/uploads/2026/12/Reference.jpg)\n\n- ZBrush: Sculpting, high-poly modeling, and adding details.\n- Marmoset Toolbag: Checking texture quality.\n- Unreal Engine 5: Final rendering, lighting, and scene presentation.\n\n![Character_Blockout](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_Blockout.jpg)\n\n**High Poly**\n\n![Character_-Dragons](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_-Dragons.jpg)\n\n**Low Poly**\n\n![Character_-Uv](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_-Uv.jpg)\n\n![Character_-Bake](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_-Bake.jpg)\n\n![Character_-Texture](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_-Texture.jpg)\n\n![Character_-Face_Texture](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_-Face_Texture.jpg)\n\n![Character_-Armour_Texture](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_-Armour_Texture.jpg)\n\n![Character_-Pose](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_-Pose.jpg)\n\n![Character_-Braids](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_-Braids.jpg)\n\n![Character_-Light](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_-Light.jpg)\n\n_However, increasing the Bounds Scale is still necessary for the final render._\n\n![Character_-Bounds](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_-Bounds.jpg)\n\n![Character_Conclusion](https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_Conclusion.jpg)\n\n## Read more articles\n[![tatiana-devos-beauty](https://gamesartist.co.uk/wp-content/uploads/2023/01/tatiana-devos-beauty.jpg)\\\n\\\n25th January 2023 \\\n\\\n**Stylized Medieval House**\\\n\\\nEnvironment Breakdown \\\n\\\nTatiana Devos](https://gamesartist.co.uk/stylized-medieval-house/)\n\n[![GAMES_ARTIST_THUMB_ARTEMSHAPRIO-scaled](https://gamesartist.co.uk/wp-content/uploads/2025/01/GAMES_ARTIST_THUMB_ARTEMSHAPRIO-2048x1105.jpg)\\\n\\\n26th January 2025 \\\n\\\n**Chimera**\\\n\\\nCharacter Breakdown \\\n\\\nArtem Shapiro](https://gamesartist.co.uk/chimera/)\n\n[![sphere14-1024x1024-1](https://gamesartist.co.uk/wp-content/uploads/2021/03/sphere14-1024x1024-1.jpg)\\\n\\\n03rd March 2021 \\\n\\\n**Church Wall Trim**\\\n\\\nMaterial Breakdown \\\n\\\nMax Kutsenko](https://gamesartist.co.uk/church-wall-trim/)\n\n[![nikita-nikolenko-untitled-camera-6-003](https://gamesartist.co.uk/wp-content/uploads/2026/08/nikita-nikolenko-untitled-camera-6-003.jpg)\\\n\\\n23rd August 2026 \\\n\\\n**Sledge Hammer**\\\n\\\nProp Breakdown \\\n\\\nNikita Nikolenko](https://gamesartist.co.uk/sledge-hammer/)",
+      "content_text": "[![](https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/svgs/logo.svg)](https://gamesartist.co.uk/)\n\n- [Articles](https://gamesartist.co.uk/articles/)\n  - [Environment](https://gamesartist.co.uk/category/environment/)\n  - [Props](https://gamesartist.co.uk/category/props/)\n  - [Hard-Surface](https://gamesartist.co.uk/category/hard-surface/)\n  - [Character](https://gamesartist.co.uk/category/character/)\n  - [Material](https://gamesartist.co.uk/category/material/)\n  - [Stylized](https://gamesartist.co.uk/category/stylized/)\n- [Donate](https://www.buymeacoffee.com/GamesArtistUK)\n- [Community](https://linktr.ee/gamesartist)\n- [Partners](https://gamesartist.co.uk/partners/)\n- [Team](https://gamesartist.co.uk/team/)\n\n[![](https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/svgs/logo.svg)](https://gamesartist.co.uk/)\n\n- [Articles](https://gamesartist.co.uk/articles/)\n  - [Environment](https://gamesartist.co.uk/category/environment/)\n  - [Props](https://gamesartist.co.uk/category/props/)\n  - [Hard-Surface](https://gamesartist.co.uk/category/hard-surface/)\n  - [Character](https://gamesartist.co.uk/category/character/)\n  - [Material](https://gamesartist.co.uk/category/material/)\n  - [Stylized](https://gamesartist.co.uk/category/stylized/)\n- [Donate](https://www.buymeacoffee.com/GamesArtistUK)\n- [Community](https://linktr.ee/gamesartist)\n- [Partners](https://gamesartist.co.uk/partners/)\n- [Team](https://gamesartist.co.uk/team/)\n\n[Home](https://gamesartist.co.uk/) / [Articles](https://gamesartist.co.uk/articles/) / [Character](https://gamesartist.co.uk/category/character/) / **The Last Vow**\n\n# The Last Vow\n\n- [Character](https://gamesartist.co.uk/category/character/)\n- [Fantasy](https://gamesartist.co.uk/category/fantasy/)\n\n02nd December 2026\n\n![Charcater_Thumbnail1](https://gamesartist.co.uk/wp-content/uploads/2026/12/Charcater_Thumbnail1.jpg)\n\n![108](https://gamesartist.co.uk/wp-content/uploads/2026/12/108.jpg)\n\n### Alireza Fadaei\n\n#### Character Artist\n\n- ![](https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/icons/artstation.png)\n\n[ArtStation](https://www.artstation.com/alireza_fadaei)\n\n\n#### Introduction\n\nHello everyone! My name is Alireza Fadaei, and I’m a 3D Character Artist with 8 years of experience in character and creature art for video games.\n\nI specialize in realistic character creation, with a focus on sculpting and texturing.\n\n#### Contents\n\n- Project\n- Concept Ideas\n- Goals\n- References\n- Tools\n- Blockout\n- High Poly\n- Face Sculpting & Details\n- Dragon Sculpting & Details\n- Low Poly\n- UVs & Layout\n- Baking\n- Texturing\n- Face Texturing\n- Armour Texturing\n- Posing\n- Hair\n- Braids\n- Lighting & Rendering\n- Conclusion\n\nThe Last Vow - Alireza Fadaei - YouTube\n\nTap to unmute\n\n[The Last Vow - Alireza Fadaei](https://www.youtube.com/watch?v=U5NPo4RuFKc) [Games Artist](https://www.youtube-nocookie.com/channel/UCeIeSC0wQyak4_igP1J_X3A)\n\n![thumbnail-image](https://yt3.ggpht.com/13gqJiuAX1-qzWSR5vc9wBGHtlCpBs5f9Z6wkUKeOWXwr9wzEnD_SsgBhfBXZCvkIZnjxbON=s68-c-k-c0x00ffffff-no-rj)\n\nGames Artist606 subscribers\n\n**Project**\n\nThe Last Vow is a personal character project that I originally created in 2023. In 2026, I decided to rev",
+      "published_raw": null,
+      "external_links": [],
+      "image_urls": [
+        "https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/svgs/logo.svg",
+        "https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/svgs/logo.svg",
+        "https://gamesartist.co.uk/wp-content/uploads/2026/12/Charcater_Thumbnail1.jpg",
+        "https://gamesartist.co.uk/wp-content/uploads/2026/12/108.jpg",
+        "https://gamesartist.co.uk/wp-content/themes/gamesartist/dist/icons/artstation.png",
+        "https://yt3.ggpht.com/13gqJiuAX1-qzWSR5vc9wBGHtlCpBs5f9Z6wkUKeOWXwr9wzEnD_SsgBhfBXZCvkIZnjxbON=s68-c-k-c0x00ffffff-no-rj",
+        "https://gamesartist.co.uk/wp-content/uploads/2026/12/Character_Mid.jpg",
+        "https://gamesartist.co.uk/wp-content/uploads/2026/12/alireza-fadaei-23.jpg"
+      ],
+      "image_fingerprint": "612c13fa66bfc1680be7403e",
+      "content_fingerprint": "1a7594b687949b41202c6315",
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "firecrawl_scrape_article",
+      "fetched_at": "2026-12-15T23:04:23+08:00"
+    },
+    {
+      "source_url": "https://80.lv/articles/recreating-the-atmosphere-of-a-middle-eastern-market-in-unreal-engine-5",
+      "domain": "80.lv",
+      "is_x": false,
+      "x_status_id": null,
+      "author": "80.lv",
+      "author_url": "",
+      "title": "Recreating the Atmosphere of a Middle Eastern Market in a ...",
+      "snippet": "0\n\nSave\n\nCopy Link\n\nShare\n\n[Wendao -](https://80.lv/author/wendao)\n\n3D Environment Artist\n\nInterviewed by\n\n[Emma Collins](https://80.lv/author/emma-collins)\n\n24 November 2026\n\n# Recreating the Atmosphere of a Middle Eastern Market in Unreal Engine 5\n[Middle Eastern Market](https://www.youtube.com/watch?v=B3yTbOO5W2o) [80 Level](https://www.youtube.com/channel/UCI8IFlI7_0xU9Dc60xoZuiA)\n\n### Comments\n#### 0\n![arrow](https://cdn.80.lv/static/icons/article/arrow-right-plain.svg)\n\nType your comment here\n\nLeave Comment\n\nBuilt for the Game & Digital Art Industry\n\n[Get Our Media Kit](https://80lv.info/partnership)\n\n![gif](https://cdn.80.lv/static/images/topStories/image.gif)\n\n# Top stories\n- Game Destruction in Unreal Engine: From Theory to Mastery",
+      "content_text": "![logo80lv](https://cdn.80.lv/static/icons/logo80lvWithHand.svg)\n\nArticles![click_arrow](https://cdn.80.lv/static/icons/arrow-down.svg)\n\nTalents![click_arrow](https://cdn.80.lv/static/icons/arrow-down.svg)\n\nEvents\n\nWorkshops\n\nAbout![click_arrow](https://cdn.80.lv/static/icons/arrow-down.svg)\n\n[Promote your game](https://80level.typeform.com/feature-ur-game?utm_source=80lv_website&utm_medium=top-button)\n\nAdvertise![player](https://cdn.80.lv/static/icons/player_new.svg)\n\n![search](https://cdn.80.lv/static/icons/search24px.svg)\n\n![profile_login](https://cdn.80.lv/static/icons/profile-login.svg)\n\nLog in\n\n[![](https://cdn.80.lv/api/upload/promo/3308/6b1fe6241b5e5.jpg)](https://www.fab.com/sellers/Valoto%20Games) Sponsored\n\n0\n\nSave\n\nCopy Link\n\nShare\n\n[Wendao -](https://80.lv/author/wendao)\n\n3D Environment Artist\n\nInterviewed by\n\n[Emma Collins](https://80.lv/author/emma-collins)\n\n24 November 2026\n\n# Recreating the Atmosphere of a Middle Eastern Market in Unreal Engine 5\n\n[#Environment Art](https://80.lv/articles/environment-art) [#Interviews](https://80.lv/articles/interview) [#Unreal Engine](https://80.lv/articles/unreal-engine)\n\nWendao talked about learning a new approach to lighting, explained how he handled color grading to make the scene atmospheric while keeping it realistic, and explained how he worked with lighting sources to set up the daytime, sunset, and nighttime views.\n\nMiddle Eastern Market - YouTube\n\nTap to unmute\n\n[Middle Eastern Market](https://www.youtube.com/watch?v=B3yTbOO5W2o) [80 Level](https://www.youtube.com/channel/UCI8IFlI7_0xU9Dc60xoZuiA)\n\n![thumbnail-image](https://yt3.ggpht.com/QqIAbAGBBFKAxk0-qWDapZZTuZAoz2dvUslOcFc06ZLI3jXsQSoswgmMPtFB3tqKJqt8hL4t-Q=s68-c-k-c0x00ffffff-no-rj)\n\n80 Level24.3K subscribers\n\n### Introduction\n\nHi everyone, I'm Wendao, and I'm a 3D Environment Artist. I majored in Animation at the university, where I was first introduced to 3D art. I started out creating 3D environments in Maya and gradually transitioned to Unreal Engine.\n\nI studied game lighting through [Modeng Game Art](https://www.artstation.com/zhanglu)'s Advanced Lighting for Game Environments course. With guidance from Finger (腾飞) and other instructors, I developed a more systematic understanding of the game lighting workflow.\n\nThe main inspiration for this project came from the way the Assassin's Creed series brings historical cities in the Middle East to life. Rather than simply reproducing architecture, the series uses lighting, crowds, streets, and landmarks to immerse players in a particular period of history. Middle Eastern Market was one of the environments I wanted to explore as a personal lighting study.\n\nBefore starting the project, I collected a large number of atmospheric references from games and films, including the Assassin's Creed series, movies set in the Middle East, and various photographs.\n\nI first established the overall color and mood I wanted to achieve and then experimented with and compared different lighting setups in Unreal Engine. Through this process and by evaluating the results, I gradually learned how to use lighting and composition to convey visual storytelling.\n\nWith Unreal Engine's lighting tools, I wa",
+      "published_raw": null,
+      "external_links": [],
+      "image_urls": [
+        "https://cdn.80.lv/static/icons/logo80lvWithHand.svg",
+        "https://cdn.80.lv/static/icons/arrow-down.svg",
+        "https://cdn.80.lv/static/icons/arrow-down.svg",
+        "https://cdn.80.lv/static/icons/arrow-down.svg",
+        "https://cdn.80.lv/static/icons/player_new.svg",
+        "https://cdn.80.lv/static/icons/search24px.svg",
+        "https://cdn.80.lv/static/icons/profile-login.svg",
+        "https://cdn.80.lv/api/upload/promo/3308/6b1fe6241b5e5.jpg"
+      ],
+      "image_fingerprint": "38235f078a247539fe809003",
+      "content_fingerprint": "d9c5fc39584701a416bc22e9",
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "firecrawl_scrape_article",
+      "fetched_at": "2026-12-15T23:04:28+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

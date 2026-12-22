@@ -1,0 +1,89 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261215_225037",
+  "started_at": "2026-12-15T22:50:37+08:00",
+  "finished_at": "2026-12-15T22:50:48+08:00",
+  "since_timestamp": "2026-12-15T22:49:50+08:00",
+  "track_id": "scifi_megastructures",
+  "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:x.com (\"environment art\" OR \"ue5\" OR \"b3d\") (megastructure OR brutalist OR workflow OR lighting)"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 981,
+  "items": [
+    {
+      "source_url": "https://x.com/UnrealEngine/status/2126330724978741432",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2126330724978741432",
+      "author": "Unreal Engine (@UnrealEngine)",
+      "author_url": "https://x.com/UnrealEngine",
+      "title": "Nocturne is a macabre personal 3D Environment project in ...",
+      "snippet": "Nocturne is a macabre personal 3D Environment project in UE5 from 3D Environment Artist Quim Vila. The piece was used as a means with which the artist could ...",
+      "content_text": "Nocturne is a macabre personal 3D Environment project in UE5 from 3D Environment Artist Quim Vila. The piece was used as a means with which the artist could improve their stylized art skills and practice different workflows. The scene's aspects, from arches to columns are built… pic.twitter.com/W630DJDOrW — Unreal Engine (@UnrealEngine) November 27, 2026",
+      "published_raw": "November 27, 2026",
+      "external_links": [
+        "https://t.co/W630DJDOrW"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "330ce4c720963ac25a4ea9d7",
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-15T22:50:46+08:00"
+    },
+    {
+      "source_url": "https://x.com/KirkDBorne/status/2127258815716614408",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2127258815716614408",
+      "author": "Kirk Borne (@KirkDBorne)",
+      "author_url": "https://x.com/KirkDBorne",
+      "title": "Kirk Borne",
+      "snippet": "Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: https://t.co/CmrHQlxl8e from @",
+      "content_text": "Unreal Engine 5 Best Practices — The ultimate guide to advanced visual storytelling, design, lighting, and performance in UE5: https://t.co/CmrHQlxl8e from @PacktPublishing pic.twitter.com/qMgQcCanul — Kirk Borne (@KirkDBorne) November 30, 2026",
+      "published_raw": "November 30, 2026",
+      "external_links": [
+        "https://t.co/CmrHQlxl8e",
+        "https://t.co/qMgQcCanul"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "fb9d1c6d9184b940b757cf29",
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-15T22:50:47+08:00"
+    },
+    {
+      "source_url": "https://x.com/Flat00829978/status/2131404576209371537",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2131404576209371537",
+      "author": "Flat (@Flat00829978)",
+      "author_url": "https://x.com/Flat00829978",
+      "title": "Flat on X: \"Mocap > Blender > UE5 workflow has worked ...",
+      "snippet": "Mocap > Blender > UE5 workflow has worked out, at least for now. I still need to finish the character UV unwrapping and texturing, as ... B3D #Mocap #UE5.",
+      "content_text": "Mocap > Blender > UE5 workflow has worked out, at least for now. I still need to finish the character UV unwrapping and texturing, as well as the draft motion creation and camera work. Things are getting exciting! #zbrush #hardsurface #Blender #B3D #Mocap #UE5 pic.twitter.com/4di2Fw8PZ8 — Flat (@Flat00829978) December 11, 2026",
+      "published_raw": "December 11, 2026",
+      "external_links": [
+        "https://t.co/4di2Fw8PZ8"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "201a52411edb222afa35a393",
+      "track_id": "scifi_megastructures",
+      "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-15T22:50:48+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

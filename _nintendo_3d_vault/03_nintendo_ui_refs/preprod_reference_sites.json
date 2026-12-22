@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-12-06T13:50:00+08:00",
+  "purpose": "Pre-production reference websites for stylized Nintendo-like 3D H5 games (3D diorama scenes, shaders, palettes, CC0 assets, game UI, fonts, motion & SFX)",
+  "categories": [
+    {
+      "id": "game_ui_databases",
+      "title": "游戏 UI & 日式/任天堂风 HUD 截图参考",
+      "sites": [
+        { "name": "Game UI Database", "url": "https://www.gameuidatabase.com/", "status": 403, "accessNote": "Cloudflare WAF (open in browser)", "fromBookmark": false, "highlights": "Industry-standard game UI screenshot & menu video database with filters for palette, layout, and Nintendo titles" },
+        { "name": "Interface In Game", "url": "https://interfaceingame.com/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Game interface screenshots & animated UI transition video loops" },
+        { "name": "ゲームUIブログ (Game UI Blog)", "url": "https://gameui.matme.info/blog/", "status": 200, "accessNote": "200 OK (must include /blog/)", "fromBookmark": true, "bookmarkAuthor": "@LerSentAI", "highlights": "Japanese mobile game UI database categorized by release year, style, and screen type" },
+        { "name": "ゲームUIネット (Game UI Net)", "url": "https://game-ui.net/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Japanese game UI layout principles, color theory, and UX articles" },
+        { "name": "qiaomu-ui-learn-dsh (13,561 UI References)", "url": "https://github.com/joeseesun/qiaomu-ui-learn-dsh", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "bookmarkAuthor": "@huzaofeng", "highlights": "Open-source UI learning plugin/collection containing 13,561 UI designs, components, and icons for AI agents" },
+        { "name": "Mobbin", "url": "https://mobbin.com/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Real-world mobile onboarding, shop modals, settings, and paywall UX flows" }
+      ]
+    },
+    {
+      "id": "stylized_3d_showcases",
+      "title": "风格化 3D 场景 / 微缩景观 Diorama / Three.js 标杆",
+      "sites": [
+        { "name": "Sketchfab (Diorama Tag)", "url": "https://sketchfab.com/tags/diorama", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Interactive 3D viewer to inspect low-poly diorama topology, materials, and lighting angles" },
+        { "name": "Three.js Official Examples", "url": "https://threejs.org/examples/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Reference implementations for BokehPass, MeshToonMaterial, shadows, water, and instancing" },
+        { "name": "Three.js Resources", "url": "https://threejsresources.com/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Curated production Three.js showcases, tools, and learning demos" },
+        { "name": "mesh3d.gallery", "url": "https://mesh3d.gallery/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Three.js & WebGL creative direction and lighting inspiration gallery" },
+        { "name": "おやすみゲーム開発部 Tools", "url": "https://oyasumi-gamedev.com/tools/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "bookmarkAuthor": "@songsong", "highlights": "Build 3D town/blockout scenes from real elevation & map data for camera & composition blocking" },
+        { "name": "Codrops (Tympanus)", "url": "https://tympanus.net/codrops/", "status": 403, "accessNote": "Cloudflare WAF (open in browser)", "fromBookmark": false, "highlights": "Deep technical Three.js/GLSL shader and WebGL UI tutorials" },
+        { "name": "Awwwards (Three.js)", "url": "https://www.awwwards.com/websites/three-js/", "status": 403, "accessNote": "WAF (open in browser)", "fromBookmark": false, "highlights": "Top interactive WebGL websites for art-direction ceilings" },
+        { "name": "ArtStation", "url": "https://www.artstation.com/", "status": 403, "accessNote": "WAF (open in browser)", "fromBookmark": false, "highlights": "Stylized 3D diorama & hand-painted concept art moodboards" }
+      ]
+    },
+    {
+      "id": "palettes_hdri_shaders",
+      "title": "配色方案、HDRI 环境光、PBR 贴图与 Shader 实验场",
+      "sites": [
+        { "name": "Lospec Palette List", "url": "https://lospec.com/palette-list", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Curated limited color palettes ideal for unified stylized vertex colors and low-poly scenes" },
+        { "name": "Color Hunt (Pastel)", "url": "https://colorhunt.co/palettes/pastel", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Vibrant & pastel 4-color palettes for playful Nintendo-style worlds and HUDs" },
+        { "name": "Coolors (Trending)", "url": "https://coolors.co/palettes/trending", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Palette generator & hex exporter for DESIGN.md tokens" },
+        { "name": "Poly Haven HDRIs", "url": "https://polyhaven.com/hdris", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "CC0 soft overcast & studio HDRIs for clean miniature global illumination" },
+        { "name": "ambientCG", "url": "https://ambientcg.com/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "CC0 PBR maps (roughness/normal) for subtle clay/toy surface tactility" },
+        { "name": "ShareTextures", "url": "https://www.sharetextures.com/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "bookmarkAuthor": "@theozguratillay", "highlights": "CC0 4K seamless textures and decorative models" },
+        { "name": "CGBookcase", "url": "https://www.cgbookcase.com/textures", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "bookmarkAuthor": "@theozguratillay", "highlights": "CC0 ground, stone, wood, and fabric PBR textures" },
+        { "name": "Shadertoy", "url": "https://www.shadertoy.com/", "status": 403, "accessNote": "WAF (open in browser)", "fromBookmark": false, "highlights": "GLSL shader reference for stylized water, foam, wind grass, and post-processing" }
+      ]
+    },
+    {
+      "id": "cc0_models_ui_icons",
+      "title": "免费 CC0 3D 模型、UI 控件包与矢量图标",
+      "sites": [
+        { "name": "3DAssets.dev", "url": "https://3dassets.dev/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "bookmarkAuthor": "@theozguratillay", "highlights": "22,000+ CC0 3D assets (300+ packs) with direct MCP Server integration for AI agents and GLB support" },
+        { "name": "Kenney Assets", "url": "https://kenney.nl/assets", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "highlights": "CC0 unified 3D kits, UI packs, icons, and audio" },
+        { "name": "Quaternius", "url": "https://quaternius.com/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "highlights": "CC0 low-poly characters, animals, nature, and city packs" },
+        { "name": "Poly Pizza", "url": "https://poly.pizza/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "highlights": "Low-poly GLB model archive (check CC0 vs CC-BY per model)" },
+        { "name": "KayKit", "url": "https://kaylousberg.itch.io/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "highlights": "Toy-like stylized 3D packs (free packs CC0 1.0)" },
+        { "name": "FreeGameUI", "url": "https://freegameui.net/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "2,300+ CC0 rounded UI icons, buttons, bars, and panels (SVG/PNG)" },
+        { "name": "Game-icons.net", "url": "https://game-icons.net/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "4,180+ free SVG/PNG game icons for circular/rounded HUD badges" },
+        { "name": "AssetHoard", "url": "https://assethoard.com/free-game-assets", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "bookmarkAuthor": "@theozguratillay", "highlights": "Cross-site free game asset aggregator with CC0/CC-BY filters" },
+        { "name": "CraftPix Freebies", "url": "https://craftpix.net/freebies/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "bookmarkAuthor": "@theozguratillay", "highlights": "Free 2D UI kits, icons, and sprites" },
+        { "name": "itch.io Free UI Assets", "url": "https://itch.io/game-assets/free/tag-user-interface", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Indie cozy & rounded game GUI packs" },
+        { "name": "Amazon Berkeley Objects", "url": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "bookmarkAuthor": "@theozguratillay", "highlights": "~8,000 household & prop GLB models (CC BY 4.0)" },
+        { "name": "Fab (Epic / Quixel)", "url": "https://www.fab.com/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "bookmarkAuthor": "@theozguratillay", "highlights": "Free-filtered 3D environments, props, and Megascans" },
+        { "name": "awesome-cc0 (GitHub)", "url": "https://github.com/madjin/awesome-cc0", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "bookmarkAuthor": "@theozguratillay", "highlights": "Curated GitHub index of CC0 3D, 2D, texture, and audio resources" }
+      ]
+    },
+    {
+      "id": "fonts_motion_rigging",
+      "title": "圆润游戏字体、角色骨骼动作与 UI 微交互动效",
+      "sites": [
+        { "name": "Google Fonts", "url": "https://fonts.google.com/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Rounded & legible fonts: Nunito, Fredoka, Quicksand, Varela Round, M PLUS Rounded 1c, ZCOOL KuaiLe" },
+        { "name": "Adobe Mixamo", "url": "https://www.mixamo.com/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "highlights": "Free auto-rigging & hundreds of humanoid character animations" },
+        { "name": "LottieFiles", "url": "https://lottiefiles.com/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "Lightweight JSON vector UI micro-animations" },
+        { "name": "Rive Marketplace", "url": "https://rive.app/marketplace/", "status": 200, "accessNote": "200 OK", "fromBookmark": false, "highlights": "State-machine interactive UI & HUD vector animations" },
+        { "name": "Transitions.dev", "url": "https://transitions.dev/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "highlights": "43+ agent-ready UI transition animations" }
+      ]
+    },
+    {
+      "id": "audio_sfx_bgm",
+      "title": "游戏 UI 交互音效与氛围 BGM",
+      "sites": [
+        { "name": "Kenney Audio", "url": "https://kenney.nl/assets/category:Audio", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "highlights": "CC0 lightweight UI clicks, interface pops, and casual SFX" },
+        { "name": "Freesound", "url": "https://freesound.org/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "highlights": "700,000+ community SFX (filter CC0 before commercial use)" },
+        { "name": "OpenGameArt", "url": "https://opengameart.org/", "status": 200, "accessNote": "200 OK", "fromBookmark": true, "highlights": "CC0/CC-BY looping BGM, 2D/3D sprites, and sound effects" },
+        { "name": "Sonniss GDC Game Audio", "url": "https://gdc.sonniss.com/", "status": 403, "accessNote": "Cloudflare WAF (open in browser)", "fromBookmark": true, "highlights": "200GB+ annual GDC pro game audio bundles" },
+        { "name": "Pixabay Sound Effects", "url": "https://pixabay.com/sound-effects/", "status": 403, "accessNote": "Cloudflare WAF (open in browser)", "fromBookmark": true, "highlights": "Royalty-free short UI and ambient SFX" }
+      ]
+    }
+  ]
+}

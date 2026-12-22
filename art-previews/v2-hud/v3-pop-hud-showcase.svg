@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="奶蛙异常区 V3 波普微缩风 HUD 与组件规范">
+  <defs>
+    <pattern id="hazard-stripes" width="16" height="16" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <rect width="8" height="16" fill="#FF3B7F"/>
+      <rect x="8" width="8" height="16" fill="#D91E63"/>
+    </pattern>
+    <pattern id="halftone-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#2B2118" fill-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <!-- 1. 2.5D 微缩场景底框 -->
+  <g id="world-stage">
+    <rect width="1280" height="720" fill="#2E2D42"/>
+    <rect x="64" y="48" width="1152" height="624" rx="20" fill="#D9D3EA" stroke="#4E4A6D" stroke-width="8"/>
+    <!-- 软胶微缩地标示意：404 CRT 碑 + 故障波波机 + 奶蛙零眼白轮廓 -->
+    <g id="diorama-landmarks">
+      <ellipse cx="640" cy="272" rx="96" ry="34" fill="#262238" fill-opacity="0.24"/>
+      <rect x="566" y="156" width="148" height="104" rx="18" fill="#A61D59" stroke="#2B2118" stroke-width="4"/>
+      <rect x="584" y="174" width="112" height="68" rx="10" fill="#1E1C2E" stroke="#FFFAE8" stroke-width="5"/>
+      <text x="640" y="218" text-anchor="middle" fill="#FF3B7F" font-family="ui-monospace, Menlo, monospace" font-size="34" font-weight="900">404</text>
+
+      <!-- 奶蛙严格零眼白软胶轮廓 -->
+      <ellipse cx="420" cy="434" rx="34" ry="13" fill="#262238" fill-opacity="0.32"/>
+      <path d="M420 354 C402 354 391 369 390 393 C389 417 398 434 420 434 C442 434 451 417 450 393 C449 369 438 354 420 354 Z" fill="#FFB608" stroke="#2B2118" stroke-width="3.5"/>
+      <ellipse cx="420" cy="409" rx="18" ry="15" fill="#F3E2C6"/>
+      <circle cx="407" cy="371" r="7" fill="#1BC173" stroke="#2B2118" stroke-width="2.4"/>
+      <circle cx="433" cy="371" r="7" fill="#1BC173" stroke="#2B2118" stroke-width="2.4"/>
+      <circle cx="408" cy="371" r="3.4" fill="#000000"/>
+      <circle cx="432" cy="371" r="3.4" fill="#000000"/>
+    </g>
+  </g>
+
+  <!-- 2. 顶部波普立体 HUD 卡组（gameui.matme.info 硬投影 + 双层内边 + 分段刻度） -->
+  <g id="top-hud">
+    <!-- 左上生命卡 -->
+    <g id="hud-health-card" transform="translate(24, 18)">
+      <rect x="0" y="4" width="276" height="86" rx="16" fill="#2B2118"/>
+      <rect x="0" y="0" width="276" height="86" rx="16" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+      <rect x="5" y="5" width="266" height="76" rx="12" fill="url(#halftone-dots)"/>
+      <circle cx="44" cy="43" r="27" fill="#FFF0C4" stroke="#2B2118" stroke-width="2.5"/>
+      <path d="M44 24 C35 24 30 31 29 43 C28 55 33 64 44 64 C55 64 60 55 59 43 C58 31 53 24 44 24 Z" fill="#FFB608" stroke="#2B2118" stroke-width="2.2"/>
+      <ellipse cx="44" cy="52" rx="10" ry="8" fill="#F3E2C6"/>
+      <circle cx="37" cy="33" r="4.5" fill="#1BC173" stroke="#2B2118" stroke-width="1.6"/>
+      <circle cx="51" cy="33" r="4.5" fill="#1BC173" stroke="#2B2118" stroke-width="1.6"/>
+      <circle cx="37.5" cy="33" r="2.1" fill="#000000"/>
+      <circle cx="50.5" cy="33" r="2.1" fill="#000000"/>
+      <text x="84" y="30" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="15" font-weight="900">奶蛙 · 泡盾激活</text>
+      <text x="84" y="50" fill="#2B2118" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="800">100 / 100</text>
+      <rect x="84" y="58" width="172" height="12" rx="6" fill="#E6DCC6" stroke="#2B2118" stroke-width="2"/>
+      <rect x="86" y="60" width="142" height="8" rx="4" fill="#2EE6A6"/>
+    </g>
+
+    <!-- 中央计时与斜纹高警戒卡 -->
+    <g id="hud-timer-card" transform="translate(502, 18)">
+      <rect x="0" y="4" width="276" height="86" rx="16" fill="#2B2118"/>
+      <rect x="0" y="0" width="276" height="86" rx="16" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+      <text x="138" y="37" text-anchor="middle" fill="#2B2118" font-family="ui-monospace, Menlo, monospace" font-size="30" font-weight="900">02:14</text>
+      <text x="138" y="53" text-anchor="middle" fill="#5B5267" font-family="Noto Sans SC, sans-serif" font-size="11" font-weight="700">撤离倒计时</text>
+      <rect x="52" y="62" width="172" height="11" rx="5.5" fill="#E6DCC6" stroke="#2B2118" stroke-width="1.8"/>
+      <rect x="53" y="63" width="118" height="9" rx="4.5" fill="url(#hazard-stripes)"/>
+      <line x1="164" y1="59" x2="164" y2="76" stroke="#2B2118" stroke-width="2.5"/>
+    </g>
+
+    <!-- 右上安全袋与背包卡 -->
+    <g id="hud-bag-card" transform="translate(996, 18)">
+      <rect x="0" y="4" width="260" height="86" rx="16" fill="#2B2118"/>
+      <rect x="0" y="0" width="260" height="86" rx="16" fill="#FFFAE8" stroke="#2B2118" stroke-width="3"/>
+      <text x="18" y="27" fill="#5B5267" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="800">随身背包 (B) · 卡×1</text>
+      <text x="18" y="54" fill="#2B2118" font-family="ui-monospace, Menlo, monospace" font-size="24" font-weight="900">4 / 6</text>
+      <text x="18" y="73" fill="#6D3BD9" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="800">估值 ¥ 3,420</text>
+      <rect x="166" y="52" width="78" height="22" rx="11" fill="#FFF0B3" stroke="#2B2118" stroke-width="2"/>
+      <text x="205" y="67" text-anchor="middle" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="11" font-weight="900">安全袋:金</text>
+    </g>
+  </g>
+
+  <!-- 3. 右下波普立体操作簇（含 SVG 武器与补给图标 + 弹反就绪高亮） -->
+  <g id="right-controls" transform="translate(888, 520)">
+    <g id="weapon-switcher" transform="translate(24, 0)">
+      <rect x="0" y="4" width="332" height="44" rx="22" fill="#2B2118"/>
+      <rect x="0" y="0" width="332" height="44" rx="22" fill="#FFFAE8" stroke="#2B2118" stroke-width="2.5"/>
+      <rect x="6" y="5" width="106" height="34" rx="17" fill="#FFB608" stroke="#2B2118" stroke-width="2"/>
+      <text x="59" y="27" text-anchor="middle" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="900">1 啵啵枪</text>
+      <text x="168" y="27" text-anchor="middle" fill="#5B5267" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="800">2 拍拍掌</text>
+      <text x="274" y="27" text-anchor="middle" fill="#5B5267" font-family="Noto Sans SC, sans-serif" font-size="13" font-weight="800">3 吸管炮</text>
+    </g>
+
+    <g id="action-buttons" transform="translate(116, 62)">
+      <!-- 肚皮弹反就绪态按钮 -->
+      <circle cx="52" cy="74" r="38" fill="#2B2118"/>
+      <circle cx="52" cy="69" r="38" fill="#FFD166" stroke="#2B2118" stroke-width="3"/>
+      <text x="52" y="67" text-anchor="middle" fill="#2B2118" font-family="Noto Sans SC, sans-serif" font-size="18" font-weight="900">弹反!</text>
+      <text x="52" y="84" text-anchor="middle" fill="#2B2118" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="800">SPACE</text>
+
+      <!-- 开火主钮 -->
+      <circle cx="176" cy="56" r="54" fill="#2B2118"/>
+      <circle cx="176" cy="50" r="54" fill="#FF3B7F" stroke="#2B2118" stroke-width="3.5"/>
+      <text x="176" y="48" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans SC, sans-serif" font-size="22" font-weight="900">开火</text>
+      <text x="176" y="68" text-anchor="middle" fill="#FFFAE8" font-family="Noto Sans SC, sans-serif" font-size="12" font-weight="800">[传说] 泡泡</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "events": [
+    {
+      "rolled_back_at": "2026-12-15T22:49:25+08:00",
+      "snapshot_used": "/Users/jackma/Jackma/H5小游戏合集/_x_scene_learner/project/snapshots/scene-config_20261215_224925_before_diff_20261215_224823.json",
+      "hash_before_rollback": "ae69319035c92e011b4bac860849641810ac5029554ae2143aab69d437bff07b",
+      "hash_after_rollback": "9a80f471dbdfea1f93df66f8151d124272c2b9a4ae1b75ecca9213e6bbd698c5",
+      "hash_matches_snapshot": true
+    }
+  ]
+}

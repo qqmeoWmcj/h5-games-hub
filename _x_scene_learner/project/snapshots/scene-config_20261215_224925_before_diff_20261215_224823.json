@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "project_root": "/Users/jackma/Jackma/H5小游戏合集",
+  "connected_projects": [
+    {
+      "id": "godot-tidebell-demo",
+      "path": "godot-tidebell-demo",
+      "engine": "Godot 4.7.2 + Blender 5.3.0",
+      "role": "3D 宏伟场景与动作探索原型"
+    },
+    {
+      "id": "h5-naiwa-root",
+      "path": "src",
+      "engine": "Three.js + Vite (H5 Web 3D)",
+      "role": "网页 3D 小游戏原型"
+    },
+    {
+      "id": "h5-naiwa-odyssey",
+      "path": "h5-naiwa-odyssey",
+      "engine": "H5 Web",
+      "role": "H5 冒险子项目"
+    },
+    {
+      "id": "h5-cyber-runner",
+      "path": "h5-cyber-runner",
+      "engine": "HTML5 Canvas",
+      "role": "轻量快节奏跑酷小品"
+    }
+  ],
+  "phase_b_gate": {
+    "status": "awaiting_reference_pack_and_style_signoff",
+    "reference_target_count": "6-10",
+    "required_views": ["远景全景", "中景结构", "近景材质特写"],
+    "style_guide_path": "_x_scene_learner/project/STYLE_GUIDE.md",
+    "exclusions": [
+      "饱和度过高的奇幻紫渐变",
+      "满屏无叙事逻辑的粒子光效",
+      "同质化赛博霓虹堆砌",
+      "发光球体+悬浮碎片式通用 AI 构图模板"
+    ]
+  },
+  "performance_budgets": {
+    "high_end_realtime": "<待补充：进入具体实时引擎实战场景时按目标硬件确认>",
+    "web3d_lightweight": "<待补充：进入具体网页 3D 场景时按低端设备退化阈值确认>"
+  },
+  "style_directions": {},
+  "material_and_lighting": {},
+  "engine_workflows": {
+    "unreal": [],
+    "blender": [],
+    "godot": [],
+    "unity": [],
+    "threejs_web": [],
+    "general_craft": []
+  },
+  "tools_and_plugins": [],
+  "candidate_parameters": {},
+  "pending_conflicts": [],
+  "last_synced_at": null,
+  "last_applied_diff": null
+}

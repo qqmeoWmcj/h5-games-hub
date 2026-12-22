@@ -1,0 +1,86 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261217_210930",
+  "started_at": "2026-12-17T21:09:31+08:00",
+  "finished_at": "2026-12-17T21:09:45+08:00",
+  "since_timestamp": "2026-12-17T20:09:41+08:00",
+  "track_id": "ancient_ruins_temples",
+  "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:x.com -inurl:with_replies (\"environment art\" OR \"3d environment\") (ruins OR temple OR cathedral OR breakdown)"
+  ],
+  "credits_estimated": 1,
+  "firecrawl_remaining_credits": 935,
+  "items": [
+    {
+      "source_url": "https://x.com/bilawalsidhu/status/2128962576596013397",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2128962576596013397",
+      "author": "Bilawal Sidhu (@bilawalsidhu)",
+      "author_url": "https://x.com/bilawalsidhu",
+      "title": "Used an agent swarm to rebuild the Golden Temple as ...",
+      "snippet": "Used an agent swarm to rebuild the Golden Temple as a living 3D digital twin, all from public YouTube videos ... 3D environment. Definitely not a single prompt ( ...",
+      "content_text": "Used an agent swarm to rebuild the Golden Temple as a living 3D digital twin, all from public YouTube videos. Just a few years ago, reconstructing a real world landmark from random internet video was a defense grade IARPA research project. I took a bunch of aerial and… pic.twitter.com/utllCRbMrR — Bilawal Sidhu (@bilawalsidhu) December 4, 2026",
+      "published_raw": "December 4, 2026",
+      "external_links": [
+        "https://t.co/utllCRbMrR"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "06a13b05c9a15dd600df97eb",
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-17T21:09:43+08:00"
+    },
+    {
+      "source_url": "https://x.com/TraffAlex/status/2132103336702677230",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2132103336702677230",
+      "author": "AlexAImaginator (@TraffAlex)",
+      "author_url": "https://x.com/TraffAlex",
+      "title": "AI ART & VISUALS ROUNDUP — December 13, 2026 ... - X",
+      "snippet": "... environment art starts to look. @Stefan_3D_AI 2️⃣ COMFY DESKTOP SHIPS APPS, THE GRAPH MOVES UNDER THE HOOD ComfyUI Desktop now has Apps, ready made ...",
+      "content_text": "🎨 AI ART & VISUALS ROUNDUP — December 13, 2026 1️⃣ GPT-6.3 ASTRA WRITES A UNITY PLUGIN THAT TURNS ONE PHOTO INTO GAME FOLIAGE A 3D artist handed GPT-6.3 Astra a task straight out of a game pipeline: the model built a Unity plugin that takes a single photograph and produces game… — AlexAImaginator (@TraffAlex) December 13, 2026",
+      "published_raw": "December 13, 2026",
+      "external_links": [],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "1056bc0e8869ae67bfc63878",
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-17T21:09:44+08:00"
+    },
+    {
+      "source_url": "https://x.com/Goura_vk/status/2132697817844216284",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2132697817844216284",
+      "author": "Gourav (@Goura_vk)",
+      "author_url": "https://x.com/Goura_vk",
+      "title": "\"@xikhar Built a cinematic 3D environment using Unreal ...",
+      "snippet": "@xikhar Built a cinematic 3D environment using Unreal Engine, fal and Blender. A 12-hour project that looks like a professionally produced film. View media.",
+      "content_text": "@xikhar Built a cinematic 3D environment using Unreal Engine, fal and Blender. A 12-hour project that looks like a professionally produced film. pic.twitter.com/wITjnDIP5R — Gourav (@Goura_vk) December 15, 2026",
+      "published_raw": "December 15, 2026",
+      "external_links": [
+        "https://t.co/wITjnDIP5R"
+      ],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "901da1efa1ec66e26b307163",
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-17T21:09:45+08:00"
+    }
+  ],
+  "failures": [],
+  "degraded_events": []
+}

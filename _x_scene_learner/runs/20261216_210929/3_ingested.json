@@ -1,0 +1,77 @@
+{
+  "stage": "3_ingest",
+  "run_id": "20261216_210929",
+  "ingested_at": "2026-12-16T21:09:44+08:00",
+  "new_knowledge_count": 1,
+  "new_visual_count": 0,
+  "duplicate_blocked_at_ingest": 0,
+  "total_knowledge_entries": 21,
+  "total_visual_items": 0,
+  "new_entries": [
+    {
+      "entry_id": "KB-DB0DFC46",
+      "source_url": "https://x.com/gladimdim/status/2132024466511216922",
+      "author": "Dmytro Gladkyi 🔳 (@gladimdim)",
+      "fetched_at": "2026-12-16T21:09:42+08:00",
+      "asset_type": "工作流分享",
+      "what_i_want": "提取其「布光与大气纵深」做法：does anyone speak differently to their agents? Haha. I asked exactly like that to cook RTX/Frame Gen for my game. \"Astra, do RTX shit, like frame generation, ray tracing and other…",
+      "keywords": [
+        "volumetric",
+        "fog",
+        "godot"
+      ],
+      "config_suggestions": [
+        {
+          "section": "engine_workflows",
+          "subsection": "godot",
+          "key": "godot_KB-DB0DFC46",
+          "op": "append_unique",
+          "value": {
+            "entry_id": "KB-DB0DFC46",
+            "track": "fantasy_floating_landscapes",
+            "asset_type": "工作流分享",
+            "takeaway": "提取其「布光与大气纵深」做法：does anyone speak differently to their agents? Haha. I asked exactly like that to cook RTX/Frame Gen for my game. \"Astra, do RTX shit, like frame generation, ray tracing and other…",
+            "keywords": [
+              "volumetric",
+              "fog",
+              "godot"
+            ],
+            "source_url": "https://x.com/gladimdim/status/2132024466511216922",
+            "author": "Dmytro Gladkyi 🔳 (@gladimdim)"
+          },
+          "rationale": "来自 Dmytro Gladkyi 🔳 (@gladimdim) 的 工作流分享，可复用到 godot 管线",
+          "source_url": "https://x.com/gladimdim/status/2132024466511216922",
+          "author": "Dmytro Gladkyi 🔳 (@gladimdim)",
+          "entry_id": "KB-DB0DFC46"
+        },
+        {
+          "section": "material_and_lighting",
+          "subsection": null,
+          "key": "lighting_fantasy_floating_landscapes",
+          "op": "set_key",
+          "value": "强化主光方向性与体积雾层次，保持暗部轮廓可读",
+          "rationale": "提取其「布光与大气纵深」做法：does anyone speak differently to their agents? Haha. I asked exactly like that to cook RTX/Frame Gen for my game. \"Astra, do RTX shit, like frame generation, ray tracing and other…",
+          "source_url": "https://x.com/gladimdim/status/2132024466511216922",
+          "author": "Dmytro Gladkyi 🔳 (@gladimdim)",
+          "entry_id": "KB-DB0DFC46"
+        }
+      ],
+      "track_id": "fantasy_floating_landscapes",
+      "track_label": "奇幻自然与浮空地貌（开放世界/冒险）",
+      "engines": [
+        "godot"
+      ],
+      "x_status_id": "2132024466511216922",
+      "content_fingerprint": "d889358edc707af50705bb0a",
+      "image_fingerprint": null,
+      "published_raw": "December 13, 2026",
+      "external_links": [
+        "https://t.co/mME3CtadwW",
+        "https://t.co/bY7wQW7D6m"
+      ],
+      "ai_slop_warnings": [],
+      "run_id": "20261216_210929"
+    }
+  ],
+  "new_visuals": []
+}

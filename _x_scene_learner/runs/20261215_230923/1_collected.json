@@ -1,0 +1,28 @@
+{
+  "stage": "1_collect",
+  "run_id": "20261215_230923",
+  "started_at": "2026-12-15T23:09:23+08:00",
+  "finished_at": "2026-12-15T23:09:33+08:00",
+  "since_timestamp": "2026-12-15T23:04:28+08:00",
+  "track_id": "scifi_megastructures",
+  "track_label": "科幻巨构与巨型都市（大作/硬表面）",
+  "tbs_used": "qdr:m",
+  "queries_executed": [
+    "site:artstation.com OR site:80.lv (megastructure OR brutalist OR \"sci-fi\") environment breakdown"
+  ],
+  "credits_estimated": 0,
+  "firecrawl_remaining_credits": 975,
+  "items": [],
+  "failures": [
+    {
+      "stage": "collect.search",
+      "query": "site:artstation.com OR site:80.lv (megastructure OR brutalist OR \"sci-fi\") environment breakdown",
+      "reason": "non_json_output",
+      "detail": "No results found.",
+      "degraded": "skipped_query"
+    }
+  ],
+  "degraded_events": [
+    "检索降级跳过：non_json_output"
+  ]
+}

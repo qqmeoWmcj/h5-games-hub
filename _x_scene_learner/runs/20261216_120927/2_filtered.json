@@ -1,0 +1,53 @@
+{
+  "stage": "2_filter",
+  "run_id": "20261216_120927",
+  "processed_at": "2026-12-16T12:09:37+08:00",
+  "track_id": "ancient_ruins_temples",
+  "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+  "stats": {
+    "total_collected": 1,
+    "dedup_new_total": 1,
+    "accepted_knowledge": 1,
+    "accepted_visual_pool": 0,
+    "skipped_total": 0,
+    "hit_rate": 1.0
+  },
+  "skip_reason_counts": {},
+  "accepted_knowledge": [
+    {
+      "source_url": "https://x.com/TraffAlex/status/2132103336702677230",
+      "domain": "x.com",
+      "is_x": true,
+      "x_status_id": "2132103336702677230",
+      "author": "AlexAImaginator (@TraffAlex)",
+      "author_url": "https://x.com/TraffAlex",
+      "title": "AI ART & VISUALS ROUNDUP — December 13, 2026 ... - X",
+      "snippet": "... environment art starts to look. @Stefan_3D_AI 2️⃣ COMFY DESKTOP SHIPS APPS, THE GRAPH MOVES UNDER THE HOOD ComfyUI Desktop now has Apps, ready made ...",
+      "content_text": "🎨 AI ART & VISUALS ROUNDUP — December 13, 2026 1️⃣ GPT-6.3 ASTRA WRITES A UNITY PLUGIN THAT TURNS ONE PHOTO INTO GAME FOLIAGE A 3D artist handed GPT-6.3 Astra a task straight out of a game pipeline: the model built a Unity plugin that takes a single photograph and produces game… — AlexAImaginator (@TraffAlex) December 13, 2026",
+      "published_raw": "December 13, 2026",
+      "external_links": [],
+      "image_urls": [],
+      "image_fingerprint": null,
+      "content_fingerprint": "1056bc0e8869ae67bfc63878",
+      "track_id": "ancient_ruins_temples",
+      "track_label": "古代遗迹与宏伟神殿（3A/探索解谜）",
+      "discovery_source": "firecrawl_search",
+      "enrich_method": "x_oembed_free",
+      "fetched_at": "2026-12-16T12:09:37+08:00",
+      "asset_type": "工具与插件线索",
+      "relevance_score": 2,
+      "positive_hits": [
+        "environment art",
+        "unity"
+      ],
+      "craft_hits": [
+        "pipeline",
+        "plugin"
+      ],
+      "ai_slop_warnings": [],
+      "route": "knowledge"
+    }
+  ],
+  "accepted_visual": [],
+  "skipped": []
+}
